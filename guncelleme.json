@@ -1,0 +1,101 @@
+{
+ "ayarlar": {
+  "duyuru": "",
+  "surumNotlari": "Her Android cihaza uyum, yeni APK olmadan güncelleme.",
+  "temaSirasi": [
+   "col",
+   "aksam",
+   "buz",
+   "orman",
+   "opal",
+   "neon",
+   "aurora",
+   "grafit",
+   "kil"
+  ],
+  "varsayilanTema": "col"
+ },
+ "surum": 1,
+ "temalar": [
+  {
+   "boyut": 395999,
+   "dosya": "temalar/aksam-1.zip",
+   "icerik": "65b0da12d9fe1badbfbeb41463f882f86199207de497e3b14ffbf61ea5b2b39e",
+   "id": "aksam",
+   "sha256": "04b52bf3828834a7f53d8c1af29d56803b4716b6b4e5a7155293a560cf5a8c8f",
+   "surum": 1
+  },
+  {
+   "boyut": 261421,
+   "dosya": "temalar/aurora-1.zip",
+   "icerik": "641c3f9f5e06ff9135325ce0662f7ee6bf02542ca29d09504550a9c3d92a5253",
+   "id": "aurora",
+   "sha256": "1e6b7331aa130e7d3e5be26431d1bd2122d1c878830f718caf9ffb9e730d826f",
+   "surum": 1
+  },
+  {
+   "boyut": 312510,
+   "dosya": "temalar/buz-1.zip",
+   "icerik": "6497835e3049ab25d1a5ba93104376312409f9ba1f220be4a887ca1516888601",
+   "id": "buz",
+   "sha256": "cb1184b86dc3b976f13f4be07c6d84679d6fba97b09d8c8e2019fa2ed66da181",
+   "surum": 1
+  },
+  {
+   "boyut": 335783,
+   "dosya": "temalar/col-1.zip",
+   "icerik": "7580a285c4b443b7b0c615c4c1cecd7ed7ac6c72668859f2a622930a52c0f1fe",
+   "id": "col",
+   "sha256": "fffac98c60c8bb0ccde6887ea6682f446256971081a011b5addcb222f9f9aeca",
+   "surum": 1
+  },
+  {
+   "boyut": 197115,
+   "dosya": "temalar/grafit-1.zip",
+   "icerik": "3aa6d4136a589a7d35ea9f6b5ac1ce3ad20c32d31f0116e6a7ca083b12285dfb",
+   "id": "grafit",
+   "sha256": "8a0b9916e5ff39ed29eedf66e1d66e1bcdf200688713a8d17bbcc87b965763f8",
+   "surum": 1
+  },
+  {
+   "boyut": 298835,
+   "dosya": "temalar/kil-1.zip",
+   "icerik": "6e656529cc35ccb4120e28f01524de6eb94de147a98556c59227123a3fe57626",
+   "id": "kil",
+   "sha256": "0099d83510a9c0ccda296ab2ac69c20fd948aa51ab29c72a3f05713dd25d12d8",
+   "surum": 1
+  },
+  {
+   "boyut": 291663,
+   "dosya": "temalar/neon-1.zip",
+   "icerik": "747d88f86ae10c59b6e31c1b24e5e0e6bc97566a1b260022b8f2b6e984e04e55",
+   "id": "neon",
+   "sha256": "d81b572b488bdf82c2b95927ab6114ae94c7bafa91ba023b490a4819752bb81d",
+   "surum": 1
+  },
+  {
+   "boyut": 382817,
+   "dosya": "temalar/opal-1.zip",
+   "icerik": "eb695ccc38245f170236fbd255fdd0dff23c8574dfb78fda55dd34ac38f97666",
+   "id": "opal",
+   "sha256": "3f0bbfaa752769b9e6e43448314b38b7ebf7b0a75d231c2b505df7c385ecf0e3",
+   "surum": 1
+  },
+  {
+   "boyut": 261148,
+   "dosya": "temalar/orman-1.zip",
+   "icerik": "39c9efe55d90e6b926a174a326ff2577302ad87db5587cb96df71908a06f7234",
+   "id": "orman",
+   "sha256": "166e80012cc4a9d607b9bea1b334095fc9b6e94d8c6c073caeb2db597003c946",
+   "surum": 1
+  }
+ ],
+ "uygulama": {
+  "boyut": 2996961,
+  "dosya": "apk/teyptus-5.apk",
+  "notlar": "Her Android cihaza uyum, yeni APK olmadan güncelleme.",
+  "sha256": "b9fb8f443ac8f5b5678cfb2f9b5751815926974458e6c5a9942bb84b5803de5e",
+  "surumAdi": "5.0",
+  "surumKodu": 5
+ }
+}

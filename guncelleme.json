@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "6.8: Ekolayzıra amfi seçimi eklendi. Amfi markanızı seçin (STEG, Helix, Audison, Mosconi, Focal, Alpine, JBL ve diğerleri), o amfiye uygun hazır ayarlar gelsin.",
+  "surumNotlari": "6.9: Ekolayzıra 5 yeni tasarım geldi: Obsidyen Bakır, Aurora Cam, Yumuşak Müzik, Neon Zirve, Gün Batımı Camı. Ekolayzırda Görünüm düğmesinden istediğini seç.",
   "temaSirasi": [
    "col",
    "aksam",
@@ -15,7 +15,7 @@
   ],
   "varsayilanTema": "col"
  },
- "surum": 5,
+ "surum": 6,
  "temalar": [
   {
    "boyut": 395999,
@@ -91,11 +91,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9830028,
-  "dosya": "apk/teyptus-14.apk",
-  "notlar": "6.8: Ekolayzıra amfi seçimi eklendi. Amfi markanızı seçin (STEG, Helix, Audison, Mosconi, Focal, Alpine, JBL ve diğerleri), o amfiye uygun hazır ayarlar gelsin.",
-  "sha256": "58e0c12f38529ef76de3dda0504f2472cca1a148b56cfba2dd90533d89abd548",
-  "surumAdi": "6.8",
-  "surumKodu": 14
+  "boyut": 11288837,
+  "dosya": "apk/teyptus-15.apk",
+  "notlar": "6.9: Ekolayzıra 5 yeni tasarım geldi: Obsidyen Bakır, Aurora Cam, Yumuşak Müzik, Neon Zirve, Gün Batımı Camı. Ekolayzırda Görünüm düğmesinden istediğini seç.",
+  "sha256": "b631f675913e1a1b4095b3b2ccb6fa3aeebcad822e153bc0eabfa1e5e4b02a84",
+  "surumAdi": "6.9",
+  "surumKodu": 15
  }
 }

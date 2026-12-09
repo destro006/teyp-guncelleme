@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "6.7: Ekolayzır, yeni görselleştirici paketi (8 stil, ışık hâlesi), görselleştirici ayarları ve özel renkler. Ayarlar için ana ekrandaki görselleştiriciye basılı tutun.",
+  "surumNotlari": "6.8: Ekolayzıra amfi seçimi eklendi. Amfi markanızı seçin (STEG, Helix, Audison, Mosconi, Focal, Alpine, JBL ve diğerleri), o amfiye uygun hazır ayarlar gelsin.",
   "temaSirasi": [
    "col",
    "aksam",
@@ -15,7 +15,7 @@
   ],
   "varsayilanTema": "col"
  },
- "surum": 4,
+ "surum": 5,
  "temalar": [
   {
    "boyut": 395999,
@@ -91,11 +91,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9825932,
-  "dosya": "apk/teyptus-13.apk",
-  "notlar": "6.7: Ekolayzır, yeni görselleştirici paketi (8 stil, ışık hâlesi), görselleştirici ayarları ve özel renkler. Ayarlar için ana ekrandaki görselleştiriciye basılı tutun.",
-  "sha256": "2e9a7aef03e111d52ae5f27e96fef9ff8218c58d1844ba7749036adfad6911be",
-  "surumAdi": "6.7",
-  "surumKodu": 13
+  "boyut": 9830028,
+  "dosya": "apk/teyptus-14.apk",
+  "notlar": "6.8: Ekolayzıra amfi seçimi eklendi. Amfi markanızı seçin (STEG, Helix, Audison, Mosconi, Focal, Alpine, JBL ve diğerleri), o amfiye uygun hazır ayarlar gelsin.",
+  "sha256": "58e0c12f38529ef76de3dda0504f2472cca1a148b56cfba2dd90533d89abd548",
+  "surumAdi": "6.8",
+  "surumKodu": 14
  }
 }

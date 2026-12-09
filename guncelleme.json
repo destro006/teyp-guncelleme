@@ -1,101 +1,119 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "6.9: Ekolayzıra 5 yeni tasarım geldi: Obsidyen Bakır, Aurora Cam, Yumuşak Müzik, Neon Zirve, Gün Batımı Camı. Ekolayzırda Görünüm düğmesinden istediğini seç.",
+  "surumNotlari": "7.0: Eski 9 tema kaldırıldı, yerine 11 yeni cam tema geldi (Gün Batımı, Tapınak, Dağ Çemberi, Kağıt Göl, Savana, Pastel Dağ, Piyano, Lavanta, Kaya, Nehir, Teras); simgeler arkadan ışıklı cam küre. Alttaki saat çubuğu artık Teyp ekranlarında temayla kaplanıyor (Kontrol paneli > Görünüm'den kapatılabilir, yüksekliği ayarlanabilir).",
   "temaSirasi": [
-   "col",
-   "aksam",
-   "buz",
-   "orman",
-   "opal",
-   "neon",
-   "aurora",
-   "grafit",
-   "kil"
+   "gunbatimi",
+   "kale",
+   "dagcember",
+   "kagit",
+   "savana",
+   "neondag",
+   "piyano",
+   "lavanta",
+   "kaya",
+   "nehir",
+   "teras"
   ],
-  "varsayilanTema": "col"
+  "varsayilanTema": "gunbatimi"
  },
- "surum": 6,
+ "surum": 7,
  "temalar": [
   {
-   "boyut": 395999,
-   "dosya": "temalar/aksam-1.zip",
-   "icerik": "65b0da12d9fe1badbfbeb41463f882f86199207de497e3b14ffbf61ea5b2b39e",
-   "id": "aksam",
-   "sha256": "04b52bf3828834a7f53d8c1af29d56803b4716b6b4e5a7155293a560cf5a8c8f",
+   "boyut": 714855,
+   "dosya": "temalar/dagcember-1.zip",
+   "icerik": "37067732474708cdfaa83578d9f07cebb6973bf002cae11694dc2ac03ee490f4",
+   "id": "dagcember",
+   "sha256": "1f90e08bcc156f461452a7f81ede13c5b79a6996a1ea179e656e74386c77b533",
    "surum": 1
   },
   {
-   "boyut": 261421,
-   "dosya": "temalar/aurora-1.zip",
-   "icerik": "641c3f9f5e06ff9135325ce0662f7ee6bf02542ca29d09504550a9c3d92a5253",
-   "id": "aurora",
-   "sha256": "1e6b7331aa130e7d3e5be26431d1bd2122d1c878830f718caf9ffb9e730d826f",
+   "boyut": 658628,
+   "dosya": "temalar/gunbatimi-1.zip",
+   "icerik": "17e7226625805fa8cd3f79fd84711d115509f831bf71c8140016e3f8349a8592",
+   "id": "gunbatimi",
+   "sha256": "a87ee4200a22183f76baec2951ef3e80557c95dd8e73d25935494d82f4b90087",
    "surum": 1
   },
   {
-   "boyut": 312510,
-   "dosya": "temalar/buz-1.zip",
-   "icerik": "6497835e3049ab25d1a5ba93104376312409f9ba1f220be4a887ca1516888601",
-   "id": "buz",
-   "sha256": "cb1184b86dc3b976f13f4be07c6d84679d6fba97b09d8c8e2019fa2ed66da181",
+   "boyut": 630854,
+   "dosya": "temalar/kagit-1.zip",
+   "icerik": "d369502760de5c1eb35eddca45b52e2ecdcb33915de27c185f8d36db5a861c57",
+   "id": "kagit",
+   "sha256": "a79e82ec3e06704aa4bf76706f98dad4791dcd297db24d03a632dd5bd65d179c",
    "surum": 1
   },
   {
-   "boyut": 335783,
-   "dosya": "temalar/col-1.zip",
-   "icerik": "7580a285c4b443b7b0c615c4c1cecd7ed7ac6c72668859f2a622930a52c0f1fe",
-   "id": "col",
-   "sha256": "fffac98c60c8bb0ccde6887ea6682f446256971081a011b5addcb222f9f9aeca",
+   "boyut": 824007,
+   "dosya": "temalar/kale-1.zip",
+   "icerik": "29c90d03a3462f1bf2171e3bb9ce870d9fcac6c5361459207919202655a7de8e",
+   "id": "kale",
+   "sha256": "94facc8d03e516a4be71988247ee5adb30c065599b79ea88fac2902e1e52e4ce",
    "surum": 1
   },
   {
-   "boyut": 197115,
-   "dosya": "temalar/grafit-1.zip",
-   "icerik": "3aa6d4136a589a7d35ea9f6b5ac1ce3ad20c32d31f0116e6a7ca083b12285dfb",
-   "id": "grafit",
-   "sha256": "8a0b9916e5ff39ed29eedf66e1d66e1bcdf200688713a8d17bbcc87b965763f8",
+   "boyut": 682401,
+   "dosya": "temalar/kaya-1.zip",
+   "icerik": "6fef063673f1ef449924ecb46ea146ce5de67db397692b3781bf91306567a24b",
+   "id": "kaya",
+   "sha256": "f1e53d1d5f9f92d56f28d6b59e75569f9baa45de4e04eb00bebf253344ee9ffb",
    "surum": 1
   },
   {
-   "boyut": 298835,
-   "dosya": "temalar/kil-1.zip",
-   "icerik": "6e656529cc35ccb4120e28f01524de6eb94de147a98556c59227123a3fe57626",
-   "id": "kil",
-   "sha256": "0099d83510a9c0ccda296ab2ac69c20fd948aa51ab29c72a3f05713dd25d12d8",
+   "boyut": 555853,
+   "dosya": "temalar/lavanta-1.zip",
+   "icerik": "7f005511d9260adaff8a2ed820277b906145abaabb9102d47d7f4e70538b8ab5",
+   "id": "lavanta",
+   "sha256": "58762012012d1dbd5de1305f16102b6107f9e55f996a08f51f3c4d44b67ed746",
    "surum": 1
   },
   {
-   "boyut": 291663,
-   "dosya": "temalar/neon-1.zip",
-   "icerik": "747d88f86ae10c59b6e31c1b24e5e0e6bc97566a1b260022b8f2b6e984e04e55",
-   "id": "neon",
-   "sha256": "d81b572b488bdf82c2b95927ab6114ae94c7bafa91ba023b490a4819752bb81d",
+   "boyut": 674046,
+   "dosya": "temalar/nehir-1.zip",
+   "icerik": "c74aa759cd99d287c1f7ebecaa1204ec49d27f9ee085df20693f75fc69c1711f",
+   "id": "nehir",
+   "sha256": "e2d2d92d5c529ad6d757fd9c11864d5d81bf9878465728b47958a16d67dd41ae",
    "surum": 1
   },
   {
-   "boyut": 382817,
-   "dosya": "temalar/opal-1.zip",
-   "icerik": "eb695ccc38245f170236fbd255fdd0dff23c8574dfb78fda55dd34ac38f97666",
-   "id": "opal",
-   "sha256": "3f0bbfaa752769b9e6e43448314b38b7ebf7b0a75d231c2b505df7c385ecf0e3",
+   "boyut": 599971,
+   "dosya": "temalar/neondag-1.zip",
+   "icerik": "74d73eb0a7988faae5fe6e5d84c43c43881e03699c6266a4ca72fe98b7eee73c",
+   "id": "neondag",
+   "sha256": "ef00c8621051d14b2cc656cae948969a4b2910a8cec0fd8beb42f313add8f96d",
    "surum": 1
   },
   {
-   "boyut": 261148,
-   "dosya": "temalar/orman-1.zip",
-   "icerik": "39c9efe55d90e6b926a174a326ff2577302ad87db5587cb96df71908a06f7234",
-   "id": "orman",
-   "sha256": "166e80012cc4a9d607b9bea1b334095fc9b6e94d8c6c073caeb2db597003c946",
+   "boyut": 654655,
+   "dosya": "temalar/piyano-1.zip",
+   "icerik": "0fb7797072ae4dd392116834185c0e4381ab8f77e95db6e256d283908eeec7ef",
+   "id": "piyano",
+   "sha256": "5e24ea494204b5382b27d7132b482d8a18606a4f5e223de2c347a0452d6dfcc9",
+   "surum": 1
+  },
+  {
+   "boyut": 631743,
+   "dosya": "temalar/savana-1.zip",
+   "icerik": "00250d03565c574fbc8ba64eec68f45d432f50a34e7ab796d3304cf64c3aa2ed",
+   "id": "savana",
+   "sha256": "fe71e94f986ac7c2b15518fa95a581be029fb96d6ccdf8310a4c2c23e59c4781",
+   "surum": 1
+  },
+  {
+   "boyut": 689707,
+   "dosya": "temalar/teras-1.zip",
+   "icerik": "9a546ac45ffe564f2be6c09a5018a7f2545fd6bdc6de41995b3534df91ed6084",
+   "id": "teras",
+   "sha256": "c598b7f74ed8dd751b686de35b837ae3f078362b103d7075841ad87d431d266d",
    "surum": 1
   }
  ],
  "uygulama": {
-  "boyut": 11288837,
-  "dosya": "apk/teyptus-15.apk",
-  "notlar": "6.9: Ekolayzıra 5 yeni tasarım geldi: Obsidyen Bakır, Aurora Cam, Yumuşak Müzik, Neon Zirve, Gün Batımı Camı. Ekolayzırda Görünüm düğmesinden istediğini seç.",
-  "sha256": "b631f675913e1a1b4095b3b2ccb6fa3aeebcad822e153bc0eabfa1e5e4b02a84",
-  "surumAdi": "6.9",
-  "surumKodu": 15
+  "boyut": 15764261,
+  "dosya": "apk/teyptus-16.apk",
+  "notlar": "7.0: Eski 9 tema kaldırıldı, yerine 11 yeni cam tema geldi (Gün Batımı, Tapınak, Dağ Çemberi, Kağıt Göl, Savana, Pastel Dağ, Piyano, Lavanta, Kaya, Nehir, Teras); simgeler arkadan ışıklı cam küre. Alttaki saat çubuğu artık Teyp ekranlarında temayla kaplanıyor (Kontrol paneli > Görünüm'den kapatılabilir, yüksekliği ayarlanabilir).",
+  "sha256": "d269905ecf81b272f5c40a335eb76b30b0087d7a2dd2a78e01db699ba7bc8e11",
+  "surumAdi": "7.0",
+  "surumKodu": 16
  }
 }

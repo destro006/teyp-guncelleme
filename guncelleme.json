@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "Her Android cihaza uyum, yeni APK olmadan güncelleme.",
+  "surumNotlari": "6.7: Ekolayzır, yeni görselleştirici paketi (8 stil, ışık hâlesi), görselleştirici ayarları ve özel renkler. Ayarlar için ana ekrandaki görselleştiriciye basılı tutun.",
   "temaSirasi": [
    "col",
    "aksam",
@@ -15,7 +15,7 @@
   ],
   "varsayilanTema": "col"
  },
- "surum": 3,
+ "surum": 4,
  "temalar": [
   {
    "boyut": 395999,
@@ -91,11 +91,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 3025633,
-  "dosya": "apk/teyptus-7.apk",
-  "notlar": "Her Android cihaza uyum, yeni APK olmadan güncelleme.",
-  "sha256": "5a312286d2185edbe946d9de5c20b40720822f27dee7cf7466a7851e5c306a82",
-  "surumAdi": "6.1",
-  "surumKodu": 7
+  "boyut": 9825932,
+  "dosya": "apk/teyptus-13.apk",
+  "notlar": "6.7: Ekolayzır, yeni görselleştirici paketi (8 stil, ışık hâlesi), görselleştirici ayarları ve özel renkler. Ayarlar için ana ekrandaki görselleştiriciye basılı tutun.",
+  "sha256": "2e9a7aef03e111d52ae5f27e96fef9ff8218c58d1844ba7749036adfad6911be",
+  "surumAdi": "6.7",
+  "surumKodu": 13
  }
 }

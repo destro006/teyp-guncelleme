@@ -15,7 +15,7 @@
   ],
   "varsayilanTema": "col"
  },
- "surum": 1,
+ "surum": 2,
  "temalar": [
   {
    "boyut": 395999,
@@ -91,11 +91,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 2996961,
-  "dosya": "apk/teyptus-5.apk",
+  "boyut": 3013345,
+  "dosya": "apk/teyptus-6.apk",
   "notlar": "Her Android cihaza uyum, yeni APK olmadan güncelleme.",
-  "sha256": "b9fb8f443ac8f5b5678cfb2f9b5751815926974458e6c5a9942bb84b5803de5e",
-  "surumAdi": "5.0",
-  "surumKodu": 5
+  "sha256": "1334cee9b38b509bb11a72a29fd69e7d8e48753d111aad858cb00a5964841cd2",
+  "surumAdi": "6.0",
+  "surumKodu": 6
  }
 }

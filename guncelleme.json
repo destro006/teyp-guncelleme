@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "7.3: Tasarım ana ekranlarına sol ve sağ dock geldi: \"Ekle\" ile istediğin uygulamayı ya da özelliği koy, basılı tutarak değiştir, taşı, kaldır (Kontrol panelinden kapatılabilir). Ekolayzırda bantların üst üste binmesi düzeltildi; tüm sese izin vermeyen teyplerde ekolayzır kendiliğinden uygulama bazlı moda geçer. Alttaki saat şeridi temanın görünümüyle çizilir. Uzun şarkı adları artık tuşların üstüne binmiyor.",
+  "surumNotlari": "7.4: Kenar dock'ları artık her temanın kendi tasarımıyla çiziliyor: 3D temalarda temanın cam paneli ve simge yuvaları, düz temalarda sayfanın kendi kart ve düğme stili. Etiketler kısaldı (Uygulama, Panel, Ses), yazı ve simgeler her temada okunacak kontrastta.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "surum": 9,
+ "surum": 10,
  "temalar": [
   {
    "boyut": 721381,
@@ -120,11 +120,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 26220160,
-  "dosya": "apk/teyptus-19.apk",
-  "notlar": "7.3: Tasarım ana ekranlarına sol ve sağ dock geldi: \"Ekle\" ile istediğin uygulamayı ya da özelliği koy, basılı tutarak değiştir, taşı, kaldır (Kontrol panelinden kapatılabilir). Ekolayzırda bantların üst üste binmesi düzeltildi; tüm sese izin vermeyen teyplerde ekolayzır kendiliğinden uygulama bazlı moda geçer. Alttaki saat şeridi temanın görünümüyle çizilir. Uzun şarkı adları artık tuşların üstüne binmiyor.",
-  "sha256": "a3edcd82586779f28d1ef8c4456adf2c27e1f49771c1996e7dde1f29e790f351",
-  "surumAdi": "7.3",
-  "surumKodu": 19
+  "boyut": 27471257,
+  "dosya": "apk/teyptus-20.apk",
+  "notlar": "7.4: Kenar dock'ları artık her temanın kendi tasarımıyla çiziliyor: 3D temalarda temanın cam paneli ve simge yuvaları, düz temalarda sayfanın kendi kart ve düğme stili. Etiketler kısaldı (Uygulama, Panel, Ses), yazı ve simgeler her temada okunacak kontrastta.",
+  "sha256": "1819707c39c1f45bbd190247a644d5ad357c84aeb6f84bb14843fc3adabfce05",
+  "surumAdi": "7.4",
+  "surumKodu": 20
  }
 }

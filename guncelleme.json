@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "7.2: Önceki 11 tema korunurken 11 yeni 3D cam ve manzara teması eklendi. Her yeni temanın ayrı gerçekçi arka planı, ikon paketi, canlı saat/hava/müzik katmanı ve dokunmatik kısa yolları var. 3D ekranlarda düğmeler cam yuvalarına oturtuldu, dokunma alanları büyütüldü; Lavanta ve Piyano görselleri düzeltildi.",
+  "surumNotlari": "7.3: Tasarım ana ekranlarına sol ve sağ dock geldi: \"Ekle\" ile istediğin uygulamayı ya da özelliği koy, basılı tutarak değiştir, taşı, kaldır (Kontrol panelinden kapatılabilir). Ekolayzırda bantların üst üste binmesi düzeltildi; tüm sese izin vermeyen teyplerde ekolayzır kendiliğinden uygulama bazlı moda geçer. Alttaki saat şeridi temanın görünümüyle çizilir. Uzun şarkı adları artık tuşların üstüne binmiyor.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "surum": 8,
+ "surum": 9,
  "temalar": [
   {
    "boyut": 721381,
@@ -120,11 +120,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 26207797,
-  "dosya": "apk/teyptus-18.apk",
-  "notlar": "7.2: Önceki 11 tema korunurken 11 yeni 3D cam ve manzara teması eklendi. Her yeni temanın ayrı gerçekçi arka planı, ikon paketi, canlı saat/hava/müzik katmanı ve dokunmatik kısa yolları var. 3D ekranlarda düğmeler cam yuvalarına oturtuldu, dokunma alanları büyütüldü; Lavanta ve Piyano görselleri düzeltildi.",
-  "sha256": "19d435b24fd7dc572b16c61b6dbed76ed95ef2b9ce27e12182fe2a52cfdaaf8f",
-  "surumAdi": "7.2",
-  "surumKodu": 18
+  "boyut": 26220160,
+  "dosya": "apk/teyptus-19.apk",
+  "notlar": "7.3: Tasarım ana ekranlarına sol ve sağ dock geldi: \"Ekle\" ile istediğin uygulamayı ya da özelliği koy, basılı tutarak değiştir, taşı, kaldır (Kontrol panelinden kapatılabilir). Ekolayzırda bantların üst üste binmesi düzeltildi; tüm sese izin vermeyen teyplerde ekolayzır kendiliğinden uygulama bazlı moda geçer. Alttaki saat şeridi temanın görünümüyle çizilir. Uzun şarkı adları artık tuşların üstüne binmiyor.",
+  "sha256": "a3edcd82586779f28d1ef8c4456adf2c27e1f49771c1996e7dde1f29e790f351",
+  "surumAdi": "7.3",
+  "surumKodu": 19
  }
 }

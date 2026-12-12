@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "7.0: Eski 9 tema kaldırıldı, yerine 11 yeni cam tema geldi (Gün Batımı, Tapınak, Dağ Çemberi, Kağıt Göl, Savana, Pastel Dağ, Piyano, Lavanta, Kaya, Nehir, Teras); simgeler arkadan ışıklı cam küre. Alttaki saat çubuğu artık Teyp ekranlarında temayla kaplanıyor (Kontrol paneli > Görünüm'den kapatılabilir, yüksekliği ayarlanabilir).",
+  "surumNotlari": "7.2: Önceki 11 tema korunurken 11 yeni 3D cam ve manzara teması eklendi. Her yeni temanın ayrı gerçekçi arka planı, ikon paketi, canlı saat/hava/müzik katmanı ve dokunmatik kısa yolları var. 3D ekranlarda düğmeler cam yuvalarına oturtuldu, dokunma alanları büyütüldü; Lavanta ve Piyano görselleri düzeltildi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -13,107 +13,118 @@
    "lavanta",
    "kaya",
    "nehir",
-   "teras"
+   "teras",
+   "gunbatimi3d",
+   "kale3d",
+   "dagcember3d",
+   "kagit3d",
+   "savana3d",
+   "neondag3d",
+   "piyano3d",
+   "lavanta3d",
+   "kaya3d",
+   "nehir3d",
+   "teras3d"
   ],
   "varsayilanTema": "gunbatimi"
  },
- "surum": 7,
+ "surum": 8,
  "temalar": [
   {
-   "boyut": 714855,
-   "dosya": "temalar/dagcember-1.zip",
-   "icerik": "37067732474708cdfaa83578d9f07cebb6973bf002cae11694dc2ac03ee490f4",
+   "boyut": 721381,
+   "dosya": "temalar/dagcember-2.zip",
+   "icerik": "01268f9c0d726354985869965c2deb741bfbcdfe8607ccbf172e90da3246bc2e",
    "id": "dagcember",
-   "sha256": "1f90e08bcc156f461452a7f81ede13c5b79a6996a1ea179e656e74386c77b533",
-   "surum": 1
+   "sha256": "5c2920e765fe0cabeef65a8cdfcba13136e491c99b37f1db5c5257a0e7b22bb9",
+   "surum": 2
   },
   {
-   "boyut": 658628,
-   "dosya": "temalar/gunbatimi-1.zip",
-   "icerik": "17e7226625805fa8cd3f79fd84711d115509f831bf71c8140016e3f8349a8592",
+   "boyut": 662110,
+   "dosya": "temalar/gunbatimi-2.zip",
+   "icerik": "f9246ba647925ae6b446b8833e875548532af18427914515fb1d6da10a7c663b",
    "id": "gunbatimi",
-   "sha256": "a87ee4200a22183f76baec2951ef3e80557c95dd8e73d25935494d82f4b90087",
-   "surum": 1
+   "sha256": "9c4b3fcb5426dae929a74b307526c7c1a16a286cc3663347254bd92fc0ff4f2f",
+   "surum": 2
   },
   {
-   "boyut": 630854,
-   "dosya": "temalar/kagit-1.zip",
-   "icerik": "d369502760de5c1eb35eddca45b52e2ecdcb33915de27c185f8d36db5a861c57",
+   "boyut": 636250,
+   "dosya": "temalar/kagit-2.zip",
+   "icerik": "ddff882271f223bce937b8c579aa33ef1bae096cba56a144a6c8af5433c29379",
    "id": "kagit",
-   "sha256": "a79e82ec3e06704aa4bf76706f98dad4791dcd297db24d03a632dd5bd65d179c",
-   "surum": 1
+   "sha256": "26e62bd13f50fe21ad98ac90d3e5945b46f8aaf4f772727430c5621fcd3fd971",
+   "surum": 2
   },
   {
-   "boyut": 824007,
-   "dosya": "temalar/kale-1.zip",
-   "icerik": "29c90d03a3462f1bf2171e3bb9ce870d9fcac6c5361459207919202655a7de8e",
+   "boyut": 828722,
+   "dosya": "temalar/kale-2.zip",
+   "icerik": "067985927c7341611b0f4bce1e7bb4243e7483573ee37503e519d719e7b1eea5",
    "id": "kale",
-   "sha256": "94facc8d03e516a4be71988247ee5adb30c065599b79ea88fac2902e1e52e4ce",
-   "surum": 1
+   "sha256": "1dc5ecac12a70f66f1ff173bb5ba1d68380e577519cb0338b4ea1f941905ead2",
+   "surum": 2
   },
   {
-   "boyut": 682401,
-   "dosya": "temalar/kaya-1.zip",
-   "icerik": "6fef063673f1ef449924ecb46ea146ce5de67db397692b3781bf91306567a24b",
+   "boyut": 685737,
+   "dosya": "temalar/kaya-2.zip",
+   "icerik": "bd337a6c4f775e9cf1ebfd845e80762502d017cf4ae067ab4a93f096b8ec6a8b",
    "id": "kaya",
-   "sha256": "f1e53d1d5f9f92d56f28d6b59e75569f9baa45de4e04eb00bebf253344ee9ffb",
-   "surum": 1
+   "sha256": "70792f4e72c0dde9060f429b8adc3d354264fa2412d45ef7a5733e81bc5977ab",
+   "surum": 2
   },
   {
-   "boyut": 555853,
-   "dosya": "temalar/lavanta-1.zip",
-   "icerik": "7f005511d9260adaff8a2ed820277b906145abaabb9102d47d7f4e70538b8ab5",
+   "boyut": 556699,
+   "dosya": "temalar/lavanta-2.zip",
+   "icerik": "39578ff31e76486ace2fa20d83af76d7c97b5d8f371c40ceeebda8286dabc40c",
    "id": "lavanta",
-   "sha256": "58762012012d1dbd5de1305f16102b6107f9e55f996a08f51f3c4d44b67ed746",
-   "surum": 1
+   "sha256": "4263c6d0a9cc334ea05c4cad6b29d74b3cc299cd4594d963d06b65152c7e2025",
+   "surum": 2
   },
   {
-   "boyut": 674046,
-   "dosya": "temalar/nehir-1.zip",
-   "icerik": "c74aa759cd99d287c1f7ebecaa1204ec49d27f9ee085df20693f75fc69c1711f",
+   "boyut": 674533,
+   "dosya": "temalar/nehir-2.zip",
+   "icerik": "80c6e8b3ccead4eb6e2c643a5ba8b666cc829f1cfb5116a4db68a529f026034b",
    "id": "nehir",
-   "sha256": "e2d2d92d5c529ad6d757fd9c11864d5d81bf9878465728b47958a16d67dd41ae",
-   "surum": 1
+   "sha256": "308cc8d28a498890e851d89c1193e766469ca35ab74870b8f91467859ea3f61d",
+   "surum": 2
   },
   {
-   "boyut": 599971,
-   "dosya": "temalar/neondag-1.zip",
-   "icerik": "74d73eb0a7988faae5fe6e5d84c43c43881e03699c6266a4ca72fe98b7eee73c",
+   "boyut": 602344,
+   "dosya": "temalar/neondag-2.zip",
+   "icerik": "99e54a8e253bb659656b8ca454ac7239328ce9129f100fe8c1423533fa94020b",
    "id": "neondag",
-   "sha256": "ef00c8621051d14b2cc656cae948969a4b2910a8cec0fd8beb42f313add8f96d",
-   "surum": 1
+   "sha256": "ca6b2a6ea203fd2def374e841fec56f6b1ce436da0ab70ffaa3edcfa66d85950",
+   "surum": 2
   },
   {
-   "boyut": 654655,
-   "dosya": "temalar/piyano-1.zip",
-   "icerik": "0fb7797072ae4dd392116834185c0e4381ab8f77e95db6e256d283908eeec7ef",
+   "boyut": 656686,
+   "dosya": "temalar/piyano-2.zip",
+   "icerik": "b14d0bdf6b6ed312c2931666fab5cbb334a9b6fb1173a481d3d456894252624f",
    "id": "piyano",
-   "sha256": "5e24ea494204b5382b27d7132b482d8a18606a4f5e223de2c347a0452d6dfcc9",
-   "surum": 1
+   "sha256": "c8e94b2158889731cfb788c882f14566882960f211bfdf6218393348e076f50a",
+   "surum": 2
   },
   {
-   "boyut": 631743,
-   "dosya": "temalar/savana-1.zip",
-   "icerik": "00250d03565c574fbc8ba64eec68f45d432f50a34e7ab796d3304cf64c3aa2ed",
+   "boyut": 636519,
+   "dosya": "temalar/savana-2.zip",
+   "icerik": "444db30fe5bb97e4221f332ebeba14cff491a9a688658d4e6d2772d1dd7c6bf9",
    "id": "savana",
-   "sha256": "fe71e94f986ac7c2b15518fa95a581be029fb96d6ccdf8310a4c2c23e59c4781",
-   "surum": 1
+   "sha256": "31343a3e496b179727bc37316a50ac6a44937e09d4fa31b5e75730089db63243",
+   "surum": 2
   },
   {
-   "boyut": 689707,
-   "dosya": "temalar/teras-1.zip",
-   "icerik": "9a546ac45ffe564f2be6c09a5018a7f2545fd6bdc6de41995b3534df91ed6084",
+   "boyut": 690598,
+   "dosya": "temalar/teras-2.zip",
+   "icerik": "2068a7c0b7867a912893bf394d5a76b7c59b7063ad084a66d70da64e3d29cb51",
    "id": "teras",
-   "sha256": "c598b7f74ed8dd751b686de35b837ae3f078362b103d7075841ad87d431d266d",
-   "surum": 1
+   "sha256": "4cd86f6e6a1f0640acb60362efdbf5031129f64985f04634c7a38f3f0afa45a4",
+   "surum": 2
   }
  ],
  "uygulama": {
-  "boyut": 15764261,
-  "dosya": "apk/teyptus-16.apk",
-  "notlar": "7.0: Eski 9 tema kaldırıldı, yerine 11 yeni cam tema geldi (Gün Batımı, Tapınak, Dağ Çemberi, Kağıt Göl, Savana, Pastel Dağ, Piyano, Lavanta, Kaya, Nehir, Teras); simgeler arkadan ışıklı cam küre. Alttaki saat çubuğu artık Teyp ekranlarında temayla kaplanıyor (Kontrol paneli > Görünüm'den kapatılabilir, yüksekliği ayarlanabilir).",
-  "sha256": "d269905ecf81b272f5c40a335eb76b30b0087d7a2dd2a78e01db699ba7bc8e11",
-  "surumAdi": "7.0",
-  "surumKodu": 16
+  "boyut": 26207797,
+  "dosya": "apk/teyptus-18.apk",
+  "notlar": "7.2: Önceki 11 tema korunurken 11 yeni 3D cam ve manzara teması eklendi. Her yeni temanın ayrı gerçekçi arka planı, ikon paketi, canlı saat/hava/müzik katmanı ve dokunmatik kısa yolları var. 3D ekranlarda düğmeler cam yuvalarına oturtuldu, dokunma alanları büyütüldü; Lavanta ve Piyano görselleri düzeltildi.",
+  "sha256": "19d435b24fd7dc572b16c61b6dbed76ed95ef2b9ce27e12182fe2a52cfdaaf8f",
+  "surumAdi": "7.2",
+  "surumKodu": 18
  }
 }

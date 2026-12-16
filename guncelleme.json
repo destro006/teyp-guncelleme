@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "7.7: Bildirim erişimi düzeltmesi (izin verildiği hâlde “İzin ver” görünmesi ve şarkı adının gelmemesi giderildi; servis güncellemeden sonra kendiliğinden yeniden bağlanır). Bluetooth sayfası teybin ayrı telefon modülünü tanıyor; telefon eşleştirmesi modüle yönlendiriliyor, Android Bluetooth yalnızca aksesuarlar için. Mağazadaki 15 yazılım baştan geliştirildi (sürüm 2.0): OBD yolculuk bilgisayarı ve yakıt tüketimi, rota haritalı Yol Bilgisayarı, Yakıt ve Giderler, Bakım ve Belgeler, OpenStreetMap kamera indirmeli Uyarı Noktaları, şarkı adı gösteren Radyo, dahili müzik çalarlı Dosya Merkezi, konuşarak yazılı Notlar ve daha fazlası.",
+  "surumNotlari": "7.8: Bluetooth ve Mikrofon DSP yenilendi — teybin MCU telefon modülüyle (FYT, Topway, TS10, MTCD, XYAuto) çakışma giderildi, WhatsApp kalitesinde VOICE_COMMUNICATION DSP (AEC/NS/AGC), +18 dB mikrofon kazanç yükseltici (Gain Boost), canlı dBFS geri-dinleme testi ve telefon + OBD-II çift Bluetooth izolasyonu eklendi. Ana ekran müzik motoru çift katmanlı hale getirildi (MediaSession + AVRCP/MCU Radyo/BT yayınları, açılışta kayıpsız önbellek, ilerleme çubuğu sarma ve sıradaki parça gösterimi). Yerleşik OBD-II ve Araç Telemetri Paneli (Klasik BT SPP, BLE GATT ve Wi-Fi ELM327; canlı hız, devir, hararet, akü voltajı, yakıt, DTC arıza okuma/silme ve GPS hız/kilometre yedeği) eklendi. Android TV tam kumanda (D-Pad) odak gezinmesi ve Sistem Uyumluluk / İzin Sihirbazı eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -847,7 +847,7 @@
    }
   ]
  },
- "surum": 13,
+ "surum": 14,
  "temalar": [
   {
    "boyut": 721381,
@@ -939,11 +939,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 3700971,
-  "dosya": "apk/teyptus-23.apk",
-  "notlar": "7.7: Bildirim erişimi düzeltmesi (izin verildiği hâlde “İzin ver” görünmesi ve şarkı adının gelmemesi giderildi; servis güncellemeden sonra kendiliğinden yeniden bağlanır). Bluetooth sayfası teybin ayrı telefon modülünü tanıyor; telefon eşleştirmesi modüle yönlendiriliyor, Android Bluetooth yalnızca aksesuarlar için. Mağazadaki 15 yazılım baştan geliştirildi (sürüm 2.0): OBD yolculuk bilgisayarı ve yakıt tüketimi, rota haritalı Yol Bilgisayarı, Yakıt ve Giderler, Bakım ve Belgeler, OpenStreetMap kamera indirmeli Uyarı Noktaları, şarkı adı gösteren Radyo, dahili müzik çalarlı Dosya Merkezi, konuşarak yazılı Notlar ve daha fazlası.",
-  "sha256": "a25c20ea220e16e245e05454b8e6e51f3c70bc4b72f18f54ece09994e10a2dd8",
-  "surumAdi": "7.7",
-  "surumKodu": 23
+  "boyut": 3754352,
+  "dosya": "apk/teyptus-24.apk",
+  "notlar": "7.8: Bluetooth ve Mikrofon DSP yenilendi — teybin MCU telefon modülüyle (FYT, Topway, TS10, MTCD, XYAuto) çakışma giderildi, WhatsApp kalitesinde VOICE_COMMUNICATION DSP (AEC/NS/AGC), +18 dB mikrofon kazanç yükseltici (Gain Boost), canlı dBFS geri-dinleme testi ve telefon + OBD-II çift Bluetooth izolasyonu eklendi. Ana ekran müzik motoru çift katmanlı hale getirildi (MediaSession + AVRCP/MCU Radyo/BT yayınları, açılışta kayıpsız önbellek, ilerleme çubuğu sarma ve sıradaki parça gösterimi). Yerleşik OBD-II ve Araç Telemetri Paneli (Klasik BT SPP, BLE GATT ve Wi-Fi ELM327; canlı hız, devir, hararet, akü voltajı, yakıt, DTC arıza okuma/silme ve GPS hız/kilometre yedeği) eklendi. Android TV tam kumanda (D-Pad) odak gezinmesi ve Sistem Uyumluluk / İzin Sihirbazı eklendi.",
+  "sha256": "b012e18d7a63e74cdfc926856bfa8813eff4ac0567ccf2dbfa676d343a72dfee",
+  "surumAdi": "7.8",
+  "surumKodu": 24
  }
 }

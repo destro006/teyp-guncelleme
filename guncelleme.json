@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "7.9: Sistem geneli 3D Kristal Cam Dinamik Müzik Adası eklendi — ana ekrandan çıktığınızda hem iç ekranlarda (izin gerektirmeden) hem de Google Maps / Yandex Navi üzerinde (üstte gösterme izniyle) albüm kapağı, 3 çubuklu canlı ses dalgası, kayan şarkı adı, hızlı Oynat/Sonraki tuşları, dokununca açılan geniş kontrol kartı (sarma çubuğu + ses ayarı), yatay sürükleme ve 60 sn yukarı kaydırma sekmesiyle çalışır. Uygulama Mağazası ve Modül Merkezi 3D cam kartlar, arama/kategoriler, uyumluluk rozetleri ve sessiz root kurucusuyla yenilendi; 15 mağaza yazılımı v3.0'a yükseltildi. Akustik Kokpit (60fps spektrum + hıza duyarlı ses), Servis & Kara Kutu Sefer Defteri, QR Köprüsü ve Güneş Senkronlu Gece Karartması + Eğim/G-Kuvveti + OLED Ambient Lounge eklendi.",
+  "surumNotlari": "8.0: Ekolayzır çift katmanlı bağlanma (oturum 0 + aktif uygulama ses oturumları) ve BassBoost desteğiyle onarıldı. Teyp açıldığında YouTube Music arka planda otomatik başlatılır ve parça adı, sanatçı, kapak bilgisi doğrudan ana ekran orta oynatıcısına ve Dinamik Müzik Adası'na aktarılır. Yazılım bölümündeki Hız Ses (com.teyptus.hizses v3.1) başlangıçta otomatik çalışır. Dinamik Müzik Adası varsayılan olarak etkinleştirildi (Sürekli kipi). Ana ekranda müzik kontrollerinin yanındaki navigasyon düğmesi doğrudan yüklü harita uygulamasını açacak şekilde düzeltildi. API veya token gerektirmeyen, bağlam belleği, bulanık eşleştirme ve bileşik komut destekli Türkçe Yerel Yapay Zeka Asistanı entegre edildi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -654,16 +654,16 @@
     "aciklama": "Hız arttıkça müzik sesini azar azar yükseltir, yavaşlayınca geri indirir. Yüksek hızda yol uğultusunun bastırdığı frekansları ekolayzırda telafi eder.",
     "ad": "Hız Ses",
     "boyut": 132178,
-    "dosya": "magaza/uygulama/com.teyptus.hizses-3.apk",
+    "dosya": "magaza/uygulama/com.teyptus.hizses-4.apk",
     "imzaSha256": "b912a0793bb8b0b54a9fbb3255562ffb167143f1731a10daa2d1066011db4bb7",
     "minSdk": 21,
     "paket": "com.teyptus.hizses",
-    "sha256": "4a1dcb4fbdb2ab321be96a9486d77c2861ddc3fcc94ca32bf1898eb90d7bfdd2",
+    "sha256": "e31204e1bac38965c746795b671fc86481f98ffa77d36f8395b5e3fc3d358689",
     "simge": "magaza/uygulama/com.teyptus.hizses-bc23a0e24aa1.png",
     "simgeBoyut": 17972,
     "simgeSha256": "bc23a0e24aa1055cc83a252211036b0aa9a3f9790c286531de8db2f274fbc693",
-    "surumAdi": "3.0",
-    "surumKodu": 3
+    "surumAdi": "3.1",
+    "surumKodu": 4
    },
    {
     "aciklama": "Binlerce radyo; çalan şarkının adı (teyp müzik kartında da görünür), şarkı geçmişi ve YouTube Music’te bulma, favoriler, son dinlenenler, direksiyon tuşları, uyku zamanlayıcısı.",
@@ -847,7 +847,7 @@
    }
   ]
  },
- "surum": 15,
+ "surum": 16,
  "temalar": [
   {
    "boyut": 721381,
@@ -940,10 +940,10 @@
  ],
  "uygulama": {
   "boyut": 3828487,
-  "dosya": "apk/teyptus-25.apk",
-  "notlar": "7.9: Sistem geneli 3D Kristal Cam Dinamik Müzik Adası eklendi — ana ekrandan çıktığınızda hem iç ekranlarda (izin gerektirmeden) hem de Google Maps / Yandex Navi üzerinde (üstte gösterme izniyle) albüm kapağı, 3 çubuklu canlı ses dalgası, kayan şarkı adı, hızlı Oynat/Sonraki tuşları, dokununca açılan geniş kontrol kartı (sarma çubuğu + ses ayarı), yatay sürükleme ve 60 sn yukarı kaydırma sekmesiyle çalışır. Uygulama Mağazası ve Modül Merkezi 3D cam kartlar, arama/kategoriler, uyumluluk rozetleri ve sessiz root kurucusuyla yenilendi; 15 mağaza yazılımı v3.0'a yükseltildi. Akustik Kokpit (60fps spektrum + hıza duyarlı ses), Servis & Kara Kutu Sefer Defteri, QR Köprüsü ve Güneş Senkronlu Gece Karartması + Eğim/G-Kuvveti + OLED Ambient Lounge eklendi.",
-  "sha256": "b565f6a21da99355f45f7ec8622a038714c1adb8df60fc790570dbb750ae418b",
-  "surumAdi": "7.9",
-  "surumKodu": 25
+  "dosya": "apk/teyptus-26.apk",
+  "notlar": "8.0: Ekolayzır çift katmanlı bağlanma (oturum 0 + aktif uygulama ses oturumları) ve BassBoost desteğiyle onarıldı. Teyp açıldığında YouTube Music arka planda otomatik başlatılır ve parça adı, sanatçı, kapak bilgisi doğrudan ana ekran orta oynatıcısına ve Dinamik Müzik Adası'na aktarılır. Yazılım bölümündeki Hız Ses (com.teyptus.hizses v3.1) başlangıçta otomatik çalışır. Dinamik Müzik Adası varsayılan olarak etkinleştirildi (Sürekli kipi). Ana ekranda müzik kontrollerinin yanındaki navigasyon düğmesi doğrudan yüklü harita uygulamasını açacak şekilde düzeltildi. API veya token gerektirmeyen, bağlam belleği, bulanık eşleştirme ve bileşik komut destekli Türkçe Yerel Yapay Zeka Asistanı entegre edildi.",
+  "sha256": "64ca16ad73976c4c357b5416a5237306501fa08df63490719126a30c19d6765b",
+  "surumAdi": "8.0",
+  "surumKodu": 26
  }
 }

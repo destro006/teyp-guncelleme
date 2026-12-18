@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "8.0: Ekolayzır çift katmanlı bağlanma (oturum 0 + aktif uygulama ses oturumları) ve BassBoost desteğiyle onarıldı. Teyp açıldığında YouTube Music arka planda otomatik başlatılır ve parça adı, sanatçı, kapak bilgisi doğrudan ana ekran orta oynatıcısına ve Dinamik Müzik Adası'na aktarılır. Yazılım bölümündeki Hız Ses (com.teyptus.hizses v3.1) başlangıçta otomatik çalışır. Dinamik Müzik Adası varsayılan olarak etkinleştirildi (Sürekli kipi). Ana ekranda müzik kontrollerinin yanındaki navigasyon düğmesi doğrudan yüklü harita uygulamasını açacak şekilde düzeltildi. API veya token gerektirmeyen, bağlam belleği, bulanık eşleştirme ve bileşik komut destekli Türkçe Yerel Yapay Zeka Asistanı entegre edildi.",
+  "surumNotlari": "8.1: Hız Ses (v3.2) dışa açık servis, OTO_BASLAT alıcısı ve otomatik arka plan güncellemesiyle teyp açılışında doğrudan Açık olarak başlar. Ana ekran orta müzik kartında çalan şarkı, sanatçı, YOUTUBE MUSIC etiketi, kapak ve canlı süre (1:24 / 3:52) anlık gösterilir; müziğe tıklandığında ana ekrandan çıkmadan seçili 3D cam UI tasarımının devamı olarak arka plan YouTube Music sahnesi (tokensız arama, sürüş listeleri, sıradaki kuyruk ve kontroller) açılır. Yan dock'larda liste açılması kaldırıldı; doğrudan ✕ işaretiyle silme ve sürükle-bırak / dokun-değiştir ile yer değiştirme getirildi. Tüm teyp çözünürlükleri, Android TV, tablet ve telefonlar için ölçekleme ve cihaza özel 3D Mağaza vitrini eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -654,16 +654,16 @@
     "aciklama": "Hız arttıkça müzik sesini azar azar yükseltir, yavaşlayınca geri indirir. Yüksek hızda yol uğultusunun bastırdığı frekansları ekolayzırda telafi eder.",
     "ad": "Hız Ses",
     "boyut": 132178,
-    "dosya": "magaza/uygulama/com.teyptus.hizses-4.apk",
+    "dosya": "magaza/uygulama/com.teyptus.hizses-5.apk",
     "imzaSha256": "b912a0793bb8b0b54a9fbb3255562ffb167143f1731a10daa2d1066011db4bb7",
     "minSdk": 21,
     "paket": "com.teyptus.hizses",
-    "sha256": "e31204e1bac38965c746795b671fc86481f98ffa77d36f8395b5e3fc3d358689",
-    "simge": "magaza/uygulama/com.teyptus.hizses-bc23a0e24aa1.png",
-    "simgeBoyut": 17972,
-    "simgeSha256": "bc23a0e24aa1055cc83a252211036b0aa9a3f9790c286531de8db2f274fbc693",
-    "surumAdi": "3.1",
-    "surumKodu": 4
+    "sha256": "3bc73e8a0246c31ae33039f13ca8c2d7f29cc075c8117297f67314fbd8fa6d2b",
+    "simge": "magaza/uygulama/com.teyptus.hizses-bdc5c93b1e7b.png",
+    "simgeBoyut": 18708,
+    "simgeSha256": "bdc5c93b1e7b862848c17c9d7e29b66651131e26c54c595998336f99052fb02a",
+    "surumAdi": "3.2",
+    "surumKodu": 5
    },
    {
     "aciklama": "Binlerce radyo; çalan şarkının adı (teyp müzik kartında da görünür), şarkı geçmişi ve YouTube Music’te bulma, favoriler, son dinlenenler, direksiyon tuşları, uyku zamanlayıcısı.",
@@ -847,7 +847,7 @@
    }
   ]
  },
- "surum": 16,
+ "surum": 17,
  "temalar": [
   {
    "boyut": 721381,
@@ -939,11 +939,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 3828487,
-  "dosya": "apk/teyptus-26.apk",
-  "notlar": "8.0: Ekolayzır çift katmanlı bağlanma (oturum 0 + aktif uygulama ses oturumları) ve BassBoost desteğiyle onarıldı. Teyp açıldığında YouTube Music arka planda otomatik başlatılır ve parça adı, sanatçı, kapak bilgisi doğrudan ana ekran orta oynatıcısına ve Dinamik Müzik Adası'na aktarılır. Yazılım bölümündeki Hız Ses (com.teyptus.hizses v3.1) başlangıçta otomatik çalışır. Dinamik Müzik Adası varsayılan olarak etkinleştirildi (Sürekli kipi). Ana ekranda müzik kontrollerinin yanındaki navigasyon düğmesi doğrudan yüklü harita uygulamasını açacak şekilde düzeltildi. API veya token gerektirmeyen, bağlam belleği, bulanık eşleştirme ve bileşik komut destekli Türkçe Yerel Yapay Zeka Asistanı entegre edildi.",
-  "sha256": "64ca16ad73976c4c357b5416a5237306501fa08df63490719126a30c19d6765b",
-  "surumAdi": "8.0",
-  "surumKodu": 26
+  "boyut": 3853063,
+  "dosya": "apk/teyptus-27.apk",
+  "notlar": "8.1: Hız Ses (v3.2) dışa açık servis, OTO_BASLAT alıcısı ve otomatik arka plan güncellemesiyle teyp açılışında doğrudan Açık olarak başlar. Ana ekran orta müzik kartında çalan şarkı, sanatçı, YOUTUBE MUSIC etiketi, kapak ve canlı süre (1:24 / 3:52) anlık gösterilir; müziğe tıklandığında ana ekrandan çıkmadan seçili 3D cam UI tasarımının devamı olarak arka plan YouTube Music sahnesi (tokensız arama, sürüş listeleri, sıradaki kuyruk ve kontroller) açılır. Yan dock'larda liste açılması kaldırıldı; doğrudan ✕ işaretiyle silme ve sürükle-bırak / dokun-değiştir ile yer değiştirme getirildi. Tüm teyp çözünürlükleri, Android TV, tablet ve telefonlar için ölçekleme ve cihaza özel 3D Mağaza vitrini eklendi.",
+  "sha256": "35cf14c0c88cfb2033c7ea2849183cf7b4aca2be798d0abcb12fea809d8a0801",
+  "surumAdi": "8.1",
+  "surumKodu": 27
  }
 }

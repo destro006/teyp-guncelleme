@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "8.1: Hız Ses (v3.2) dışa açık servis, OTO_BASLAT alıcısı ve otomatik arka plan güncellemesiyle teyp açılışında doğrudan Açık olarak başlar. Ana ekran orta müzik kartında çalan şarkı, sanatçı, YOUTUBE MUSIC etiketi, kapak ve canlı süre (1:24 / 3:52) anlık gösterilir; müziğe tıklandığında ana ekrandan çıkmadan seçili 3D cam UI tasarımının devamı olarak arka plan YouTube Music sahnesi (tokensız arama, sürüş listeleri, sıradaki kuyruk ve kontroller) açılır. Yan dock'larda liste açılması kaldırıldı; doğrudan ✕ işaretiyle silme ve sürükle-bırak / dokun-değiştir ile yer değiştirme getirildi. Tüm teyp çözünürlükleri, Android TV, tablet ve telefonlar için ölçekleme ve cihaza özel 3D Mağaza vitrini eklendi.",
+  "surumNotlari": "9.0: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -31,17 +31,17 @@
  "magaza": {
   "paketler": [
    {
-    "acik": 781941,
+    "acik": 781998,
     "ad": "Gün Batımı",
-    "boyut": 775872,
-    "dosya": "magaza/tema-gunbatimi-1.zip",
-    "icerik": "4ed3339cee140c2512bbc5b11a547047c8d39241094b9aec3ae1d9c580c4afc3",
+    "boyut": 775880,
+    "dosya": "magaza/tema-gunbatimi-2.zip",
+    "icerik": "679a41b5d55fd8f98aae2e81c3230db89139240186d0cb34a57d0e13cca62655",
     "id": "gunbatimi",
     "onizleme": "magaza/onizleme/tema-gunbatimi-32d1970ed76b.jpg",
     "onizlemeBoyut": 21236,
     "onizlemeSha256": "32d1970ed76b516585dbef43d8b800cf6258b10dcc5a3d1455c4d968d7d21111",
-    "sha256": "993d2e997296beec96271eacf31378590455e0e39dda9baec4d1013d98eefdaf",
-    "surum": 1,
+    "sha256": "1e4739c17c032b710a6e6dfc096dbeb5effb01b3d9334e2902d891f1c2d18dea",
+    "surum": 2,
     "tur": "tema"
    },
    {
@@ -847,7 +847,7 @@
    }
   ]
  },
- "surum": 17,
+ "surum": 18,
  "temalar": [
   {
    "boyut": 721381,
@@ -939,11 +939,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 3853063,
-  "dosya": "apk/teyptus-27.apk",
-  "notlar": "8.1: Hız Ses (v3.2) dışa açık servis, OTO_BASLAT alıcısı ve otomatik arka plan güncellemesiyle teyp açılışında doğrudan Açık olarak başlar. Ana ekran orta müzik kartında çalan şarkı, sanatçı, YOUTUBE MUSIC etiketi, kapak ve canlı süre (1:24 / 3:52) anlık gösterilir; müziğe tıklandığında ana ekrandan çıkmadan seçili 3D cam UI tasarımının devamı olarak arka plan YouTube Music sahnesi (tokensız arama, sürüş listeleri, sıradaki kuyruk ve kontroller) açılır. Yan dock'larda liste açılması kaldırıldı; doğrudan ✕ işaretiyle silme ve sürükle-bırak / dokun-değiştir ile yer değiştirme getirildi. Tüm teyp çözünürlükleri, Android TV, tablet ve telefonlar için ölçekleme ve cihaza özel 3D Mağaza vitrini eklendi.",
-  "sha256": "35cf14c0c88cfb2033c7ea2849183cf7b4aca2be798d0abcb12fea809d8a0801",
-  "surumAdi": "8.1",
-  "surumKodu": 27
+  "boyut": 3926940,
+  "dosya": "apk/teyptus-39.apk",
+  "notlar": "9.0: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı.",
+  "sha256": "c25e60eb2c476da169a0e2ad7f1efc8211e64ff1d5040e05104b3cfb0227e05b",
+  "surumAdi": "9.0",
+  "surumKodu": 39
  }
 }

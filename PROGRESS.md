@@ -1,6 +1,6 @@
-# PROGRESS.md — Teyp Tuş 9.0 (Sürüm Kodu 39 / Yayın 18) Tam Sistem Yenilemesi
+# PROGRESS.md — Teyp Tuş 9.0.1 (Sürüm Kodu 40 / Yayın 20) Tam Sistem Yenilemesi ve KC97 OTA Geçiş Düzeltmesi
 
-Bu dosya, 6 ana mühendislik hedefinin kök neden onarımlarını ve doğrulama adımlarını takip eder.
+Bu dosya, 6 ana mühendislik hedefinin kök neden onarımlarını ve `8.4-kc97-test38` -> `9.0.1 (40)` OTA kurulum düzeltmesini takip eder.
 
 ## Faz 1: Kök Neden Denetimi
 - [x] Tüm dallar (`origin/main`, `origin/feature/kc97-dot-chatgpt`, `origin/claude/kc97-test38`) ve `destro006/teyp-guncelleme` incelendi; bozulan tüm bağlantılar ve sahte/boş (`stub`) bırakılan sınıflar tespit edildi.
@@ -19,6 +19,6 @@ Bu dosya, 6 ana mühendislik hedefinin kök neden onarımlarını ve doğrulama 
 - [x] **6. "Hız ve Ses" Modülünün Çekirdek Sisteme ve Ana Ekran Kartına Tam Entegrasyonu**
   - Son değiştirilen dosyalar: `src/com/teyptus/app/SpeedVolumeCoreService.java`, `src/com/teyptus/app/AkustikYoneticisi.java`, `src/com/teyptus/app/TasarimEkran.java`, `assets/ui/ana/ana.js`
 
-## Faz 3: Derleme, Doğrulama ve İmzalı Çift Kanal OTA Yayını
-- [x] JUnit birim testleri (`test.sh` — 209 test %100 geçti), eski WebView denetimi (`tools/eski-webview.py denetle` — temiz) ve `gradlew.bat assembleDebug` / imzalı `TeypTus.apk` doğrulaması
-- [x] `versionCode="39"`, `versionName="9.0"` sürüm artışı, mevcut `teyp-tus.jks` (`b912a079...`) ile APK imzalama, `guncelleme-anahtar.pem` ile hem ana kanal (`guncelleme.json`) hem `kc97/guncelleme.json` imzalama ve `origin main` push
+## Faz 3: Derleme, Doğrulama ve KC97 OTA Geçiş Onarımı (`9.0.1` / `40` / `Yayın 20`)
+- [x] `8.4-kc97-test38` içindeki `OtaCache.eligible` (`a.file.startsWith("apk/")`) ve `BackgroundPolicy.live` saat farkı kontrolü düzeltildi (`tools/yayinla.py`, `src/com/teyptus/app/AppInstaller.java`, `src/com/teyptus/app/InstallReceiver.java`)
+- [x] `versionCode="40"`, `versionName="9.0.1"` sürüm artışı, 209 JUnit testi, `teyp-tus.jks` (`b912a079...`) ile imzalama, `guncelleme.json` ve `kc97/guncelleme.json` (Yayın 20 -> `apk/teyptus-40.apk`) imzalama ve GitHub `origin main` push

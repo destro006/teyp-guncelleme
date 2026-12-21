@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.0: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı.",
+  "surumNotlari": "9.0.1: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı ve OTA kurulum düzeltmesi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800418131832,
+ "bitisMs": 1800247080915,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -849,7 +849,7 @@
    }
   ]
  },
- "surum": 19,
+ "surum": 20,
  "temalar": [
   {
    "boyut": 721381,
@@ -942,11 +942,11 @@
  ],
  "uygulama": {
   "boyut": 3926940,
-  "dosya": "kc97/apk/teyptus-39.apk",
-  "notlar": "9.0: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı.",
-  "sha256": "c25e60eb2c476da169a0e2ad7f1efc8211e64ff1d5040e05104b3cfb0227e05b",
-  "surumAdi": "9.0",
-  "surumKodu": 39
+  "dosya": "apk/teyptus-40.apk",
+  "notlar": "9.0.1: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı ve OTA kurulum düzeltmesi.",
+  "sha256": "9ec45d61493eeec7eded5e1f6bd939834ee2263d2d8d1a9441fbcd795473e333",
+  "surumAdi": "9.0.1",
+  "surumKodu": 40
  },
- "yayinMs": 1797826191832
+ "yayinMs": 1797741480915
 }

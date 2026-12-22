@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.0.1: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı ve OTA kurulum düzeltmesi.",
+  "surumNotlari": "9.1: Konuş düğmesinde robotik ses kaldırılarak hibrit Google Gemini AI + anlık Türkçe teyp komut denetleyicisi; her kontak/teyp açılışında garantili YouTube Music & YouTube arka plan otomatik başlatma; Hız ve Ses için mutlak sessiz (Mute) kilidi, özelleştirilebilir Merdiven kademe ayarları (30, 40, 50... km/s) ve tek dokunuşlu GPS konum izni; tekil tuş kaydı ('Bu Tuşu Kaydet') ve sağ fiziksel rotary düğme için 3 katmanlı (Motion + MCU Sniffer + Kernel /dev/input) yakalama; sol VOL ve sağ rotary fiziksel düğmeler arasındaki alt çubuk için dairesel oyuklu 3D cam şerit ve canlı kadran kalibrasyonu; harici mikrofon yönlendirme kilidi ve canlı VU tık testi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800247080915,
+ "bitisMs": 1800388319881,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -849,7 +849,7 @@
    }
   ]
  },
- "surum": 20,
+ "surum": 21,
  "temalar": [
   {
    "boyut": 721381,
@@ -941,12 +941,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 3926940,
-  "dosya": "apk/teyptus-40.apk",
-  "notlar": "9.0.1: Serbest sürükle-bırak ana ekran tuvali (8px mıknatıslı), sol/sağ bağımsız kenar dock yönetimi ve silinen yuvada anında + Ekle seçicisi; boş alana uzun basma özelleştirme paneli; sessiz YouTube Music arka plan başlatma ve canlı oynatma çubuğu; Tuş ve Rotary Kalibrasyon Sistemi; mağaza Bluetooth Araştırma Modülü; çift oturumlu 10-bant Hibrit DSP amfi ve yerleşik EQ köprüsü; çekirdek Hız ve Ses ana ekran kartı ve OTA kurulum düzeltmesi.",
-  "sha256": "9ec45d61493eeec7eded5e1f6bd939834ee2263d2d8d1a9441fbcd795473e333",
-  "surumAdi": "9.0.1",
-  "surumKodu": 40
+  "boyut": 3963883,
+  "dosya": "apk/teyptus-41.apk",
+  "notlar": "9.1: Konuş düğmesinde robotik ses kaldırılarak hibrit Google Gemini AI + anlık Türkçe teyp komut denetleyicisi; her kontak/teyp açılışında garantili YouTube Music & YouTube arka plan otomatik başlatma; Hız ve Ses için mutlak sessiz (Mute) kilidi, özelleştirilebilir Merdiven kademe ayarları (30, 40, 50... km/s) ve tek dokunuşlu GPS konum izni; tekil tuş kaydı ('Bu Tuşu Kaydet') ve sağ fiziksel rotary düğme için 3 katmanlı (Motion + MCU Sniffer + Kernel /dev/input) yakalama; sol VOL ve sağ rotary fiziksel düğmeler arasındaki alt çubuk için dairesel oyuklu 3D cam şerit ve canlı kadran kalibrasyonu; harici mikrofon yönlendirme kilidi ve canlı VU tık testi.",
+  "sha256": "9a4cf83c03d323f53dbfa5077795f0b471501e6f81dbea16c977b803f1812c76",
+  "surumAdi": "9.1",
+  "surumKodu": 41
  },
- "yayinMs": 1797741480915
+ "yayinMs": 1797882719881
 }

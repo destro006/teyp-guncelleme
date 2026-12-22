@@ -1,24 +1,19 @@
-# PROGRESS.md — Teyp Tuş 9.0.1 (Sürüm Kodu 40 / Yayın 20) Tam Sistem Yenilemesi ve KC97 OTA Geçiş Düzeltmesi
+# PROGRESS.md — Teyp Tuş 9.1 (Sürüm Kodu 41 / Yayın 21) KC97 Fiziksel Donanım ve Deneyim Düzeltmeleri
 
-Bu dosya, 6 ana mühendislik hedefinin kök neden onarımlarını ve `8.4-kc97-test38` -> `9.0.1 (40)` OTA kurulum düzeltmesini takip eder.
+Bu kontrol dosyası, KC97 fiziksel araç teybi üzerinde doğrulanan 6 kritik donanım/arayüz düzeltmesini ve arşiv koruyucu (`8.1` ve önceki APK yedeklerine dokunmayan) imzalı OTA yayın adımlarını takip eder.
 
-## Faz 1: Kök Neden Denetimi
-- [x] Tüm dallar (`origin/main`, `origin/feature/kc97-dot-chatgpt`, `origin/claude/kc97-test38`) ve `destro006/teyp-guncelleme` incelendi; bozulan tüm bağlantılar ve sahte/boş (`stub`) bırakılan sınıflar tespit edildi.
-
-## Faz 2: Modüler Uygulama Kontrol Noktaları
-- [x] **1. Ana Ekran Temizliği, Dinamik Kenar Dock'ları (`+` Yuva Onarımı) ve Serbest Sürükle-Bırak Tuvali**
-  - Son değiştirilen dosyalar: `assets/ui/ana/ana.js`, `src/com/teyptus/app/HomeActivity.java`, `src/com/teyptus/app/TasarimEkran.java`, `src/com/teyptus/app/Dock.java`, `src/com/teyptus/app/FreeCanvasModel.java`
-- [x] **2. YouTube Music Sessiz Arka Plan Başlatma ve Gerçek Zamanlı Orta Oynatma Çubuğu**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/StateStream.java`, `src/com/teyptus/app/MedyaDeposu.java`, `src/com/teyptus/app/MedyaYayinAlici.java`, `src/com/teyptus/app/ArkaPlan.java`, `src/com/teyptus/app/EqAlici.java`
-- [x] **3. Döner Düğmeler (Rotary) ve Fiziksel Tuş Kalibrasyon Motoru**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/HardwareInputEngine.java`, `src/com/teyptus/app/McuKeyReceiver.java`, `src/com/teyptus/app/TusService.java`, `src/com/teyptus/app/KeyLog.java`, `src/com/teyptus/app/Rules.java`, `src/com/teyptus/app/Actions.java`, `src/com/teyptus/app/KeysActivity.java`, `assets/ui/tus_kalibrasyon.html`
-- [x] **4. Mağaza Eklentisi: "Bluetooth Araştırma Modülü" (Derin Donanım & Mikrofon Analizörü)**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/BtResearchAnalyzer.java`, `src/com/teyptus/app/BtArastirmaActivity.java`, `assets/ui/bt_arastirma.html`, `src/com/teyptus/app/MagazaActivity.java`, `assets/ui/magaza.html`
-- [x] **5. DSP Amplifikatör ve Yerleşik Teyp Ekolayzır Köprüsü**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/Eq.java`, `src/com/teyptus/app/EqTemaProfil.java`, `src/com/teyptus/app/EqMotor.java`, `src/com/teyptus/app/TeypYerelEqKopru.java`, `src/com/teyptus/app/McuDspModel.java`, `src/com/teyptus/app/McuDspKopru.java`, `src/com/teyptus/app/EqActivity.java`, `assets/ui/eq.html`
-- [x] **6. "Hız ve Ses" Modülünün Çekirdek Sisteme ve Ana Ekran Kartına Tam Entegrasyonu**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/SpeedVolumeCoreService.java`, `src/com/teyptus/app/AkustikYoneticisi.java`, `src/com/teyptus/app/TasarimEkran.java`, `assets/ui/ana/ana.js`
-
-## Faz 3: Derleme, Doğrulama ve KC97 OTA Geçiş Onarımı (`9.0.1` / `40` / `Yayın 20`)
-- [x] `8.4-kc97-test38` içindeki `OtaCache.eligible` (`a.file.startsWith("apk/")`) ve `BackgroundPolicy.live` saat farkı kontrolü düzeltildi (`tools/yayinla.py`, `src/com/teyptus/app/AppInstaller.java`, `src/com/teyptus/app/InstallReceiver.java`)
-- [x] `versionCode="40"`, `versionName="9.0.1"` sürüm artışı, 209 JUnit testi, `teyp-tus.jks` (`b912a079...`) ile imzalama, `guncelleme.json` ve `kc97/guncelleme.json` (Yayın 20 -> `apk/teyptus-40.apk`) imzalama ve GitHub `origin main` push
+## Hedef 6 Donanım & Deneyim Paketi (`9.1` / `versionCode="41"` / `Yayın 21`)
+- [x] **1. "Konuş" Sesli Asistan -> Gerçek Google Gemini AI + Tam Teyp Komut Denetimi (Robotik TTS Kaldırıldı)**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/GeminiKopru.java`, `src/com/teyptus/app/AsistanActivity.java`, `src/com/teyptus/app/Komut.java`, `src/com/teyptus/app/YerelZeka.java`, `src/com/teyptus/app/Yurutucu.java`
+- [x] **2. Her Açılışta Garantili YouTube ve YouTube Music Arka Plan Otomatik Başlatma**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/ArkaPlan.java`, `src/com/teyptus/app/EqAlici.java`, `src/com/teyptus/app/MedyaYayinAlici.java`, `src/com/teyptus/app/PanelActivity.java`
+- [x] **3. Hıza Duyarlı Ses: Özelleştirilebilir "Merdiven" Kademe Ayarları + Mutlak Sessiz (Mute) Kilidi + Konum İzni Hapı**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/HizSesMotoru.java`, `src/com/teyptus/app/SpeedVolumeCoreService.java`, `src/com/teyptus/app/AkustikYoneticisi.java`, `src/com/teyptus/app/AkustikActivity.java`, `assets/ui/akustik.html`
+- [x] **4. Tekil Tuş Kaydı ("Bu Tuşu Kaydet") + Sağ Fiziksel Rotary Yakalama (Motion + MCU Sniffer + Kernel `/dev/input`)**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/KernelInputReader.java`, `src/com/teyptus/app/HardwareInputEngine.java`, `src/com/teyptus/app/McuKeyReceiver.java`, `src/com/teyptus/app/TusService.java`, `src/com/teyptus/app/Rules.java`, `src/com/teyptus/app/KeysActivity.java`, `assets/ui/tus_kalibrasyon.html`
+- [x] **5. İki Fiziksel Yuvarlak Düğme Arasındaki Alt Çubuk İçin 3D Cam Şerit + Canlı Kadran Oyuk Kalibrasyonu**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/BarCover.java`, `src/com/teyptus/app/BarCoverWindow.java`, `src/com/teyptus/app/AltKadranServis.java`, `src/com/teyptus/app/KadranKalibrasyonActivity.java`, `assets/ui/kadran_kalibrasyon.html`
+- [x] **6. Harici / Kablolu / BT Mikrofon Yönlendirme Kilidi (`MicRouteEnforcer`) ve Canlı Tık Testi (VU Metre)**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/MicRouteModel.java`, `src/com/teyptus/app/MicRouteEnforcer.java`, `src/com/teyptus/app/MikrofonMotoru.java`, `src/com/teyptus/app/AramaSesi.java`, `src/com/teyptus/app/BtArastirmaActivity.java`, `assets/ui/bt_arastirma.html`, `src/com/teyptus/app/PanelActivity.java`
+- [x] **7. Yıkıcı Olmayan Derleme, 214/214 JUnit Testi, Kriptografik İmzalama ve GitHub OTA Yayını (`Yayın 21` -> `apk/teyptus-41.apk`)**
+  - Son değiştirilen dosyalar: `tools/yayinla.py`, `AndroidManifest.xml`, `yayin/ayarlar.json`, `guncelleme.json`, `kc97/guncelleme.json`, `apk/teyptus-41.apk`

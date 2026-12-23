@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.1: Konuş düğmesinde robotik ses kaldırılarak hibrit Google Gemini AI + anlık Türkçe teyp komut denetleyicisi; her kontak/teyp açılışında garantili YouTube Music & YouTube arka plan otomatik başlatma; Hız ve Ses için mutlak sessiz (Mute) kilidi, özelleştirilebilir Merdiven kademe ayarları (30, 40, 50... km/s) ve tek dokunuşlu GPS konum izni; tekil tuş kaydı ('Bu Tuşu Kaydet') ve sağ fiziksel rotary düğme için 3 katmanlı (Motion + MCU Sniffer + Kernel /dev/input) yakalama; sol VOL ve sağ rotary fiziksel düğmeler arasındaki alt çubuk için dairesel oyuklu 3D cam şerit ve canlı kadran kalibrasyonu; harici mikrofon yönlendirme kilidi ve canlı VU tık testi.",
+  "surumNotlari": "9.2: 20 EQ sahnesinin tamamında gerçek akustik DSP eğrileri ve sub-bas kesimleri; sürekli EMA hız yumuşatmalı Merdiven hız-ses motoru ve mutlak sessiz (Mute) kilidi; Dinamik Müzik Adası'nda sürekli ses kaydırıcısı, Gelen Çağrı Yanıtla/Reddet uyarısı ve Kritik OBD Hararet/Voltaj flaş uyarısı; ana ekranda yerel Android Widget Sunucusu (AppWidgetHost) ve konum/yuva/saydamlık/oto-gizle ayarlı Modüler Dock Oluşturucu/Yıkıcı; OBDocker sınıfı OBD-II paketi (RSSI & PIN eşlemeli Çift-BT tarayıcı, Demo Modu, canlı PID grafikleri, 0-100 km/sa kronometre, Ön Cam HUD Ayna kipi, çevrimdışı Türkçe P/C/B/U Tamir Rehberi, kalıcı Tanı Raporları ve QR Destek Bileti); App Hub Pro tümleşik Canlı İnternet Radyo, USB DVR Kamera, Akustik Amfi Kontrolcüsü ve canlı telefon uzaktan kumandalı QR Köprüsü.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -847,7 +847,7 @@
    }
   ]
  },
- "surum": 21,
+ "surum": 22,
  "temalar": [
   {
    "boyut": 721381,
@@ -939,11 +939,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 3963883,
-  "dosya": "apk/teyptus-41.apk",
-  "notlar": "9.1: Konuş düğmesinde robotik ses kaldırılarak hibrit Google Gemini AI + anlık Türkçe teyp komut denetleyicisi; her kontak/teyp açılışında garantili YouTube Music & YouTube arka plan otomatik başlatma; Hız ve Ses için mutlak sessiz (Mute) kilidi, özelleştirilebilir Merdiven kademe ayarları (30, 40, 50... km/s) ve tek dokunuşlu GPS konum izni; tekil tuş kaydı ('Bu Tuşu Kaydet') ve sağ fiziksel rotary düğme için 3 katmanlı (Motion + MCU Sniffer + Kernel /dev/input) yakalama; sol VOL ve sağ rotary fiziksel düğmeler arasındaki alt çubuk için dairesel oyuklu 3D cam şerit ve canlı kadran kalibrasyonu; harici mikrofon yönlendirme kilidi ve canlı VU tık testi.",
-  "sha256": "9a4cf83c03d323f53dbfa5077795f0b471501e6f81dbea16c977b803f1812c76",
-  "surumAdi": "9.1",
-  "surumKodu": 41
+  "boyut": 4025462,
+  "dosya": "apk/teyptus-42.apk",
+  "notlar": "9.2: 20 EQ sahnesinin tamamında gerçek akustik DSP eğrileri ve sub-bas kesimleri; sürekli EMA hız yumuşatmalı Merdiven hız-ses motoru ve mutlak sessiz (Mute) kilidi; Dinamik Müzik Adası'nda sürekli ses kaydırıcısı, Gelen Çağrı Yanıtla/Reddet uyarısı ve Kritik OBD Hararet/Voltaj flaş uyarısı; ana ekranda yerel Android Widget Sunucusu (AppWidgetHost) ve konum/yuva/saydamlık/oto-gizle ayarlı Modüler Dock Oluşturucu/Yıkıcı; OBDocker sınıfı OBD-II paketi (RSSI & PIN eşlemeli Çift-BT tarayıcı, Demo Modu, canlı PID grafikleri, 0-100 km/sa kronometre, Ön Cam HUD Ayna kipi, çevrimdışı Türkçe P/C/B/U Tamir Rehberi, kalıcı Tanı Raporları ve QR Destek Bileti); App Hub Pro tümleşik Canlı İnternet Radyo, USB DVR Kamera, Akustik Amfi Kontrolcüsü ve canlı telefon uzaktan kumandalı QR Köprüsü.",
+  "sha256": "08af447880103106a2a88450caff677ee25b438a8bce5459d9eb01ce9a83081f",
+  "surumAdi": "9.2",
+  "surumKodu": 42
  }
 }

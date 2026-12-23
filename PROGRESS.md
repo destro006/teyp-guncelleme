@@ -1,19 +1,17 @@
-# PROGRESS.md — Teyp Tuş 9.1 (Sürüm Kodu 41 / Yayın 21) KC97 Fiziksel Donanım ve Deneyim Düzeltmeleri
+# PROGRESS.md — Teyp Tuş 9.2 (Sürüm Kodu 42 / Yayın 22) Tam Kapsamlı Üretim Yenilemesi (Production Overhaul)
 
-Bu kontrol dosyası, KC97 fiziksel araç teybi üzerinde doğrulanan 6 kritik donanım/arayüz düzeltmesini ve arşiv koruyucu (`8.1` ve önceki APK yedeklerine dokunmayan) imzalı OTA yayın adımlarını takip eder.
+Bu dosya, 7 ana mimari sütunu kapsayan üretim sınıfı yenileme adımlarını ve yıkıcı olmayan (`8.1` ve önceki sürümleri koruyan) imzalı OTA yayın kontrol noktalarını takip eder.
 
-## Hedef 6 Donanım & Deneyim Paketi (`9.1` / `versionCode="41"` / `Yayın 21`)
-- [x] **1. "Konuş" Sesli Asistan -> Gerçek Google Gemini AI + Tam Teyp Komut Denetimi (Robotik TTS Kaldırıldı)**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/GeminiKopru.java`, `src/com/teyptus/app/AsistanActivity.java`, `src/com/teyptus/app/Komut.java`, `src/com/teyptus/app/YerelZeka.java`, `src/com/teyptus/app/Yurutucu.java`
-- [x] **2. Her Açılışta Garantili YouTube ve YouTube Music Arka Plan Otomatik Başlatma**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/ArkaPlan.java`, `src/com/teyptus/app/EqAlici.java`, `src/com/teyptus/app/MedyaYayinAlici.java`, `src/com/teyptus/app/PanelActivity.java`
-- [x] **3. Hıza Duyarlı Ses: Özelleştirilebilir "Merdiven" Kademe Ayarları + Mutlak Sessiz (Mute) Kilidi + Konum İzni Hapı**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/HizSesMotoru.java`, `src/com/teyptus/app/SpeedVolumeCoreService.java`, `src/com/teyptus/app/AkustikYoneticisi.java`, `src/com/teyptus/app/AkustikActivity.java`, `assets/ui/akustik.html`
-- [x] **4. Tekil Tuş Kaydı ("Bu Tuşu Kaydet") + Sağ Fiziksel Rotary Yakalama (Motion + MCU Sniffer + Kernel `/dev/input`)**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/KernelInputReader.java`, `src/com/teyptus/app/HardwareInputEngine.java`, `src/com/teyptus/app/McuKeyReceiver.java`, `src/com/teyptus/app/TusService.java`, `src/com/teyptus/app/Rules.java`, `src/com/teyptus/app/KeysActivity.java`, `assets/ui/tus_kalibrasyon.html`
-- [x] **5. İki Fiziksel Yuvarlak Düğme Arasındaki Alt Çubuk İçin 3D Cam Şerit + Canlı Kadran Oyuk Kalibrasyonu**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/BarCover.java`, `src/com/teyptus/app/BarCoverWindow.java`, `src/com/teyptus/app/AltKadranServis.java`, `src/com/teyptus/app/KadranKalibrasyonActivity.java`, `assets/ui/kadran_kalibrasyon.html`
-- [x] **6. Harici / Kablolu / BT Mikrofon Yönlendirme Kilidi (`MicRouteEnforcer`) ve Canlı Tık Testi (VU Metre)**
-  - Son değiştirilen dosyalar: `src/com/teyptus/app/MicRouteModel.java`, `src/com/teyptus/app/MicRouteEnforcer.java`, `src/com/teyptus/app/MikrofonMotoru.java`, `src/com/teyptus/app/AramaSesi.java`, `src/com/teyptus/app/BtArastirmaActivity.java`, `assets/ui/bt_arastirma.html`, `src/com/teyptus/app/PanelActivity.java`
-- [x] **7. Yıkıcı Olmayan Derleme, 214/214 JUnit Testi, Kriptografik İmzalama ve GitHub OTA Yayını (`Yayın 21` -> `apk/teyptus-41.apk`)**
-  - Son değiştirilen dosyalar: `tools/yayinla.py`, `AndroidManifest.xml`, `yayin/ayarlar.json`, `guncelleme.json`, `kc97/guncelleme.json`, `apk/teyptus-41.apk`
+## Kontrol Noktaları (`Teyp Tuş 9.2` / `versionCode="42"` / `Yayın 22`)
+- [x] **1. Mevcut Kod Tabanı ve 7 Modül Kök Neden Denetimi**
+  - Tüm mevcut servisler (`EqMotor`, `MicRouteEnforcer`, `SpeedVolumeCoreService`, `ArkaPlan`, `DinamikAdaServis`, `ObdMotoru`, `QrKopruServis`, `MagazaActivity`, `TasarimEkran`) tarandı.
+- [x] **2. Hibrit DSP 20 İşlevsel EQ Teması, EMA Merdiven Hız-Ses ve Gelişmiş Dinamik Müzik Adası**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/EqTemaProfil.java`, `src/com/teyptus/app/MagazaActivity.java`, `src/com/teyptus/app/HizSesMotoru.java`, `src/com/teyptus/app/SpeedVolumeCoreService.java`, `src/com/teyptus/app/BtKopru.java`, `src/com/teyptus/app/DinamikAdaPolitikasi.java`, `src/com/teyptus/app/DinamikAdaGorunum.java`, `src/com/teyptus/app/DinamikAdaServis.java`
+- [x] **3. Evrensel Yerel Android `AppWidgetHost` ve Modüler Dock Oluşturucu / Yıkıcı**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/WidgetYerlesimModel.java`, `src/com/teyptus/app/WidgetHostKatmani.java`, `src/com/teyptus/app/DockInsaModel.java`, `src/com/teyptus/app/Dock.java`, `src/com/teyptus/app/Prefs.java`, `src/com/teyptus/app/HomeActivity.java`, `src/com/teyptus/app/TasarimEkran.java`, `assets/ui/ana/ana.js`
+- [x] **4. OBDocker Sınıfı OBD-II Paketi, RSSI/PIN Tarayıcı, Demo Modu, Tanı Raporları, Türkçe Tamir Rehberi, HUD & 0-100**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/ObdTamirRehberi.java`, `src/com/teyptus/app/ObdProtokol.java`, `src/com/teyptus/app/ObdServis.java`, `src/com/teyptus/app/ObdMotoru.java`, `src/com/teyptus/app/AracActivity.java`, `assets/ui/arac.html`
+- [x] **5. App Hub Pro Eklentileri (Canlı İnternet Radyo, USB DVR Kamera, Akustik Amfi Kontrolcüsü) ve Tam Telefon Kumandalı QR Köprüsü**
+  - Son değiştirilen dosyalar: `src/com/teyptus/app/RadyoServis.java`, `src/com/teyptus/app/RadyoActivity.java`, `assets/ui/radyo.html`, `src/com/teyptus/app/DvrKameraActivity.java`, `src/com/teyptus/app/AmfiKontrolActivity.java`, `assets/ui/amfi_kontrol.html`, `src/com/teyptus/app/QrKopruServis.java`, `assets/ui/qr_mobil.html`, `src/com/teyptus/app/MagazaActivity.java`, `AndroidManifest.xml`
+- [x] **6. JUnit Birim Testleri, Eski WebView Denetimi, Kriptografik İmzalama ve Canlı GitHub OTA Yayını (`Yayın 22`)**
+  - Son değiştirilen dosyalar: `test/com/teyptus/app/ProductionOverhaulV92Test.java`, `test.sh`, `AndroidManifest.xml`, `yayin/ayarlar.json`, `guncelleme.json`, `kc97/guncelleme.json`, `apk/teyptus-42.apk` (220/220 JUnit testi ve `eski-webview.py` temiz)

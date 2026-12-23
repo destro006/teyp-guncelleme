@@ -1,3 +1,13 @@
+# PROGRESS.md — Teyp Tuş 9.3 (Sürüm Kodu 43 / Yayın 23)
+
+- [x] Müzik çalarken EQ ekranının kapanması: arka planda müzik uyandırma artık ana ekranı açık ekranın üstüne getirmiyor (`Uygulama`, `EkranTakip`, `YtmArkaPlan`, `ArkaPlan`); spektrum tamponu bellek taşması giderildi (`EqMotor`, `Spektrum`)
+- [x] Çökme kaydı, güvenli kip ve WebView çökmesinde yalnız o ekranın yenilenmesi (`CokmeKaydi`, `CokmeKarari`, `YerelKaynak`)
+- [x] Telefondan fare ve klavye, sorun kaydı kartı, artan PIN kilidi (`FareModel`, `FareServisi`, `QrKopruServis`, `qr_mobil.html`)
+- [x] 241 JUnit testi, 27 ekran testi ve 8 QR köprüsü testi geçti; WebView denetimi temiz
+- [ ] Gerçek teypte doğrulama
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.2 (Sürüm Kodu 42 / Yayın 22) Tam Kapsamlı Üretim Yenilemesi (Production Overhaul)
 
 Bu dosya, 7 ana mimari sütunu kapsayan üretim sınıfı yenileme adımlarını ve yıkıcı olmayan (`8.1` ve önceki sürümleri koruyan) imzalı OTA yayın kontrol noktalarını takip eder.

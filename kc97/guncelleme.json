@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.2: 20 EQ sahnesinin tamamında gerçek akustik DSP eğrileri ve sub-bas kesimleri; sürekli EMA hız yumuşatmalı Merdiven hız-ses motoru ve mutlak sessiz (Mute) kilidi; Dinamik Müzik Adası'nda sürekli ses kaydırıcısı, Gelen Çağrı Yanıtla/Reddet uyarısı ve Kritik OBD Hararet/Voltaj flaş uyarısı; ana ekranda yerel Android Widget Sunucusu (AppWidgetHost) ve konum/yuva/saydamlık/oto-gizle ayarlı Modüler Dock Oluşturucu/Yıkıcı; OBDocker sınıfı OBD-II paketi (RSSI & PIN eşlemeli Çift-BT tarayıcı, Demo Modu, canlı PID grafikleri, 0-100 km/sa kronometre, Ön Cam HUD Ayna kipi, çevrimdışı Türkçe P/C/B/U Tamir Rehberi, kalıcı Tanı Raporları ve QR Destek Bileti); App Hub Pro tümleşik Canlı İnternet Radyo, USB DVR Kamera, Akustik Amfi Kontrolcüsü ve canlı telefon uzaktan kumandalı QR Köprüsü.",
+  "surumNotlari": "9.3: Müzik çalarken ekolayzır ekranının kapanması düzeltildi; arka planda uyandırılan müzik uygulaması artık açık ekranın üstüne ana ekranı getirmiyor. Canlı spektrumdaki bellek hatası giderildi ve ses işlemleri hafifletildi. Bir sayfa çökerse yalnızca o ekran yenilenir; art arda kapanmada güvenli kip devreye girer. Kontrol paneli › Sistem'de beklenmedik kapanma kaydı. Telefon teybin faresi ve klavyesi olur: QR köprüsünde dokunmatik yüzey, kaydırma, yazı ve geri/ana ekran tuşları. QR köprüsünde güçlendirilmiş PIN kilidi ve yalnızca güvenli bağlantı türleri.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800415147945,
+ "bitisMs": 1800437904528,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -849,7 +849,7 @@
    }
   ]
  },
- "surum": 22,
+ "surum": 23,
  "temalar": [
   {
    "boyut": 721381,
@@ -941,12 +941,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 4025462,
-  "dosya": "apk/teyptus-42.apk",
-  "notlar": "9.2: 20 EQ sahnesinin tamamında gerçek akustik DSP eğrileri ve sub-bas kesimleri; sürekli EMA hız yumuşatmalı Merdiven hız-ses motoru ve mutlak sessiz (Mute) kilidi; Dinamik Müzik Adası'nda sürekli ses kaydırıcısı, Gelen Çağrı Yanıtla/Reddet uyarısı ve Kritik OBD Hararet/Voltaj flaş uyarısı; ana ekranda yerel Android Widget Sunucusu (AppWidgetHost) ve konum/yuva/saydamlık/oto-gizle ayarlı Modüler Dock Oluşturucu/Yıkıcı; OBDocker sınıfı OBD-II paketi (RSSI & PIN eşlemeli Çift-BT tarayıcı, Demo Modu, canlı PID grafikleri, 0-100 km/sa kronometre, Ön Cam HUD Ayna kipi, çevrimdışı Türkçe P/C/B/U Tamir Rehberi, kalıcı Tanı Raporları ve QR Destek Bileti); App Hub Pro tümleşik Canlı İnternet Radyo, USB DVR Kamera, Akustik Amfi Kontrolcüsü ve canlı telefon uzaktan kumandalı QR Köprüsü.",
-  "sha256": "08af447880103106a2a88450caff677ee25b438a8bce5459d9eb01ce9a83081f",
-  "surumAdi": "9.2",
-  "surumKodu": 42
+  "boyut": 4041919,
+  "dosya": "apk/teyptus-43.apk",
+  "notlar": "9.3: Müzik çalarken ekolayzır ekranının kapanması düzeltildi; arka planda uyandırılan müzik uygulaması artık açık ekranın üstüne ana ekranı getirmiyor. Canlı spektrumdaki bellek hatası giderildi ve ses işlemleri hafifletildi. Bir sayfa çökerse yalnızca o ekran yenilenir; art arda kapanmada güvenli kip devreye girer. Kontrol paneli › Sistem'de beklenmedik kapanma kaydı. Telefon teybin faresi ve klavyesi olur: QR köprüsünde dokunmatik yüzey, kaydırma, yazı ve geri/ana ekran tuşları. QR köprüsünde güçlendirilmiş PIN kilidi ve yalnızca güvenli bağlantı türleri.",
+  "sha256": "92fff7fe7b789ecf61aabb4aed49198b5f016d0a2ff7adbb218727d3d04a2fdf",
+  "surumAdi": "9.3",
+  "surumKodu": 43
  },
- "yayinMs": 1797909547945
+ "yayinMs": 1797932304528
 }

@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.3: Müzik çalarken ekolayzır ekranının kapanması düzeltildi; arka planda uyandırılan müzik uygulaması artık açık ekranın üstüne ana ekranı getirmiyor. Canlı spektrumdaki bellek hatası giderildi ve ses işlemleri hafifletildi. Bir sayfa çökerse yalnızca o ekran yenilenir; art arda kapanmada güvenli kip devreye girer. Kontrol paneli › Sistem'de beklenmedik kapanma kaydı. Telefon teybin faresi ve klavyesi olur: QR köprüsünde dokunmatik yüzey, kaydırma, yazı ve geri/ana ekran tuşları. QR köprüsünde güçlendirilmiş PIN kilidi ve yalnızca güvenli bağlantı türleri.",
+  "surumNotlari": "9.4: Ana ekrandaki Hız ve Ses paneli kalktı; yerine 20 ayrı tasarımı ve 4 boyu olan bağımsız hız göstergesi geldi (göstergeye dokununca galeri açılır). Ana ekranda her nesne basılı tutup aynı dokunuşla taşınır: kartlar, düğmeler, saat, müzik, alt/yan kısayollar ve Android widget'ları. Seçilen nesne gizlenebilir, yerine konabilir; kısayolun uygulaması da buradan seçilir. 3D temalarda cam çerçeve nesneyle birlikte taşınır. Kale temasında alt kısayolların ve canlı bilgilerin çalışmaması düzeltildi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800437904528,
+ "bitisMs": 1800440049259,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -849,7 +849,7 @@
    }
   ]
  },
- "surum": 23,
+ "surum": 24,
  "temalar": [
   {
    "boyut": 721381,
@@ -941,12 +941,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 4041919,
-  "dosya": "apk/teyptus-43.apk",
-  "notlar": "9.3: Müzik çalarken ekolayzır ekranının kapanması düzeltildi; arka planda uyandırılan müzik uygulaması artık açık ekranın üstüne ana ekranı getirmiyor. Canlı spektrumdaki bellek hatası giderildi ve ses işlemleri hafifletildi. Bir sayfa çökerse yalnızca o ekran yenilenir; art arda kapanmada güvenli kip devreye girer. Kontrol paneli › Sistem'de beklenmedik kapanma kaydı. Telefon teybin faresi ve klavyesi olur: QR köprüsünde dokunmatik yüzey, kaydırma, yazı ve geri/ana ekran tuşları. QR köprüsünde güçlendirilmiş PIN kilidi ve yalnızca güvenli bağlantı türleri.",
-  "sha256": "92fff7fe7b789ecf61aabb4aed49198b5f016d0a2ff7adbb218727d3d04a2fdf",
-  "surumAdi": "9.3",
-  "surumKodu": 43
+  "boyut": 4169879,
+  "dosya": "apk/teyptus-44.apk",
+  "notlar": "9.4: Ana ekrandaki Hız ve Ses paneli kalktı; yerine 20 ayrı tasarımı ve 4 boyu olan bağımsız hız göstergesi geldi (göstergeye dokununca galeri açılır). Ana ekranda her nesne basılı tutup aynı dokunuşla taşınır: kartlar, düğmeler, saat, müzik, alt/yan kısayollar ve Android widget'ları. Seçilen nesne gizlenebilir, yerine konabilir; kısayolun uygulaması da buradan seçilir. 3D temalarda cam çerçeve nesneyle birlikte taşınır. Kale temasında alt kısayolların ve canlı bilgilerin çalışmaması düzeltildi.",
+  "sha256": "1b32571c6ca1d520c1a07fb841461a89eca9ed3f0d34a26145a192096cc4c4f2",
+  "surumAdi": "9.4",
+  "surumKodu": 44
  },
- "yayinMs": 1797932304528
+ "yayinMs": 1797934449259
 }

@@ -1,3 +1,14 @@
+# PROGRESS.md — Teyp Tuş 9.4 (Sürüm Kodu 44 / Yayın 24)
+
+- [x] Ana ekrandaki "Hız ve Ses" paneli kaldırıldı; 20 tasarımlı, 4 boylu bağımsız hız göstergesi ve galerisi (`assets/ui/ana/hiz.js`, `ana.js`, `HizGosterge`, `TasarimEkran`)
+- [x] Her nesne basılı tutup aynı dokunuşla taşınır; gizle, yerine koy, uygulama seç çubuğu (`ana.js`); kısayol çubukları ve Android widget'ları da (`WidgetHostKatmani`)
+- [x] 3D temalarda resme gömülü çerçeve nesneyle taşınır (`panel3d.js`, `bos/`, `tools/skin-ana/bos.py`)
+- [x] Kale temasında sayfa betiğinin durması düzeltildi
+- [x] 245 JUnit, 27 ekran, 8 QR köprüsü, 4 widget testi ve 22 temada 1172 dokunma denetimi geçti; WebView denetimi temiz
+- [ ] Gerçek teypte doğrulama
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.3 (Sürüm Kodu 43 / Yayın 23)
 
 - [x] Müzik çalarken EQ ekranının kapanması: arka planda müzik uyandırma artık ana ekranı açık ekranın üstüne getirmiyor (`Uygulama`, `EkranTakip`, `YtmArkaPlan`, `ArkaPlan`); spektrum tamponu bellek taşması giderildi (`EqMotor`, `Spektrum`)

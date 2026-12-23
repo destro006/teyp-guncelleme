@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.4: Ana ekrandaki Hız ve Ses paneli kalktı; yerine 20 ayrı tasarımı ve 4 boyu olan bağımsız hız göstergesi geldi (göstergeye dokununca galeri açılır). Ana ekranda her nesne basılı tutup aynı dokunuşla taşınır: kartlar, düğmeler, saat, müzik, alt/yan kısayollar ve Android widget'ları. Seçilen nesne gizlenebilir, yerine konabilir; kısayolun uygulaması da buradan seçilir. 3D temalarda cam çerçeve nesneyle birlikte taşınır. Kale temasında alt kısayolların ve canlı bilgilerin çalışmaması düzeltildi.",
+  "surumNotlari": "9.5: Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi. Her nesne artık büyütülüp küçültülebilir: basılı tutun, sonra çubuktaki − ve + düğmelerini, köşedeki yuvarlak tutamağı ya da iki parmağınızı kullanın. \"Eski hâli\" yerini ve boyunu geri getirir. Ekolayzır baştan bağlandı: uygulama oturumları genel ekolayzırı artık susturmuyor, takılı kalan arama bilgisi onu kapatmıyor, bas bantları daha doğru çalışıyor. Yeni Ses testi hoparlörden çıkan sesi mikrofonla ölçer, dört yolu dener ve çalışanı seçer; Ekolayzır ekranı ilk açılışta testi önerir. Spektrum yalnızca gerçek sesi gösterir.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800440049259,
+ "bitisMs": 1800453388578,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -849,7 +849,7 @@
    }
   ]
  },
- "surum": 24,
+ "surum": 25,
  "temalar": [
   {
    "boyut": 721381,
@@ -941,12 +941,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 4169879,
-  "dosya": "apk/teyptus-44.apk",
-  "notlar": "9.4: Ana ekrandaki Hız ve Ses paneli kalktı; yerine 20 ayrı tasarımı ve 4 boyu olan bağımsız hız göstergesi geldi (göstergeye dokununca galeri açılır). Ana ekranda her nesne basılı tutup aynı dokunuşla taşınır: kartlar, düğmeler, saat, müzik, alt/yan kısayollar ve Android widget'ları. Seçilen nesne gizlenebilir, yerine konabilir; kısayolun uygulaması da buradan seçilir. 3D temalarda cam çerçeve nesneyle birlikte taşınır. Kale temasında alt kısayolların ve canlı bilgilerin çalışmaması düzeltildi.",
-  "sha256": "1b32571c6ca1d520c1a07fb841461a89eca9ed3f0d34a26145a192096cc4c4f2",
-  "surumAdi": "9.4",
-  "surumKodu": 44
+  "boyut": 4186263,
+  "dosya": "apk/teyptus-45.apk",
+  "notlar": "9.5: Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi. Her nesne artık büyütülüp küçültülebilir: basılı tutun, sonra çubuktaki − ve + düğmelerini, köşedeki yuvarlak tutamağı ya da iki parmağınızı kullanın. \"Eski hâli\" yerini ve boyunu geri getirir. Ekolayzır baştan bağlandı: uygulama oturumları genel ekolayzırı artık susturmuyor, takılı kalan arama bilgisi onu kapatmıyor, bas bantları daha doğru çalışıyor. Yeni Ses testi hoparlörden çıkan sesi mikrofonla ölçer, dört yolu dener ve çalışanı seçer; Ekolayzır ekranı ilk açılışta testi önerir. Spektrum yalnızca gerçek sesi gösterir.",
+  "sha256": "cf46e1dfebc4fc5d0eb3626d4c624d8bd4b4fdfd6e5e7a3b2535b85aea7a03e8",
+  "surumAdi": "9.5",
+  "surumKodu": 45
  },
- "yayinMs": 1797934449259
+ "yayinMs": 1797947788578
 }

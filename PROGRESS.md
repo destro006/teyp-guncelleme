@@ -1,3 +1,14 @@
+# PROGRESS.md — Teyp Tuş 9.5 (Sürüm Kodu 45 / Yayın 25)
+
+- [x] Taşıma sonrası "Bitti" ile ekranın kilitlenmesi: eski WebView'in (Chrome 69) savurma sonrası ilk dokunuşu yutması giderildi (`ana.js`); aynı motorda 0/5 → 5/5
+- [x] Her ana ekran nesnesi %60–%200 boylanır: − / + düğmeleri, köşe tutamağı, iki parmak; 3D çerçeve de ölçeklenir, boy kalıcıdır (`ana.js`, `FreeCanvasModel`, `TasarimEkran`)
+- [x] Ekolayzır tek yoldan uygulanır, oturumlar geneli susturmaz, takılı arama bilgisi kapatmaz, 40 ms çerçeve (`EqMotor`, `EqYol`, `SesHaritasi`, `SesDokumu`, `AramaSesi`)
+- [x] Ses testi: dört yolu ton ve mikrofonla dener, duyamazsa kulakla sorar; sonuç QR köprüsündeki Sorun kaydı'na eklenir (`EqSinama`, `EqSinayici`, `eq.html`)
+- [x] 254 JUnit, 27 ekran, 8 QR köprüsü, 4 widget, 6 ses testi denemesi ve 22 temada 3264 dokunma denetimi geçti; WebView denetimi temiz
+- [ ] Gerçek teypte doğrulama (özellikle ekolayzırın duyulması: Ses testi)
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.4 (Sürüm Kodu 44 / Yayın 24)
 
 - [x] Ana ekrandaki "Hız ve Ses" paneli kaldırıldı; 20 tasarımlı, 4 boylu bağımsız hız göstergesi ve galerisi (`assets/ui/ana/hiz.js`, `ana.js`, `HizGosterge`, `TasarimEkran`)

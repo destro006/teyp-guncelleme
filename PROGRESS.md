@@ -1,3 +1,16 @@
+# PROGRESS.md — Teyp Tuş 9.9 (Sürüm Kodu 49 / Yayın 29)
+
+- [x] Şarkı bilgisi arka planda sürekli denetlenir, kopan bağlantı kendiliğinden kurulur
+- [x] YouTube Music penceresi: Google girişiyle listelerim, beğendiklerim, önerilenler, geçmiş
+- [x] Ana ekranın üstünde "Hemen güncelle" şeridi; denetim internet bağlanınca yapılır
+- [x] Mağazaya 3 yazılım: Müzik Çalar, Lastik Basıncı, Araç Kamerası (toplam 26)
+- [x] 298 JUnit, 104 ekran ve servis denemesi, 22 temada 3346 dokunma ve 682 YouTube Music denetimi, 120 sayfa ve 134 mağaza yazılımı durumu geçti; Chromium 69'da çizim doğrulandı
+- [ ] Google girişinin gerçek hesapla denenmesi
+- [ ] Lastik sensörü ve kamera donanımıyla deneme
+- [ ] Gerçek teypte doğrulama
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.8 (Sürüm Kodu 48 / Yayın 28)
 
 - [x] 40 resimli hız kadranı (20 klasik, 20 premium): dijital katman tasarımcının paketinden, yüz, iğne ve göbek depoda çizildi (`tools/kadran/`)

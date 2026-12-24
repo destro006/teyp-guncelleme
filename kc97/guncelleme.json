@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
+  "surumNotlari": "9.9: Çalan şarkı artık arka planda sürekli denetlenir; bağlantı koparsa kendiliğinden yeniden kurulur, ad dinamik adada ve ana ekranda görünür. YouTube Music penceresi yenilendi: Google hesabınla giriş yapınca kendi listelerin, beğendiklerin, önerilenler ve daha önce dinlediklerin gelir. Yeni sürüm çıkınca ana ekranın üstünde Hemen güncelle düğmesi belirir; denetim internet bağlanınca yapılır. Mağazada üç yeni yazılım: Müzik Çalar (USB ve hafızadaki şarkılar), Lastik Basıncı (Bluetooth sensörlerle) ve Araç Kamerası (döngü kayıt). 9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800512645395,
+ "bitisMs": 1800521553524,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -623,6 +623,51 @@
   ],
   "uygulamalar": [
    {
+    "aciklama": "USB, SD ve hafızadaki müzik arşivin: şarkı, sanatçı, albüm, klasör ve favoriler; albüm kapakları, aralıksız geçiş, bozuk Türkçe harfleri düzeltme, USB takılınca kaldığı yerden devam. İnternet gerekmez.",
+    "ad": "Müzik Çalar",
+    "boyut": 148761,
+    "dosya": "kc97/magaza/uygulama/com.teyptus.muzik-1.apk",
+    "imzaSha256": "b912a0793bb8b0b54a9fbb3255562ffb167143f1731a10daa2d1066011db4bb7",
+    "minSdk": 21,
+    "paket": "com.teyptus.muzik",
+    "sha256": "0a5add972e374e0a73c33a0bdf311906185978e8ef84bdc0aaf4ad3c05acf11a",
+    "simge": "kc97/magaza/uygulama/com.teyptus.muzik-c7e898976a6f.png",
+    "simgeBoyut": 19097,
+    "simgeSha256": "c7e898976a6f07cb35bab053cc9af1b03726083496309c21fdfbf737abcfa23c",
+    "surumAdi": "1.0",
+    "surumKodu": 1
+   },
+   {
+    "aciklama": "Bluetooth’lu (BLE) lastik sensörlerinden dört tekerin basıncı, sıcaklığı ve pili. Hava kaçağını, düşük basıncı ve ısınmayı sesli uyarır; soğuk/sıcak lastik farkını hesaplar. Subap başlığı tipi sensör gerekir.",
+    "ad": "Lastik Basıncı",
+    "boyut": 148761,
+    "dosya": "kc97/magaza/uygulama/com.teyptus.lastik-1.apk",
+    "imzaSha256": "b912a0793bb8b0b54a9fbb3255562ffb167143f1731a10daa2d1066011db4bb7",
+    "minSdk": 21,
+    "paket": "com.teyptus.lastik",
+    "sha256": "6a6b871c3c2405d6b1b76a0d36b93b5b8337521473b21acdf7059fd1ebd68a29",
+    "simge": "kc97/magaza/uygulama/com.teyptus.lastik-0e16b859667c.png",
+    "simgeBoyut": 24869,
+    "simgeSha256": "0e16b859667c904af0d2f1aa0e4cf25d58d178d2d40403bb57b0d2c9463f6a73",
+    "surumAdi": "1.0",
+    "surumKodu": 1
+   },
+   {
+    "aciklama": "Teybe bağlı kamerayla döngü kayıt: arka planda çeker, yer dolunca en eskiyi siler, sert fren ya da darbede o anı kilitler. USB’ye kayıt, açılışta kendiliğinden başlama, kayıtları izleme.",
+    "ad": "Araç Kamerası",
+    "boyut": 144665,
+    "dosya": "kc97/magaza/uygulama/com.teyptus.kamera-1.apk",
+    "imzaSha256": "b912a0793bb8b0b54a9fbb3255562ffb167143f1731a10daa2d1066011db4bb7",
+    "minSdk": 21,
+    "paket": "com.teyptus.kamera",
+    "sha256": "dc2211339241f0fe60a3a0e4ab19f78d752bed3648ba2ea37bef8c57a5ce4ff5",
+    "simge": "kc97/magaza/uygulama/com.teyptus.kamera-69169ef621be.png",
+    "simgeBoyut": 20242,
+    "simgeSha256": "69169ef621bec0653ed348c67bdac979362e06b9476b9a907fe226f6dad50c4e",
+    "surumAdi": "1.0",
+    "surumKodu": 1
+   },
+   {
     "aciklama": "ELM327 ile canlı motor verileri, yakıt tüketimi ve yolculuk bilgisayarı, hararet/akü/şarj uyarıları, canlı grafikler, Türkçe açıklamalı arıza kodları, donmuş kare, hazırlık testleri, CSV kayıt.",
     "ad": "OBD Panel",
     "boyut": 161311,
@@ -969,7 +1014,7 @@
    }
   ]
  },
- "surum": 28,
+ "surum": 29,
  "temalar": [
   {
    "boyut": 721381,
@@ -1061,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 7801086,
-  "dosya": "apk/teyptus-48.apk",
-  "notlar": "9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
-  "sha256": "68025cbb70f421db0d49527367433a1056313fb8a5b810418d6864a1ecd87bc8",
-  "surumAdi": "9.8",
-  "surumKodu": 48
+  "boyut": 7825662,
+  "dosya": "apk/teyptus-49.apk",
+  "notlar": "9.9: Çalan şarkı artık arka planda sürekli denetlenir; bağlantı koparsa kendiliğinden yeniden kurulur, ad dinamik adada ve ana ekranda görünür. YouTube Music penceresi yenilendi: Google hesabınla giriş yapınca kendi listelerin, beğendiklerin, önerilenler ve daha önce dinlediklerin gelir. Yeni sürüm çıkınca ana ekranın üstünde Hemen güncelle düğmesi belirir; denetim internet bağlanınca yapılır. Mağazada üç yeni yazılım: Müzik Çalar (USB ve hafızadaki şarkılar), Lastik Basıncı (Bluetooth sensörlerle) ve Araç Kamerası (döngü kayıt). 9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
+  "sha256": "0969ffed613ee82c8ccf0cfae9871d6e964b3e4b93363ed9b7bf48ddad3f3acd",
+  "surumAdi": "9.9",
+  "surumKodu": 49
  },
- "yayinMs": 1798007045395
+ "yayinMs": 1798015953524
 }

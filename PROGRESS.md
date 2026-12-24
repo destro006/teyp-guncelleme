@@ -9,7 +9,11 @@
 - [x] Yedi bölümlü kontrol paneli
 - [x] Gün Batımı, Kağıt, Savana, Dağ Çember ve Lavanta'da üst üste binen kartlar düzeltildi
 - [x] Alt çubukta simge taşıdıktan sonra dokunuşların çalışmaması düzeltildi
-- [x] 298 JUnit, 107 ekran ve servis denemesi, 22 temada 3605 dokunma ve 968 YouTube Music denetimi, 171 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti; Chromium 69'da 32 göstergenin çizimi ve akıcılığı doğrulandı
+- [x] Akıcılık: ekrana yalnız değişen bilgi gider, akan göstergeler gereksiz kare istemez, teyp takılırsa ağır süsler kendiliğinden azalır; ayarı Kontrol paneli, Ana ekran, Akıcılık
+- [x] Konuş düğmesi ChatGPT'yi doğrudan sesli açar (ChatGPT ya da Gemini seçilebilir)
+- [x] Teyp takılınca kısa dokunuşun uzun basma sayılması ve geniş göstergelerin kenardan taşması düzeltildi
+- [x] 304 JUnit, 114 ekran ve servis denemesi, 22 temada 3605 dokunma ve 968 YouTube Music denetimi, 191 akıcılık ve asistan denetimi, 171 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti; Chromium 69'da çizim doğrulandı
+- [ ] ChatGPT'nin sesli açılışının gerçek teypte denenmesi
 - [ ] Ekolayzırın teypte etkili olması (sorun kaydı bekleniyor)
 - [ ] Gerçek teypte doğrulama
 

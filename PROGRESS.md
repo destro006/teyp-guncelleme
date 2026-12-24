@@ -1,3 +1,17 @@
+# PROGRESS.md — Teyp Tuş 9.7 (Sürüm Kodu 47 / Yayın 27)
+
+9.5 ve 9.6 ana kanala çıkmadı; içindekiler bu sürümle gelir.
+
+- [x] Şarkı bilgisi: bildirim erişimi Android 8+ kuralına göre açılır ve gerçekten denetlenir; bütün kaynaklar tek hakemden geçer (`BildirimErisimi`, `MedyaMotoru`, `MedyaHakem`, `OturumDokumu`, `MedyaYayinAlici`)
+- [x] Dinamik ada baştan yazıldı: `AdaMotoru`, `AdaGorunum`, `AdaIcerik`, `AdaIcerikci`, `AdaYer`, `AdaBildirim`, `AdaSayac`, `DinamikAdaServis`
+- [x] Ada güncellemeden sonra bir kez kendiliğinden açılır ve ana ekranda görünür
+- [x] Ada ayarları sayfası ve "Gerçek adada dene" (`AdaActivity`, `ada.html`); sesle sayaç
+- [x] 276 JUnit, 76 ekran denemesi, 22 temada 3305 dokunma denetimi, 120 sayfa ve 101 mağaza yazılımı durumu geçti; WebView denetimi temiz
+- [ ] Gerçek teypte doğrulama (şarkı adı, adanın haritanın üstünde görünmesi, Ses testi)
+- [ ] 40 resimli kadranın özgün resimleri bekleniyor
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.6 (Sürüm Kodu 46 / Yayın 26)
 
 9.5 ana kanala çıkmadı; içindekiler bu sürümle gelir.

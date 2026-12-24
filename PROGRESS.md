@@ -5,9 +5,11 @@
 - [x] Dinamik adaya dokununca Teyp'in kapanması düzeltildi (Android 9'da desteklenmeyen düzenli ifade ayarı)
 - [x] Dokununca tam ekran Merkez: müzik ve sözler, yol, telefon, hazır yanıtlı mesajlar, araç, hava, sayaç, 16 kısayol
 - [x] YouTube Music tam ekran, tema renginde; sözler, radyo, tekrar, ses, ekolayzır
-- [x] 12 yatay retro hız göstergesi; yedi bölümlü kontrol paneli
+- [x] 32 hız göstergesi Blender'da gerçek 3B modellerle baştan üretildi (20 kadran, 12 yatay retro); ibre, tambur, sıvı ve ışık katmanları canlı
+- [x] Yedi bölümlü kontrol paneli
+- [x] Gün Batımı, Kağıt, Savana, Dağ Çember ve Lavanta'da üst üste binen kartlar düzeltildi
 - [x] Alt çubukta simge taşıdıktan sonra dokunuşların çalışmaması düzeltildi
-- [x] 298 JUnit, 107 ekran ve servis denemesi, 22 temada 3477 dokunma ve 968 YouTube Music denetimi, 171 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti; Chromium 69'da çizim doğrulandı
+- [x] 298 JUnit, 107 ekran ve servis denemesi, 22 temada 3605 dokunma ve 968 YouTube Music denetimi, 171 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti; Chromium 69'da 32 göstergenin çizimi ve akıcılığı doğrulandı
 - [ ] Ekolayzırın teypte etkili olması (sorun kaydı bekleniyor)
 - [ ] Gerçek teypte doğrulama
 

@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.0: Teyp daha akıcı: ekrana yalnız değişen bilgi gönderilir, teyp takılırsa ağır görsel süsler kendiliğinden azalır (Kontrol paneli, Ana ekran, Akıcılık). ChatGPT yüklüyse Konuş düğmesi doğrudan ChatGPT'yi sesli sohbette açar; Gemini'ye dönmek için Kontrol paneli, Ses ve müzik, Sesli asistan bölümüne bakın. Dinamik adaya dokununca artık tam ekran Merkez açılır: çalan şarkı ve sözleri, yol tarifi, aramalar, mesajlar, araç bilgileri, hava, sayaç ve 16 kısayol tek yerde. Mesajları dinleyebilir, hazır cümlelerle tek dokunuşta yanıtlayabilirsiniz. YouTube Music tam ekran oldu: büyük oynatıcı, sözler, radyo, tekrar, ses ve ekolayzır düğmeleri tema renginizde. Hız göstergeleri baştan yapıldı: gerçek üç boyutlu 32 tasarım (krom, ahşap, deri, pirinç, cam, neon) ve yanlarında 40 resimli kadran; değiştirmek için ana ekranda hız göstergesine dokunun, 3D ya da Retro'yu seçin. Kontrol paneli yedi anlaşılır bölüme ayrıldı. Şarkı çalarken adaya dokununca Teyp'in kapanması düzeltildi. Alt çubukta bir simgeyi taşıdıktan sonra dokunuşların çalışmaması düzeltildi. 9.9: Çalan şarkı artık arka planda sürekli denetlenir; bağlantı koparsa kendiliğinden yeniden kurulur, ad dinamik adada ve ana ekranda görünür. YouTube Music penceresi yenilendi: Google hesabınla giriş yapınca kendi listelerin, beğendiklerin, önerilenler ve daha önce dinlediklerin gelir. Yeni sürüm çıkınca ana ekranın üstünde Hemen güncelle düğmesi belirir; denetim internet bağlanınca yapılır. Mağazada üç yeni yazılım: Müzik Çalar (USB ve hafızadaki şarkılar), Lastik Basıncı (Bluetooth sensörlerle) ve Araç Kamerası (döngü kayıt). 9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
+  "surumNotlari": "10.1: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800551026942,
+ "bitisMs": 1800561723948,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 30,
+ "surum": 31,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 9115480,
-  "dosya": "apk/teyptus-50.apk",
-  "notlar": "10.0: Teyp daha akıcı: ekrana yalnız değişen bilgi gönderilir, teyp takılırsa ağır görsel süsler kendiliğinden azalır (Kontrol paneli, Ana ekran, Akıcılık). ChatGPT yüklüyse Konuş düğmesi doğrudan ChatGPT'yi sesli sohbette açar; Gemini'ye dönmek için Kontrol paneli, Ses ve müzik, Sesli asistan bölümüne bakın. Dinamik adaya dokununca artık tam ekran Merkez açılır: çalan şarkı ve sözleri, yol tarifi, aramalar, mesajlar, araç bilgileri, hava, sayaç ve 16 kısayol tek yerde. Mesajları dinleyebilir, hazır cümlelerle tek dokunuşta yanıtlayabilirsiniz. YouTube Music tam ekran oldu: büyük oynatıcı, sözler, radyo, tekrar, ses ve ekolayzır düğmeleri tema renginizde. Hız göstergeleri baştan yapıldı: gerçek üç boyutlu 32 tasarım (krom, ahşap, deri, pirinç, cam, neon) ve yanlarında 40 resimli kadran; değiştirmek için ana ekranda hız göstergesine dokunun, 3D ya da Retro'yu seçin. Kontrol paneli yedi anlaşılır bölüme ayrıldı. Şarkı çalarken adaya dokununca Teyp'in kapanması düzeltildi. Alt çubukta bir simgeyi taşıdıktan sonra dokunuşların çalışmaması düzeltildi. 9.9: Çalan şarkı artık arka planda sürekli denetlenir; bağlantı koparsa kendiliğinden yeniden kurulur, ad dinamik adada ve ana ekranda görünür. YouTube Music penceresi yenilendi: Google hesabınla giriş yapınca kendi listelerin, beğendiklerin, önerilenler ve daha önce dinlediklerin gelir. Yeni sürüm çıkınca ana ekranın üstünde Hemen güncelle düğmesi belirir; denetim internet bağlanınca yapılır. Mağazada üç yeni yazılım: Müzik Çalar (USB ve hafızadaki şarkılar), Lastik Basıncı (Bluetooth sensörlerle) ve Araç Kamerası (döngü kayıt). 9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
-  "sha256": "ebf90c011cdd71d59efa8de33c7a24107073dc93b9551355f14b32b1dac82824",
-  "surumAdi": "10.0",
-  "surumKodu": 50
+  "boyut": 9131929,
+  "dosya": "apk/teyptus-51.apk",
+  "notlar": "10.1: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı.",
+  "sha256": "71d9aa262e8f08cabe4713aa411a9ce1275274f784e7e320f346c5b6f0d466bb",
+  "surumAdi": "10.1",
+  "surumKodu": 51
  },
- "yayinMs": 1798045426942
+ "yayinMs": 1798056123948
 }

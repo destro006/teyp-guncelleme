@@ -1,3 +1,18 @@
+# PROGRESS.md — Teyp Tuş 10.1 (Sürüm Kodu 51 / Yayın 31)
+
+- [x] Alt şerit baştan yazıldı: gerçek çubuk yüksekliğini ölçer, erişilebilirlik katmanında fabrika çubuğunun üstüne çizilir; kısayol, müzik ve sade görünümleri
+- [x] İzin yoksa ekran bunu açıkça söyler ve adım adım açtırır; teyp izni sonradan kaldırırsa ana ekranda uyarır
+- [x] Ekolayzır: Android motoru açılamıyorsa çalışan yolları sunar (fabrika ekolayzırı, Teyp çaları)
+- [x] Teyp çalarına 10 bant ekolayzır; Chromium 69 ve güncel Chromium'da çıkış sesi ölçüldü (125 Hz +10 dB, 8 kHz −9 dB)
+- [x] Android 8.0'da bildirim izni sistemin kendi kaydından denetlenir
+- [x] Ayrıntılı sorun kaydı; telefon sayfasından fabrika ekolayzırını indirme
+- [x] 315 JUnit, 116 ekran ve servis denemesi, 22 temada 3605 dokunma ve 968 YouTube Music denetimi, 191 akıcılık denetimi, 195 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti
+- [ ] Alt şeridin gerçek teypte denenmesi (erişilebilirlik izniyle)
+- [ ] Teyp çalarının gerçek teypte ve gerçek hesapla denenmesi
+- [ ] Yeni sorun kaydı
+
+---
+
 # PROGRESS.md — Teyp Tuş 10.0 (Sürüm Kodu 50 / Yayın 30)
 
 9.9.1 ana kanala çıkmadı; içindekiler bu sürümle gelir.

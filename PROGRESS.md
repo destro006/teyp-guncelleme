@@ -1,4 +1,4 @@
-# PROGRESS.md — Teyp Tuş 10.1 (Sürüm Kodu 51 / Yayın 31)
+# PROGRESS.md — Teyp Tuş 10.1 (Sürüm Kodu 51 / Yayın 32)
 
 - [x] Alt şerit baştan yazıldı: gerçek çubuk yüksekliğini ölçer, erişilebilirlik katmanında fabrika çubuğunun üstüne çizilir; kısayol, müzik ve sade görünümleri
 - [x] İzin yoksa ekran bunu açıkça söyler ve adım adım açtırır; teyp izni sonradan kaldırırsa ana ekranda uyarır
@@ -6,10 +6,15 @@
 - [x] Teyp çalarına 10 bant ekolayzır; Chromium 69 ve güncel Chromium'da çıkış sesi ölçüldü (125 Hz +10 dB, 8 kHz −9 dB)
 - [x] Android 8.0'da bildirim izni sistemin kendi kaydından denetlenir
 - [x] Ayrıntılı sorun kaydı; telefon sayfasından fabrika ekolayzırını indirme
-- [x] 315 JUnit, 116 ekran ve servis denemesi, 22 temada 3605 dokunma ve 968 YouTube Music denetimi, 191 akıcılık denetimi, 195 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti
+- [x] Root araçları ekranı ve KC97 betikleri: kalıcı izinler, hızlandırma, gereksiz uygulamaları dondurma, sistem uygulaması, alt çubuk, ekolayzır keşfi, tek komutla geri alma
+- [x] Onaylanmayan riskli değişiklik kendiliğinden geri alınır; betikler sahte teypte mksh ile 37 denetimden geçti
+- [x] Root çalışıyorsa güncelleme araç dururken sormadan kurulur ve ana ekran geri açılır
+- [x] Mikrofon testi: canlı dalga, gürültü tabanı, A/B karşılaştırma, ses kartının mikrofon ayarları
+- [x] 319 JUnit, 123 ekran ve servis denemesi, 22 temada 3605 dokunma ve 968 YouTube Music denetimi, 191 akıcılık denetimi, 240 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti
 - [ ] Alt şeridin gerçek teypte denenmesi (erişilebilirlik izniyle)
 - [ ] Teyp çalarının gerçek teypte ve gerçek hesapla denenmesi
 - [ ] Yeni sorun kaydı
+- [ ] Root araçlarının gerçek teypte denenmesi
 
 ---
 

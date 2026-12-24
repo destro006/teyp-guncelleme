@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "9.7: Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
+  "surumNotlari": "9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800492939877,
+ "bitisMs": 1800512645395,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -969,7 +969,7 @@
    }
   ]
  },
- "surum": 27,
+ "surum": 28,
  "temalar": [
   {
    "boyut": 721381,
@@ -1061,12 +1061,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 4256235,
-  "dosya": "apk/teyptus-47.apk",
-  "notlar": "9.7: Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
-  "sha256": "7713824998ca10c4ca117488aeb04cee2975c359986f619fad2f6e3e1a674277",
-  "surumAdi": "9.7",
-  "surumKodu": 47
+  "boyut": 7801086,
+  "dosya": "apk/teyptus-48.apk",
+  "notlar": "9.8: 40 yeni resimli hız kadranı: 20 klasik, 20 premium. Ana ekranda hız göstergesine dokunun, üstteki Grup düğmesiyle Klasik ya da Premium kadranlara geçin. Dinamik ada baştan yazıldı ve teyp açılınca ana ekranda görünür. Çalan şarkı, aramalar, yol tarifi, mesajlar, sayaç, indirme ve araç uyarıları adada; dokununca kart, basılı tutunca hızlı panel açılır. YouTube Music'te çalan şarkının adada ve ana ekranda görünmemesi düzeltildi. Rengini, yerini ve göstereceklerini Kontrol paneli, Ada ayarları bölümünden seçersiniz. Şarkı sözleri çalan müzikle birlikte akar; satıra dokununca şarkı oraya gelir, bulunan söz internetsiz de açılır. Rutinler: teyp açılınca, saati gelince, hava kararınca, hızlanınca ya da araç durunca teyp sizin seçtiğiniz adımları kendisi yapar. Ayar yedeği: bütün düzeninizi saklar, geri yükler, telefona aktarır. Mağazada 8 yeni yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler. Ana ekranda bir nesneyi taşıdıktan sonra \"Bitti\"ye basınca ekranın kilitlenmesi düzeltildi; her nesne büyütülüp küçültülebilir. Ekolayzır baştan bağlandı: Ses testi dört yolu dener ve çalışanı seçer. Kaydırılamayan sayfalar ve küçük düğmeler düzeltildi.",
+  "sha256": "68025cbb70f421db0d49527367433a1056313fb8a5b810418d6864a1ecd87bc8",
+  "surumAdi": "9.8",
+  "surumKodu": 48
  },
- "yayinMs": 1797987339877
+ "yayinMs": 1798007045395
 }

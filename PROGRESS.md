@@ -1,3 +1,12 @@
+# PROGRESS.md — Teyp Tuş 9.8 (Sürüm Kodu 48 / Yayın 28)
+
+- [x] 40 resimli hız kadranı (20 klasik, 20 premium): dijital katman tasarımcının paketinden, yüz, iğne ve göbek depoda çizildi (`tools/kadran/`)
+- [x] Bütün kadran sayılarında en az 4,5:1 kontrast ölçüldü; 3727 kadran denetimi geçti (320, 450, 700 px; 0, 100, 240, 288, veri yok)
+- [x] 276 JUnit, 76 ekran denemesi, 22 temada ana ekran denetimi, 120 sayfa ve 101 mağaza yazılımı durumu geçti; Chromium 69'da çizim doğrulandı
+- [ ] Gerçek teypte doğrulama
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.7 (Sürüm Kodu 47 / Yayın 27)
 
 9.5 ve 9.6 ana kanala çıkmadı; içindekiler bu sürümle gelir.
@@ -8,7 +17,7 @@
 - [x] Ada ayarları sayfası ve "Gerçek adada dene" (`AdaActivity`, `ada.html`); sesle sayaç
 - [x] 276 JUnit, 76 ekran denemesi, 22 temada 3305 dokunma denetimi, 120 sayfa ve 101 mağaza yazılımı durumu geçti; WebView denetimi temiz
 - [ ] Gerçek teypte doğrulama (şarkı adı, adanın haritanın üstünde görünmesi, Ses testi)
-- [ ] 40 resimli kadranın özgün resimleri bekleniyor
+- [x] 40 resimli kadran (9.8'de çizildi)
 
 ---
 

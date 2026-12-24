@@ -1,3 +1,19 @@
+# PROGRESS.md — Teyp Tuş 9.6 (Sürüm Kodu 46 / Yayın 26)
+
+9.5 ana kanala çıkmadı; içindekiler bu sürümle gelir.
+
+- [x] Şarkı sözleri, rutinler ve ayar yedeği (`SozActivity`, `RutinActivity`, `Rutinler`, `Yedek`; `sozler.html`, `rutin.html`, `yedek.html`)
+- [x] Mağazaya 8 yazılım: Yakınımda, Namaz, Hava, Haberler, Podcast, Ortam Sesleri, Mola Oyunları, Depremler (toplam 23)
+- [x] Resimli hız kadranı motoru ve içe aktarma aracı (`hiz.js`, `tools/hibrit.py`); 40 kadranın dijital katmanı ve yazı tipleri hazır
+- [ ] 40 kadranın özgün yüz, iğne ve göbek resimleri bekleniyor; gelene kadar galeride yalnız 20 çizim kadran var
+- [x] Ses testinde bir sorunun yanıtının sonraki soruya sayılması düzeltildi (`EqSinayici`, `eq.html`)
+- [x] Kaydırılamayan sayfalar, küçük düğmeler ve küçük yazılar düzeltildi
+- [x] 272 JUnit, 30 ekran, 9 QR köprüsü, 9 yeni özellik, 4 widget, 7 ses testi; 22 temada 3346 dokunma denetimi, 111 sayfa ve 101 mağaza yazılımı durumu geçti
+- [ ] Canlı söz, hava, haber, podcast ve deprem servisleriyle deneme (yapım ortamının ağı kapalı)
+- [ ] Gerçek teypte doğrulama (özellikle Ses testi)
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.5 (Sürüm Kodu 45 / Yayın 25)
 
 - [x] Taşıma sonrası "Bitti" ile ekranın kilitlenmesi: eski WebView'in (Chrome 69) savurma sonrası ilk dokunuşu yutması giderildi (`ana.js`); aynı motorda 0/5 → 5/5

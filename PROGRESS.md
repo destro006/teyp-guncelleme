@@ -1,3 +1,18 @@
+# PROGRESS.md — Teyp Tuş 10.0 (Sürüm Kodu 50 / Yayın 30)
+
+9.9.1 ana kanala çıkmadı; içindekiler bu sürümle gelir.
+
+- [x] Dinamik adaya dokununca Teyp'in kapanması düzeltildi (Android 9'da desteklenmeyen düzenli ifade ayarı)
+- [x] Dokununca tam ekran Merkez: müzik ve sözler, yol, telefon, hazır yanıtlı mesajlar, araç, hava, sayaç, 16 kısayol
+- [x] YouTube Music tam ekran, tema renginde; sözler, radyo, tekrar, ses, ekolayzır
+- [x] 12 yatay retro hız göstergesi; yedi bölümlü kontrol paneli
+- [x] Alt çubukta simge taşıdıktan sonra dokunuşların çalışmaması düzeltildi
+- [x] 298 JUnit, 107 ekran ve servis denemesi, 22 temada 3477 dokunma ve 968 YouTube Music denetimi, 171 sayfa ve 134 mağaza yazılımı durumu, 3728 kadran denetimi geçti; Chromium 69'da çizim doğrulandı
+- [ ] Ekolayzırın teypte etkili olması (sorun kaydı bekleniyor)
+- [ ] Gerçek teypte doğrulama
+
+---
+
 # PROGRESS.md — Teyp Tuş 9.9 (Sürüm Kodu 49 / Yayın 29)
 
 - [x] Şarkı bilgisi arka planda sürekli denetlenir, kopan bağlantı kendiliğinden kurulur

@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.1: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı. Yeni Root araçları ekranı: izinleri tek dokunuşta kalıcı verir, teybi hızlandırır, gereksiz uygulamaları dondurur ve hepsini geri alır. Mikrofon testi: canlı dalga, gürültü ölçümü ve A/B karşılaştırma. GPS hızı beklemeden güncellenir.",
+  "surumNotlari": "10.2: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı. Yeni Root araçları ekranı: izinleri tek dokunuşta kalıcı verir, teybi hızlandırır, gereksiz uygulamaları dondurur ve hepsini geri alır. Mikrofon testi: canlı dalga, gürültü ölçümü ve A/B karşılaştırma. GPS hızı beklemeden güncellenir.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 32,
+ "surum": 33,
  "temalar": [
   {
    "boyut": 721381,
@@ -1105,10 +1105,10 @@
  ],
  "uygulama": {
   "boyut": 9161417,
-  "dosya": "apk/teyptus-51.apk",
-  "notlar": "10.1: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı. Yeni Root araçları ekranı: izinleri tek dokunuşta kalıcı verir, teybi hızlandırır, gereksiz uygulamaları dondurur ve hepsini geri alır. Mikrofon testi: canlı dalga, gürültü ölçümü ve A/B karşılaştırma. GPS hızı beklemeden güncellenir.",
-  "sha256": "b6c2393c62f78787f645f258a8efb82207ad7e8af6fde2952d066c15f72760e3",
-  "surumAdi": "10.1",
-  "surumKodu": 51
+  "dosya": "apk/teyptus-52.apk",
+  "notlar": "10.2: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı. Yeni Root araçları ekranı: izinleri tek dokunuşta kalıcı verir, teybi hızlandırır, gereksiz uygulamaları dondurur ve hepsini geri alır. Mikrofon testi: canlı dalga, gürültü ölçümü ve A/B karşılaştırma. GPS hızı beklemeden güncellenir.",
+  "sha256": "85c2e575fe56e158f80d98655096a6131626cdffe68c3595f17afd1773fef46a",
+  "surumAdi": "10.2",
+  "surumKodu": 52
  }
 }

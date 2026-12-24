@@ -1,4 +1,6 @@
-# PROGRESS.md — Teyp Tuş 10.1 (Sürüm Kodu 51 / Yayın 32)
+# PROGRESS.md — Teyp Tuş 10.2 (Sürüm Kodu 52 / Yayın 33)
+
+10.1 ana kanala çıkmadı; içindekiler bu sürümle gelir.
 
 - [x] Alt şerit baştan yazıldı: gerçek çubuk yüksekliğini ölçer, erişilebilirlik katmanında fabrika çubuğunun üstüne çizilir; kısayol, müzik ve sade görünümleri
 - [x] İzin yoksa ekran bunu açıkça söyler ve adım adım açtırır; teyp izni sonradan kaldırırsa ana ekranda uyarır

@@ -1,3 +1,13 @@
+# PROGRESS.md — Teyp Tuş 10.3 (Sürüm Kodu 53 / Yayın 34)
+
+- [x] Döner düğme ve sağ sol tuş yakalama baştan yazıldı: root ile ikili çekirdek olayları, uyanınca kendini yenileme, Tuş kalibrasyonu ekranı
+- [x] Stüdyo: kanal kanal 10 ve 31 bant, parametrik eğri, geçişler, zaman ve faz, A/B, kayıtlar; Sürüş ile ortak durum
+- [x] STEG bağlantı katmanı (Bluetooth SPP ve BLE, USB, seri), paket inceleyici ve benzetim
+- [ ] STEG'in gerçek paket dili: üretici yayımlamıyor, kayıt bekleniyor; o zamana kadar amfiye ayar gönderilmez
+- [x] Ana ekranda Ekle çekmecesi, uygulama kısayolları, widget listesi
+- [x] 22 temada ölü siyah alan ve kenar çubuğu taraması
+- [ ] Gerçek teypte deneme
+
 # PROGRESS.md — Teyp Tuş 10.2 (Sürüm Kodu 52 / Yayın 33)
 
 10.1 ana kanala çıkmadı; içindekiler bu sürümle gelir.

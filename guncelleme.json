@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.2: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı. Yeni Root araçları ekranı: izinleri tek dokunuşta kalıcı verir, teybi hızlandırır, gereksiz uygulamaları dondurur ve hepsini geri alır. Mikrofon testi: canlı dalga, gürültü ölçümü ve A/B karşılaştırma. GPS hızı beklemeden güncellenir.",
+  "surumNotlari": "10.3: Döner düğme ve sağ sol tuşlar baştan yazıldı: teyp uyuyup uyandığında dinleme kendini yeniler, hızlı çevirmede tık kaçmaz. Yeni Tuş kalibrasyonu ekranı düğmeyi çevirdikçe gelen sinyali canlı gösterir ve adım adım öğrenir. Ekolayzırın iki kipi var: Sürüş büyük düğmelerle hızlı ayar, Stüdyo kanal kanal 10 ya da 31 bant, parametrik eğri, geçişler, zaman hizalama ve kayıtlar. İkisi aynı ayarı paylaşır. STEG amfi için bağlantı ekranı ve paket inceleyici eklendi; STEG'in dili tanımlanana kadar amfiye ayar gönderilmez. Ana ekranda boş yere basılı tutunca Ekle açılır: uygulama, teyp özelliği ya da widget koyun, sürükleyin, kaldırın.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -45,17 +45,17 @@
     "tur": "tema"
    },
    {
-    "acik": 1222289,
+    "acik": 1222302,
     "ad": "Tapınak",
-    "boyut": 1208319,
-    "dosya": "magaza/tema-kale-1.zip",
-    "icerik": "417197d26030ce1eff81de5cfaed38a18578d4371717d357953d5e9daf6e2e44",
+    "boyut": 1208490,
+    "dosya": "magaza/tema-kale-2.zip",
+    "icerik": "2dc3f63fdfde7435ab194a8800f3eeefce04e032d2793825ada69902bff611ca",
     "id": "kale",
     "onizleme": "magaza/onizleme/tema-kale-281eb946f50f.jpg",
     "onizlemeBoyut": 24134,
     "onizlemeSha256": "281eb946f50f47e9c2150fb139ca2061ad63d1a6badf4f0e2baad237360fa28c",
-    "sha256": "869d049ee4a668fb7327100517346015ecdf418fe0cbb731a7502e5356e25be4",
-    "surum": 1,
+    "sha256": "6e0886b046ef7451dfbfbf3e5a894f59cc686bda5cbb8e88c929ef7c57d7b6b3",
+    "surum": 2,
     "tur": "tema"
    },
    {
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 33,
+ "surum": 34,
  "temalar": [
   {
    "boyut": 721381,
@@ -1104,11 +1104,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9161417,
-  "dosya": "apk/teyptus-52.apk",
-  "notlar": "10.2: Alt şerit artık teybin mor alt çubuğunun üzerini kaplar: kısayollar, saat, çalan şarkı ve düğmelerin çevresinde ses halkası. Bunun için bir kez erişilebilirlik izni gerekir; Kontrol paneli, Alt şerit ekranı izni adım adım açtırır. Ekolayzır: teybiniz Android ekolayzırını kabul etmiyorsa ekran bunu açıkça söyler ve çalışan yolları sunar: fabrika ekolayzırı ya da Teyp çaları (YouTube Music şarkılarını Teyp çalar, 10 bant çalışır). Şarkı bilgisi izninin gerçekten açık olup olmadığı artık doğru denetlenir. Sorun kaydı çok daha ayrıntılı. Yeni Root araçları ekranı: izinleri tek dokunuşta kalıcı verir, teybi hızlandırır, gereksiz uygulamaları dondurur ve hepsini geri alır. Mikrofon testi: canlı dalga, gürültü ölçümü ve A/B karşılaştırma. GPS hızı beklemeden güncellenir.",
-  "sha256": "85c2e575fe56e158f80d98655096a6131626cdffe68c3595f17afd1773fef46a",
-  "surumAdi": "10.2",
-  "surumKodu": 52
+  "boyut": 9222928,
+  "dosya": "apk/teyptus-53.apk",
+  "notlar": "10.3: Döner düğme ve sağ sol tuşlar baştan yazıldı: teyp uyuyup uyandığında dinleme kendini yeniler, hızlı çevirmede tık kaçmaz. Yeni Tuş kalibrasyonu ekranı düğmeyi çevirdikçe gelen sinyali canlı gösterir ve adım adım öğrenir. Ekolayzırın iki kipi var: Sürüş büyük düğmelerle hızlı ayar, Stüdyo kanal kanal 10 ya da 31 bant, parametrik eğri, geçişler, zaman hizalama ve kayıtlar. İkisi aynı ayarı paylaşır. STEG amfi için bağlantı ekranı ve paket inceleyici eklendi; STEG'in dili tanımlanana kadar amfiye ayar gönderilmez. Ana ekranda boş yere basılı tutunca Ekle açılır: uygulama, teyp özelliği ya da widget koyun, sürükleyin, kaldırın.",
+  "sha256": "66fdd746b51c02025202f2bb14a314b15062895827df70b204e6589f9cb6cc72",
+  "surumAdi": "10.3",
+  "surumKodu": 53
  }
 }

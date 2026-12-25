@@ -1,3 +1,14 @@
+# PROGRESS.md — Teyp Tuş 10.4 (Sürüm Kodu 54 / Yayın 35)
+
+- [x] Alt kokpit çubuğu: saat, dinamik ada ve bildirim akışı tek parça; iki yanda kaydırılan simge kanatları, ekleme, sıralama, kaldırma
+- [x] Ana ekranlar 8 px ızgarada yeniden dizildi; 3B temaların yan boşlukları sahneyle dolduruldu
+- [x] Gövdesi temanın rengini alan üç yeni 3B gösterge; toplam 35 çizim ve 40 resimli kadran
+- [x] Eski WebView'da (Chromium 69) düşen çift duraklı renk geçişleri açıldı: beyaz pus gitti, ekolayzır çubukları ve plak göründü; denetimi test.sh'de
+- [x] STEG SDSP Bluetooth dili üreticinin kendi uygulamasından okundu: ana ses, bas, susturma, giriş, 8 kayıtlı ayar
+- [ ] STEG bant ekolayzırı ve geçiş frekansları: üreticinin uygulamasında yok, yalnız bilgisayar yazılımında
+- [x] 345 JUnit, 154 cihaz benzetimi, 3661 ana ekran, 374 yerleşim, 968 YouTube Music, 3728 kadran, 206 akıcılık denetimi, 345 sayfa ve 134 mağaza yazılımı durumu geçti
+- [ ] Gerçek teypte ve gerçek amfide deneme
+
 # PROGRESS.md — Teyp Tuş 10.3 (Sürüm Kodu 53 / Yayın 34)
 
 - [x] Döner düğme ve sağ sol tuş yakalama baştan yazıldı: root ile ikili çekirdek olayları, uyanınca kendini yenileme, Tuş kalibrasyonu ekranı

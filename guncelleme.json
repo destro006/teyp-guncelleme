@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.9: Omni-Aware Teyp OS Beyni ve Evrensel Eller Serbest WhatsApp Otomasyonu eklendi. Gemini Live artık canlı sistem bağlamını (cihaz profili, hız/OBD, 200 kademe ses, parlaklık, aktif tema, EQ/Steg durumu, çalan medya, kurulu uygulamalar ve son mesaj gönderenler) gerçek zamanlı okur ve sıfır reddetmeli 10 yerleşik sistem aracıyla (sendWhatsAppMessage, placePhoneCall, openOrControlAnyApp, changeAnyTapeSetting, executeUiScreenAction, controlMediaPlayback, adjustVolumeAndDsp, navigateToDestination, readAndManageNotifications, reportIssueByVoice) tüm kokpiti eller serbest yönetir. Hem standart WhatsApp hem WhatsApp Business için 3 katmanlı gönderim (RemoteInput arka plan sessiz yanıt, Erişilebilirlik otomatik Gönder tıklama + 380 ms haritaya/kokpite geri dönüş ve TV Box bağlı cihaz rehberi) ile Türkçe kişi bulanık eşleştirme (Çağrı/Şahin/Ahmet abiye/Ayşe'ye + E.164 numara normalleştirme) eklendi. Süper Alt Dinamik Ada Mesaj Sahnesine tek dokunuşlu sesli [Yanıtla] düğmesi, Ada Çekmecesine canlı Parlaklık kaydırıcısı ve uzun basma ayar geçişi, İzin Sihirbazına Rehber/Arama satırı ve MCP sunucusuna genişletilmiş EQ/TTS/WhatsApp/Gemini teşhis araçları eklendi.",
+  "surumNotlari": "11.0: Sert SystemUI Üst Perde Devralma, Direct-Boot & Temalı PIN Kilit Ekranı, libsu Kalıcı Root Motoru ve 60FPS Sıfır Takılma Optimizasyonu yayınlandı. com.github.topjohnwu.libsu:core (5.2.2) kalıcı asenkron root kabuğu entegre edilerek her komutta yeni su süreci başlatma gecikmesi ortadan kaldırıldı ve UI iş parçacığı kilitlenmeleri engellendi. MT6797 / Mali-T880 gömülü GPU için önbellekli kapsül yüzeyi, gerçek zamanlı backdrop-filter bulanıklık yükünün kaldırılması, O(1) DOM bağlama tablosu ve AOT yerel makine kodu derlemesi (boost_performance_aot.sh + Cortex-A72 sabitleme + 0.25x geçişler) eklendi. Stok Android üst bildirim perdesini işletim sistemi düzeyinde kilitleyen SystemUiShadeSuppressor ve Google Maps / YouTube Music dahil tüm uygulamaların üzerinde çalışan 60FPS parmak takipli TopEdgeSwipeOverlayService + pencere tabanlı tema uyumlu Üst Denetim Perdesi eklendi. Direct-Boot (LOCKED_BOOT_COMPLETED + cihaz korumalı depolama aynası), tema uyumlu TapeCockpitLockScreenActivity (Cihaz PIN + 4G/LTE SIM PIN çözücü), stok kilit ekranı kapatıcı, sıkıştırmasız 60FPS koyu kokpit bootanimation.zip kurucusu ve FrameMetrics kare düşüşü / jank telemetrisi eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 40,
+ "surum": 41,
  "temalar": [
   {
    "boyut": 721381,
@@ -1104,11 +1104,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9790774,
-  "dosya": "apk/teyptus-59.apk",
-  "notlar": "10.9: Omni-Aware Teyp OS Beyni ve Evrensel Eller Serbest WhatsApp Otomasyonu eklendi. Gemini Live artık canlı sistem bağlamını (cihaz profili, hız/OBD, 200 kademe ses, parlaklık, aktif tema, EQ/Steg durumu, çalan medya, kurulu uygulamalar ve son mesaj gönderenler) gerçek zamanlı okur ve sıfır reddetmeli 10 yerleşik sistem aracıyla (sendWhatsAppMessage, placePhoneCall, openOrControlAnyApp, changeAnyTapeSetting, executeUiScreenAction, controlMediaPlayback, adjustVolumeAndDsp, navigateToDestination, readAndManageNotifications, reportIssueByVoice) tüm kokpiti eller serbest yönetir. Hem standart WhatsApp hem WhatsApp Business için 3 katmanlı gönderim (RemoteInput arka plan sessiz yanıt, Erişilebilirlik otomatik Gönder tıklama + 380 ms haritaya/kokpite geri dönüş ve TV Box bağlı cihaz rehberi) ile Türkçe kişi bulanık eşleştirme (Çağrı/Şahin/Ahmet abiye/Ayşe'ye + E.164 numara normalleştirme) eklendi. Süper Alt Dinamik Ada Mesaj Sahnesine tek dokunuşlu sesli [Yanıtla] düğmesi, Ada Çekmecesine canlı Parlaklık kaydırıcısı ve uzun basma ayar geçişi, İzin Sihirbazına Rehber/Arama satırı ve MCP sunucusuna genişletilmiş EQ/TTS/WhatsApp/Gemini teşhis araçları eklendi.",
-  "sha256": "209d74658b1987b4bca8474235a6036ec537d914f8ba3d36887303d707bfeea2",
-  "surumAdi": "10.9",
-  "surumKodu": 59
+  "boyut": 10585811,
+  "dosya": "apk/teyptus-60.apk",
+  "notlar": "11.0: Sert SystemUI Üst Perde Devralma, Direct-Boot & Temalı PIN Kilit Ekranı, libsu Kalıcı Root Motoru ve 60FPS Sıfır Takılma Optimizasyonu yayınlandı. com.github.topjohnwu.libsu:core (5.2.2) kalıcı asenkron root kabuğu entegre edilerek her komutta yeni su süreci başlatma gecikmesi ortadan kaldırıldı ve UI iş parçacığı kilitlenmeleri engellendi. MT6797 / Mali-T880 gömülü GPU için önbellekli kapsül yüzeyi, gerçek zamanlı backdrop-filter bulanıklık yükünün kaldırılması, O(1) DOM bağlama tablosu ve AOT yerel makine kodu derlemesi (boost_performance_aot.sh + Cortex-A72 sabitleme + 0.25x geçişler) eklendi. Stok Android üst bildirim perdesini işletim sistemi düzeyinde kilitleyen SystemUiShadeSuppressor ve Google Maps / YouTube Music dahil tüm uygulamaların üzerinde çalışan 60FPS parmak takipli TopEdgeSwipeOverlayService + pencere tabanlı tema uyumlu Üst Denetim Perdesi eklendi. Direct-Boot (LOCKED_BOOT_COMPLETED + cihaz korumalı depolama aynası), tema uyumlu TapeCockpitLockScreenActivity (Cihaz PIN + 4G/LTE SIM PIN çözücü), stok kilit ekranı kapatıcı, sıkıştırmasız 60FPS koyu kokpit bootanimation.zip kurucusu ve FrameMetrics kare düşüşü / jank telemetrisi eklendi.",
+  "sha256": "47cae4ce9dd8fa418709377a2dea4291fc7534cc6c74f2c982ebba0f99c9f0df",
+  "surumAdi": "11.0",
+  "surumKodu": 60
  }
 }

@@ -165,6 +165,9 @@ def tool_get_device_resolution_and_eq_diagnostics(args: Dict[str, Any]) -> Dict[
         "device": diag.get("device", {}),
         "activeTheme": diag.get("activeTheme"),
         "eqDiagnostics": diag.get("eqDiagnostics", {}),
+        "ttsDiagnostics": diag.get("ttsDiagnostics", {}),
+        "whatsAppDiagnostics": diag.get("whatsAppDiagnostics", {}),
+        "geminiLiveDiagnostics": diag.get("geminiLiveDiagnostics", {}),
         "subsystemHealth": diag.get("subsystemHealth", {}),
         "classifiedFaults": diag.get("classifiedFaults", {}),
         "rawBody": body[:6000],
@@ -220,7 +223,19 @@ TOOLS_SCHEMA = [
     },
     {
         "name": "get_device_resolution_and_eq_diagnostics",
-        "description": "Extract structured device resolution, DPI, form-factor profile, privilege tier, EQ_ERR_* codes, AudioEffect.queryEffects() descriptors, and fault logs from a report issue.",
+        "description": "Extract structured device resolution, DPI, form-factor profile, privilege tier, EQ_ERR_* codes, TTS/WhatsApp/Gemini Live status, AudioEffect.queryEffects() descriptors, and fault logs from a report issue.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "repo": {"type": "string"},
+                "issueNumber": {"type": "integer", "description": "GitHub Issue number to inspect"},
+            },
+            "required": ["issueNumber"],
+        },
+    },
+    {
+        "name": "inspect_device_and_eq_diagnostics",
+        "description": "Alias of get_device_resolution_and_eq_diagnostics: inspect structured device resolution, DPI, form-factor, privilege tier, EQ_ERR_*, TTS, WhatsApp, and Gemini Live diagnostics for an issue.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -272,7 +287,7 @@ def handle_rpc(msg: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         try:
             if name == "fetch_all_open_reports":
                 out = tool_fetch_all_open_reports(args)
-            elif name == "get_device_resolution_and_eq_diagnostics":
+            elif name in ("get_device_resolution_and_eq_diagnostics", "inspect_device_and_eq_diagnostics"):
                 out = tool_get_device_resolution_and_eq_diagnostics(args)
             elif name == "mark_reports_resolved":
                 out = tool_mark_reports_resolved(args)

@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.8: Yerleşik Gemini Live Gerçek Zamanlı Çift Yönlü Ses Motoru (TapeGeminiLiveEngine) eklendi. Android 10+ veya Google Play Services gerektirmeden Android 7/8/9 KC97 araç teypleri, Android TV Box'lar ve tabletler üzerinde doğrudan 16 kHz AEC/NS/AGC mikrofon girişi ve 24 kHz düşük gecikmeli PCM ses çıkışı ile doğal Türkçe sohbet ve anlık söz kesme (Barge-In VAD) sağlar. 6 derin araç ve kokpit fonksiyon aracı (YouTube Music / Metrolist / FM & İnternet Radyo kontrolü, 200 kademe hassas ses ve Steg/DSP ekolayzır geçişi, navigasyon rotası başlatma, sürüşte son WhatsApp/Telegram/SMS mesajlarını okuma, Wi-Fi/Hotspot/Bluetooth/Parlaklık/22 Tema/Uygulama yönetimi ve sesle GitHub/MCP hata raporlama) eklendi. Süper Alt Dinamik Ada Canlı Ses Küresi & 16 çubuklu akustik dalga sahnesi, sistem varsayılan ASSIST / VOICE_COMMAND entegrasyonu, direksiyon/rotary Gemini Live tetikleyicisi ve AndroidKeyStore AES-256-GCM + /data/adb/tape_secrets.conf + Serverless Relay geçici jeton kasası eklendi.",
+  "surumNotlari": "10.9: Omni-Aware Teyp OS Beyni ve Evrensel Eller Serbest WhatsApp Otomasyonu eklendi. Gemini Live artık canlı sistem bağlamını (cihaz profili, hız/OBD, 200 kademe ses, parlaklık, aktif tema, EQ/Steg durumu, çalan medya, kurulu uygulamalar ve son mesaj gönderenler) gerçek zamanlı okur ve sıfır reddetmeli 10 yerleşik sistem aracıyla (sendWhatsAppMessage, placePhoneCall, openOrControlAnyApp, changeAnyTapeSetting, executeUiScreenAction, controlMediaPlayback, adjustVolumeAndDsp, navigateToDestination, readAndManageNotifications, reportIssueByVoice) tüm kokpiti eller serbest yönetir. Hem standart WhatsApp hem WhatsApp Business için 3 katmanlı gönderim (RemoteInput arka plan sessiz yanıt, Erişilebilirlik otomatik Gönder tıklama + 380 ms haritaya/kokpite geri dönüş ve TV Box bağlı cihaz rehberi) ile Türkçe kişi bulanık eşleştirme (Çağrı/Şahin/Ahmet abiye/Ayşe'ye + E.164 numara normalleştirme) eklendi. Süper Alt Dinamik Ada Mesaj Sahnesine tek dokunuşlu sesli [Yanıtla] düğmesi, Ada Çekmecesine canlı Parlaklık kaydırıcısı ve uzun basma ayar geçişi, İzin Sihirbazına Rehber/Arama satırı ve MCP sunucusuna genişletilmiş EQ/TTS/WhatsApp/Gemini teşhis araçları eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 39,
+ "surum": 40,
  "temalar": [
   {
    "boyut": 721381,
@@ -1104,11 +1104,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9774390,
-  "dosya": "apk/teyptus-58.apk",
-  "notlar": "10.8: Yerleşik Gemini Live Gerçek Zamanlı Çift Yönlü Ses Motoru (TapeGeminiLiveEngine) eklendi. Android 10+ veya Google Play Services gerektirmeden Android 7/8/9 KC97 araç teypleri, Android TV Box'lar ve tabletler üzerinde doğrudan 16 kHz AEC/NS/AGC mikrofon girişi ve 24 kHz düşük gecikmeli PCM ses çıkışı ile doğal Türkçe sohbet ve anlık söz kesme (Barge-In VAD) sağlar. 6 derin araç ve kokpit fonksiyon aracı (YouTube Music / Metrolist / FM & İnternet Radyo kontrolü, 200 kademe hassas ses ve Steg/DSP ekolayzır geçişi, navigasyon rotası başlatma, sürüşte son WhatsApp/Telegram/SMS mesajlarını okuma, Wi-Fi/Hotspot/Bluetooth/Parlaklık/22 Tema/Uygulama yönetimi ve sesle GitHub/MCP hata raporlama) eklendi. Süper Alt Dinamik Ada Canlı Ses Küresi & 16 çubuklu akustik dalga sahnesi, sistem varsayılan ASSIST / VOICE_COMMAND entegrasyonu, direksiyon/rotary Gemini Live tetikleyicisi ve AndroidKeyStore AES-256-GCM + /data/adb/tape_secrets.conf + Serverless Relay geçici jeton kasası eklendi.",
-  "sha256": "a2434d97e324836747c884ddb44f81dfef1f375cc4e436b9bffc2349bf6e4057",
-  "surumAdi": "10.8",
-  "surumKodu": 58
+  "boyut": 9790774,
+  "dosya": "apk/teyptus-59.apk",
+  "notlar": "10.9: Omni-Aware Teyp OS Beyni ve Evrensel Eller Serbest WhatsApp Otomasyonu eklendi. Gemini Live artık canlı sistem bağlamını (cihaz profili, hız/OBD, 200 kademe ses, parlaklık, aktif tema, EQ/Steg durumu, çalan medya, kurulu uygulamalar ve son mesaj gönderenler) gerçek zamanlı okur ve sıfır reddetmeli 10 yerleşik sistem aracıyla (sendWhatsAppMessage, placePhoneCall, openOrControlAnyApp, changeAnyTapeSetting, executeUiScreenAction, controlMediaPlayback, adjustVolumeAndDsp, navigateToDestination, readAndManageNotifications, reportIssueByVoice) tüm kokpiti eller serbest yönetir. Hem standart WhatsApp hem WhatsApp Business için 3 katmanlı gönderim (RemoteInput arka plan sessiz yanıt, Erişilebilirlik otomatik Gönder tıklama + 380 ms haritaya/kokpite geri dönüş ve TV Box bağlı cihaz rehberi) ile Türkçe kişi bulanık eşleştirme (Çağrı/Şahin/Ahmet abiye/Ayşe'ye + E.164 numara normalleştirme) eklendi. Süper Alt Dinamik Ada Mesaj Sahnesine tek dokunuşlu sesli [Yanıtla] düğmesi, Ada Çekmecesine canlı Parlaklık kaydırıcısı ve uzun basma ayar geçişi, İzin Sihirbazına Rehber/Arama satırı ve MCP sunucusuna genişletilmiş EQ/TTS/WhatsApp/Gemini teşhis araçları eklendi.",
+  "sha256": "209d74658b1987b4bca8474235a6036ec537d914f8ba3d36887303d707bfeea2",
+  "surumAdi": "10.9",
+  "surumKodu": 59
  }
 }

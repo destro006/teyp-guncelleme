@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.4: Alt çubuk baştan yazıldı: saat, dinamik ada ve bildirimler tek parça, iki yanında kaydırılan geniş simge kanatları var. Kanatta boş yere dokunup uygulama ya da teyp özelliği ekleyin, basılı tutup sıralayın ya da kaldırın. Eski yan şeritlerdeki simgeleriniz kanatlara taşınır. Ana ekranlar ortak ızgarayla yeniden dizildi. Gövdesi temanın rengini alan üç yeni hız göstergesi geldi: Kokpit Kronograf, Türbin, Panorama Köprü. Teypte kartların üstüne binen beyaz pus giderildi; ekolayzır çubukları ve plak artık görünür. STEG amfiye Bluetooth ile ana ses, bas, susturma, giriş ve 8 kayıtlı ayar gönderilebilir; amfide STEG Bluetooth modülü gerekir.",
+  "surumNotlari": "10.5: Kara Kutu Telemetri ve Sistem Teşhis Merkezi eklendi: canlı alt sistem sağlık LED'leri, 50 adımlı eylem izi, root logcat/dmesg/ANR sınıflandırıcısı, tek dokunuşla öz-onarım, saha notları merkezi ve telefondan/PC'den PIN veya QR ile ZIP rapor çekimi (:8765/diagnostics). 200 kademeli (~0.5 dB) hassas DSP ses motoru ve kaynağa göre otomatik EQ profili (Medya / FM Radyo / BT Görüşme) eklendi. Ekolayzır sahne teması senkronizasyonu ve çalma sırasında kapanma hatası giderildi. Metrolist arka plan senkronu, 18 hafızalı başsız (headless) KTE FM Donanım Radyo sekmesi, 400 ms hızlı GPS, 5 sn mikrofon geri-dinleme telemetri kaydı, ters başlangıç Hotspot otomasyonu ve KC97 bootloop koruma kalkanı eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800635615850,
+ "bitisMs": 1800666405816,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 35,
+ "surum": 36,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 9618148,
-  "dosya": "apk/teyptus-54.apk",
-  "notlar": "10.4: Alt çubuk baştan yazıldı: saat, dinamik ada ve bildirimler tek parça, iki yanında kaydırılan geniş simge kanatları var. Kanatta boş yere dokunup uygulama ya da teyp özelliği ekleyin, basılı tutup sıralayın ya da kaldırın. Eski yan şeritlerdeki simgeleriniz kanatlara taşınır. Ana ekranlar ortak ızgarayla yeniden dizildi. Gövdesi temanın rengini alan üç yeni hız göstergesi geldi: Kokpit Kronograf, Türbin, Panorama Köprü. Teypte kartların üstüne binen beyaz pus giderildi; ekolayzır çubukları ve plak artık görünür. STEG amfiye Bluetooth ile ana ses, bas, susturma, giriş ve 8 kayıtlı ayar gönderilebilir; amfide STEG Bluetooth modülü gerekir.",
-  "sha256": "f4a04f38c193eb5fdb2d18b3a87f2f44e862e5b838b359b6cc0e5c99594758a5",
-  "surumAdi": "10.4",
-  "surumKodu": 54
+  "boyut": 9663420,
+  "dosya": "apk/teyptus-55.apk",
+  "notlar": "10.5: Kara Kutu Telemetri ve Sistem Teşhis Merkezi eklendi: canlı alt sistem sağlık LED'leri, 50 adımlı eylem izi, root logcat/dmesg/ANR sınıflandırıcısı, tek dokunuşla öz-onarım, saha notları merkezi ve telefondan/PC'den PIN veya QR ile ZIP rapor çekimi (:8765/diagnostics). 200 kademeli (~0.5 dB) hassas DSP ses motoru ve kaynağa göre otomatik EQ profili (Medya / FM Radyo / BT Görüşme) eklendi. Ekolayzır sahne teması senkronizasyonu ve çalma sırasında kapanma hatası giderildi. Metrolist arka plan senkronu, 18 hafızalı başsız (headless) KTE FM Donanım Radyo sekmesi, 400 ms hızlı GPS, 5 sn mikrofon geri-dinleme telemetri kaydı, ters başlangıç Hotspot otomasyonu ve KC97 bootloop koruma kalkanı eklendi.",
+  "sha256": "1ad37111e40b47126f5447a3631e186dd3b03c74138748eaecc4dca23a4715fd",
+  "surumAdi": "10.5",
+  "surumKodu": 55
  },
- "yayinMs": 1798130015850
+ "yayinMs": 1798160805816
 }

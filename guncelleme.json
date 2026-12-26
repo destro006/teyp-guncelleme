@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.6: Küresel Çoklu Cihaz ve Çözünürlük Motoru (Araç Teybi 4:3 ve 24:9 Ultra Geniş, 4K Android TV / TV Box 10-Foot Kumanda Odak Halkaları ve GPS yoksa otomatik Ses Spektrumu/Hava Kadranı, Tablet ve Telefon) ve %100 Tepkisel Küresel Tema Motoru (TapeThemeEngine) eklendi. Çift işlevli kutulara, parlaklık ve 200 kademe hassas ses kaydırıcısına sahip yeni Üst Denetim ve Bildirim Perdesi, Yükseltilmiş Saat Taçlı ve tam genişlik şarkı sahneli Süper Alt Dinamik Ada, öngörülü kenar kaydırma Geri Hareketi ve özel 200 kademe Ses HUD'u, Yerleşik Teyp Ayarlar OS ve Temalı Müzik Stüdyosu (Ses-Odaklı YouTube + USB arşiv) eklendi. Kısıtsız Çapraz Dock/Kanat/Tuval sürükle-bırak koordinatörü, 4K yüksek DPI çok katmanlı kadran çizimi, Ekolayzır Hata Kodu Kapanı (EqErrorTrap + Fabrika DSP Köprüsü) ve sesli/ekran görüntülü Sorun Bildir + Serverless GitHub Relay + Antigravity MCP otonom öz-onarım hattı eklendi.",
+  "surumNotlari": "10.7: Sürüşte Mesaj Sansürü Kaldırma, Derin Mesaj Ayrıştırıcı, Büyük Puntolu Süper Alt Dinamik Ada Mesaj Sahnesi ve Türkçe TTS Sesli Okuma Motoru eklendi. Sürüş hızı ne olursa olsun gelen WhatsApp, Telegram, SMS/RCS, Instagram ve Bluetooth MAP çok satırlı mesajları gizlenmeden tam metin olarak okunur (araçta yolcu varken gizlemek için Ayarlar OS › Bildirim & Sesli Mesaj altında isteğe bağlı Yolcu Gizliliği anahtarı eklendi ve rootlu KC97 ünitelerde kilit ekranı bildirim görünürlüğü otomatik açıldı). Süper Alt Dinamik Ada mesaj geldiğinde 20–22 sp büyük puntolu, yüksek kontrastlı Mesaj Sahnesine dönüşür; canlı konuşma dalga formu, [Sesli Oku / Sustur], [Tekrar Oku], [Aç], [Kapat] 60 dp+ hızlı düğmeleri, fiziksel döner kadran / direksiyon tetikleyicisi, Üst Denetim Perdesi tek dokunuşlu Sesli Oku düğmeleri ve müzik/FM sesini yumuşakça kısıp bitince geri açan Türkçe (tr-TR) doğal sesli okuma motoru eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 37,
+ "surum": 38,
  "temalar": [
   {
    "boyut": 721381,
@@ -1104,11 +1104,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9721142,
-  "dosya": "apk/teyptus-56.apk",
-  "notlar": "10.6: Küresel Çoklu Cihaz ve Çözünürlük Motoru (Araç Teybi 4:3 ve 24:9 Ultra Geniş, 4K Android TV / TV Box 10-Foot Kumanda Odak Halkaları ve GPS yoksa otomatik Ses Spektrumu/Hava Kadranı, Tablet ve Telefon) ve %100 Tepkisel Küresel Tema Motoru (TapeThemeEngine) eklendi. Çift işlevli kutulara, parlaklık ve 200 kademe hassas ses kaydırıcısına sahip yeni Üst Denetim ve Bildirim Perdesi, Yükseltilmiş Saat Taçlı ve tam genişlik şarkı sahneli Süper Alt Dinamik Ada, öngörülü kenar kaydırma Geri Hareketi ve özel 200 kademe Ses HUD'u, Yerleşik Teyp Ayarlar OS ve Temalı Müzik Stüdyosu (Ses-Odaklı YouTube + USB arşiv) eklendi. Kısıtsız Çapraz Dock/Kanat/Tuval sürükle-bırak koordinatörü, 4K yüksek DPI çok katmanlı kadran çizimi, Ekolayzır Hata Kodu Kapanı (EqErrorTrap + Fabrika DSP Köprüsü) ve sesli/ekran görüntülü Sorun Bildir + Serverless GitHub Relay + Antigravity MCP otonom öz-onarım hattı eklendi.",
-  "sha256": "e4b293fa6d0c85c49e6f933e02fca26e6eaf1fe54d3aa5ec7c5ec26d5282babd",
-  "surumAdi": "10.6",
-  "surumKodu": 56
+  "boyut": 9737526,
+  "dosya": "apk/teyptus-57.apk",
+  "notlar": "10.7: Sürüşte Mesaj Sansürü Kaldırma, Derin Mesaj Ayrıştırıcı, Büyük Puntolu Süper Alt Dinamik Ada Mesaj Sahnesi ve Türkçe TTS Sesli Okuma Motoru eklendi. Sürüş hızı ne olursa olsun gelen WhatsApp, Telegram, SMS/RCS, Instagram ve Bluetooth MAP çok satırlı mesajları gizlenmeden tam metin olarak okunur (araçta yolcu varken gizlemek için Ayarlar OS › Bildirim & Sesli Mesaj altında isteğe bağlı Yolcu Gizliliği anahtarı eklendi ve rootlu KC97 ünitelerde kilit ekranı bildirim görünürlüğü otomatik açıldı). Süper Alt Dinamik Ada mesaj geldiğinde 20–22 sp büyük puntolu, yüksek kontrastlı Mesaj Sahnesine dönüşür; canlı konuşma dalga formu, [Sesli Oku / Sustur], [Tekrar Oku], [Aç], [Kapat] 60 dp+ hızlı düğmeleri, fiziksel döner kadran / direksiyon tetikleyicisi, Üst Denetim Perdesi tek dokunuşlu Sesli Oku düğmeleri ve müzik/FM sesini yumuşakça kısıp bitince geri açan Türkçe (tr-TR) doğal sesli okuma motoru eklendi.",
+  "sha256": "7870bc2c6320d924064035b412c3e2fa36414c74915dc2704b5b3f3bdd7e3aad",
+  "surumAdi": "10.7",
+  "surumKodu": 57
  }
 }

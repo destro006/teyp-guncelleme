@@ -25,6 +25,8 @@ grant_all_tape_permissions() {
   case ":$cur:" in *":$A11Y:"*|*":$PKG/.TusService:"*) ;; *) settings put secure enabled_accessibility_services "${cur:+$cur:}$A11Y" ;; esac
   settings put secure accessibility_enabled 1
   put_setting secure location_mode 3
+  put_setting secure lock_screen_allow_private_notifications 1
+  put_setting secure lock_screen_show_notifications 1
   for f in accwhitelist recentlist; do
     c=$KSYS/$f.conf
     [ -f "$c" ] || continue

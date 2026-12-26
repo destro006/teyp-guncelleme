@@ -1,0 +1,10 @@
+{
+  "name": "tape-telemetry-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless GitHub Issue relay for Tape multi-device telemetry and Sorun Bildir reports",
+  "scripts": {
+    "deploy:cf": "wrangler deploy",
+    "deploy:vercel": "vercel --prod"
+  }
+}

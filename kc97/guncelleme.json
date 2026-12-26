@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.5: Kara Kutu Telemetri ve Sistem Teşhis Merkezi eklendi: canlı alt sistem sağlık LED'leri, 50 adımlı eylem izi, root logcat/dmesg/ANR sınıflandırıcısı, tek dokunuşla öz-onarım, saha notları merkezi ve telefondan/PC'den PIN veya QR ile ZIP rapor çekimi (:8765/diagnostics). 200 kademeli (~0.5 dB) hassas DSP ses motoru ve kaynağa göre otomatik EQ profili (Medya / FM Radyo / BT Görüşme) eklendi. Ekolayzır sahne teması senkronizasyonu ve çalma sırasında kapanma hatası giderildi. Metrolist arka plan senkronu, 18 hafızalı başsız (headless) KTE FM Donanım Radyo sekmesi, 400 ms hızlı GPS, 5 sn mikrofon geri-dinleme telemetri kaydı, ters başlangıç Hotspot otomasyonu ve KC97 bootloop koruma kalkanı eklendi.",
+  "surumNotlari": "10.6: Küresel Çoklu Cihaz ve Çözünürlük Motoru (Araç Teybi 4:3 ve 24:9 Ultra Geniş, 4K Android TV / TV Box 10-Foot Kumanda Odak Halkaları ve GPS yoksa otomatik Ses Spektrumu/Hava Kadranı, Tablet ve Telefon) ve %100 Tepkisel Küresel Tema Motoru (TapeThemeEngine) eklendi. Çift işlevli kutulara, parlaklık ve 200 kademe hassas ses kaydırıcısına sahip yeni Üst Denetim ve Bildirim Perdesi, Yükseltilmiş Saat Taçlı ve tam genişlik şarkı sahneli Süper Alt Dinamik Ada, öngörülü kenar kaydırma Geri Hareketi ve özel 200 kademe Ses HUD'u, Yerleşik Teyp Ayarlar OS ve Temalı Müzik Stüdyosu (Ses-Odaklı YouTube + USB arşiv) eklendi. Kısıtsız Çapraz Dock/Kanat/Tuval sürükle-bırak koordinatörü, 4K yüksek DPI çok katmanlı kadran çizimi, Ekolayzır Hata Kodu Kapanı (EqErrorTrap + Fabrika DSP Köprüsü) ve sesli/ekran görüntülü Sorun Bildir + Serverless GitHub Relay + Antigravity MCP otonom öz-onarım hattı eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800666405816,
+ "bitisMs": 1800668604718,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 36,
+ "surum": 37,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 9663420,
-  "dosya": "apk/teyptus-55.apk",
-  "notlar": "10.5: Kara Kutu Telemetri ve Sistem Teşhis Merkezi eklendi: canlı alt sistem sağlık LED'leri, 50 adımlı eylem izi, root logcat/dmesg/ANR sınıflandırıcısı, tek dokunuşla öz-onarım, saha notları merkezi ve telefondan/PC'den PIN veya QR ile ZIP rapor çekimi (:8765/diagnostics). 200 kademeli (~0.5 dB) hassas DSP ses motoru ve kaynağa göre otomatik EQ profili (Medya / FM Radyo / BT Görüşme) eklendi. Ekolayzır sahne teması senkronizasyonu ve çalma sırasında kapanma hatası giderildi. Metrolist arka plan senkronu, 18 hafızalı başsız (headless) KTE FM Donanım Radyo sekmesi, 400 ms hızlı GPS, 5 sn mikrofon geri-dinleme telemetri kaydı, ters başlangıç Hotspot otomasyonu ve KC97 bootloop koruma kalkanı eklendi.",
-  "sha256": "1ad37111e40b47126f5447a3631e186dd3b03c74138748eaecc4dca23a4715fd",
-  "surumAdi": "10.5",
-  "surumKodu": 55
+  "boyut": 9721142,
+  "dosya": "apk/teyptus-56.apk",
+  "notlar": "10.6: Küresel Çoklu Cihaz ve Çözünürlük Motoru (Araç Teybi 4:3 ve 24:9 Ultra Geniş, 4K Android TV / TV Box 10-Foot Kumanda Odak Halkaları ve GPS yoksa otomatik Ses Spektrumu/Hava Kadranı, Tablet ve Telefon) ve %100 Tepkisel Küresel Tema Motoru (TapeThemeEngine) eklendi. Çift işlevli kutulara, parlaklık ve 200 kademe hassas ses kaydırıcısına sahip yeni Üst Denetim ve Bildirim Perdesi, Yükseltilmiş Saat Taçlı ve tam genişlik şarkı sahneli Süper Alt Dinamik Ada, öngörülü kenar kaydırma Geri Hareketi ve özel 200 kademe Ses HUD'u, Yerleşik Teyp Ayarlar OS ve Temalı Müzik Stüdyosu (Ses-Odaklı YouTube + USB arşiv) eklendi. Kısıtsız Çapraz Dock/Kanat/Tuval sürükle-bırak koordinatörü, 4K yüksek DPI çok katmanlı kadran çizimi, Ekolayzır Hata Kodu Kapanı (EqErrorTrap + Fabrika DSP Köprüsü) ve sesli/ekran görüntülü Sorun Bildir + Serverless GitHub Relay + Antigravity MCP otonom öz-onarım hattı eklendi.",
+  "sha256": "e4b293fa6d0c85c49e6f933e02fca26e6eaf1fe54d3aa5ec7c5ec26d5282babd",
+  "surumAdi": "10.6",
+  "surumKodu": 56
  },
- "yayinMs": 1798160805816
+ "yayinMs": 1798163004718
 }

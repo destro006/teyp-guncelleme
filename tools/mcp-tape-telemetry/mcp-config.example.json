@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tape-telemetry": {
+      "command": "python",
+      "args": [
+        "tools/mcp-tape-telemetry/server.py"
+      ],
+      "env": {
+        "TAPE_GITHUB_REPO": "destro006/teyp-guncelleme",
+        "GITHUB_PAT": "<YOUR_FINE_GRAINED_GITHUB_PAT>"
+      }
+    }
+  }
+}

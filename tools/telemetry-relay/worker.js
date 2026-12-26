@@ -45,6 +45,11 @@ export default {
       return jsonResponse(405, { ok: false, error: "Method Not Allowed" });
     }
 
+    const url = new URL(request.url);
+    if (url.pathname.endsWith("/ephemeral-token")) {
+      return handleEphemeralGeminiToken(request, env);
+    }
+
     const token = env.GITHUB_PAT;
     const repo = env.GITHUB_REPO || "destro006/teyp-guncelleme";
     if (!token) {
@@ -136,3 +141,44 @@ export default {
     });
   },
 };
+
+/**
+ * Mints a short-lived single-use Gemini Multimodal Live ephemeral token (`auth_tokens/...`)
+ * for public Tablet, Android TV Box, and Head-Unit deployments so `GEMINI_API_KEY` never leaves the worker.
+ */
+async function handleEphemeralGeminiToken(request, env) {
+  const geminiKey = env.GEMINI_API_KEY;
+  if (!geminiKey) {
+    return jsonResponse(500, { ok: false, error: "Worker GEMINI_API_KEY secret is not configured" });
+  }
+  const expireDate = new Date(Date.now() + 30 * 60 * 1000).toISOString();
+  const mintResp = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/auth_tokens?key=${encodeURIComponent(geminiKey)}`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({
+        uses: 1,
+        expireTime: expireDate,
+        bidiGenerateContentSetup: {
+          model: "models/gemini-live-1",
+          generationConfig: {
+            responseModalities: ["AUDIO"],
+          },
+        },
+      }),
+    }
+  );
+  if (!mintResp.ok) {
+    return jsonResponse(502, {
+      ok: false,
+      error: `Gemini auth_tokens upstream returned HTTP ${mintResp.status}`,
+    });
+  }
+  const data = await mintResp.json();
+  return jsonResponse(200, {
+    ok: true,
+    token: data.name || data.token || "",
+    expireTime: expireDate,
+  });
+}

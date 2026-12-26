@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "10.7: Sürüşte Mesaj Sansürü Kaldırma, Derin Mesaj Ayrıştırıcı, Büyük Puntolu Süper Alt Dinamik Ada Mesaj Sahnesi ve Türkçe TTS Sesli Okuma Motoru eklendi. Sürüş hızı ne olursa olsun gelen WhatsApp, Telegram, SMS/RCS, Instagram ve Bluetooth MAP çok satırlı mesajları gizlenmeden tam metin olarak okunur (araçta yolcu varken gizlemek için Ayarlar OS › Bildirim & Sesli Mesaj altında isteğe bağlı Yolcu Gizliliği anahtarı eklendi ve rootlu KC97 ünitelerde kilit ekranı bildirim görünürlüğü otomatik açıldı). Süper Alt Dinamik Ada mesaj geldiğinde 20–22 sp büyük puntolu, yüksek kontrastlı Mesaj Sahnesine dönüşür; canlı konuşma dalga formu, [Sesli Oku / Sustur], [Tekrar Oku], [Aç], [Kapat] 60 dp+ hızlı düğmeleri, fiziksel döner kadran / direksiyon tetikleyicisi, Üst Denetim Perdesi tek dokunuşlu Sesli Oku düğmeleri ve müzik/FM sesini yumuşakça kısıp bitince geri açan Türkçe (tr-TR) doğal sesli okuma motoru eklendi.",
+  "surumNotlari": "10.8: Yerleşik Gemini Live Gerçek Zamanlı Çift Yönlü Ses Motoru (TapeGeminiLiveEngine) eklendi. Android 10+ veya Google Play Services gerektirmeden Android 7/8/9 KC97 araç teypleri, Android TV Box'lar ve tabletler üzerinde doğrudan 16 kHz AEC/NS/AGC mikrofon girişi ve 24 kHz düşük gecikmeli PCM ses çıkışı ile doğal Türkçe sohbet ve anlık söz kesme (Barge-In VAD) sağlar. 6 derin araç ve kokpit fonksiyon aracı (YouTube Music / Metrolist / FM & İnternet Radyo kontrolü, 200 kademe hassas ses ve Steg/DSP ekolayzır geçişi, navigasyon rotası başlatma, sürüşte son WhatsApp/Telegram/SMS mesajlarını okuma, Wi-Fi/Hotspot/Bluetooth/Parlaklık/22 Tema/Uygulama yönetimi ve sesle GitHub/MCP hata raporlama) eklendi. Süper Alt Dinamik Ada Canlı Ses Küresi & 16 çubuklu akustik dalga sahnesi, sistem varsayılan ASSIST / VOICE_COMMAND entegrasyonu, direksiyon/rotary Gemini Live tetikleyicisi ve AndroidKeyStore AES-256-GCM + /data/adb/tape_secrets.conf + Serverless Relay geçici jeton kasası eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 38,
+ "surum": 39,
  "temalar": [
   {
    "boyut": 721381,
@@ -1104,11 +1104,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 9737526,
-  "dosya": "apk/teyptus-57.apk",
-  "notlar": "10.7: Sürüşte Mesaj Sansürü Kaldırma, Derin Mesaj Ayrıştırıcı, Büyük Puntolu Süper Alt Dinamik Ada Mesaj Sahnesi ve Türkçe TTS Sesli Okuma Motoru eklendi. Sürüş hızı ne olursa olsun gelen WhatsApp, Telegram, SMS/RCS, Instagram ve Bluetooth MAP çok satırlı mesajları gizlenmeden tam metin olarak okunur (araçta yolcu varken gizlemek için Ayarlar OS › Bildirim & Sesli Mesaj altında isteğe bağlı Yolcu Gizliliği anahtarı eklendi ve rootlu KC97 ünitelerde kilit ekranı bildirim görünürlüğü otomatik açıldı). Süper Alt Dinamik Ada mesaj geldiğinde 20–22 sp büyük puntolu, yüksek kontrastlı Mesaj Sahnesine dönüşür; canlı konuşma dalga formu, [Sesli Oku / Sustur], [Tekrar Oku], [Aç], [Kapat] 60 dp+ hızlı düğmeleri, fiziksel döner kadran / direksiyon tetikleyicisi, Üst Denetim Perdesi tek dokunuşlu Sesli Oku düğmeleri ve müzik/FM sesini yumuşakça kısıp bitince geri açan Türkçe (tr-TR) doğal sesli okuma motoru eklendi.",
-  "sha256": "7870bc2c6320d924064035b412c3e2fa36414c74915dc2704b5b3f3bdd7e3aad",
-  "surumAdi": "10.7",
-  "surumKodu": 57
+  "boyut": 9774390,
+  "dosya": "apk/teyptus-58.apk",
+  "notlar": "10.8: Yerleşik Gemini Live Gerçek Zamanlı Çift Yönlü Ses Motoru (TapeGeminiLiveEngine) eklendi. Android 10+ veya Google Play Services gerektirmeden Android 7/8/9 KC97 araç teypleri, Android TV Box'lar ve tabletler üzerinde doğrudan 16 kHz AEC/NS/AGC mikrofon girişi ve 24 kHz düşük gecikmeli PCM ses çıkışı ile doğal Türkçe sohbet ve anlık söz kesme (Barge-In VAD) sağlar. 6 derin araç ve kokpit fonksiyon aracı (YouTube Music / Metrolist / FM & İnternet Radyo kontrolü, 200 kademe hassas ses ve Steg/DSP ekolayzır geçişi, navigasyon rotası başlatma, sürüşte son WhatsApp/Telegram/SMS mesajlarını okuma, Wi-Fi/Hotspot/Bluetooth/Parlaklık/22 Tema/Uygulama yönetimi ve sesle GitHub/MCP hata raporlama) eklendi. Süper Alt Dinamik Ada Canlı Ses Küresi & 16 çubuklu akustik dalga sahnesi, sistem varsayılan ASSIST / VOICE_COMMAND entegrasyonu, direksiyon/rotary Gemini Live tetikleyicisi ve AndroidKeyStore AES-256-GCM + /data/adb/tape_secrets.conf + Serverless Relay geçici jeton kasası eklendi.",
+  "sha256": "a2434d97e324836747c884ddb44f81dfef1f375cc4e436b9bffc2349bf6e4057",
+  "surumAdi": "10.8",
+  "surumKodu": 58
  }
 }

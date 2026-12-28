@@ -1,5 +1,5 @@
 # Shared helpers for the KC97 / x20gc_j01_kte root scripts. Sourced, never run directly.
-# Compatible with Android 8.0 / 9.0 mksh + toybox (no awk, no bashisms).
+# Compatible with Android 8.0 / 9.0 mksh + toybox (zero bashisms, zero dash-c flags on su).
 PKG=com.teyptus.app
 YTM=com.google.android.apps.youtube.music
 METROLIST=com.metrolist.music
@@ -14,17 +14,30 @@ KSYS=${TAPE_KSYS:-/ksys/etc}
 NL='
 '
 
+log()  { echo "$*"; }
 ok()   { echo "[TAMAM] $*"; }
 skip() { echo "[ATLANDI] $*"; }
 warn() { echo "[DİKKAT] $*"; }
+fail() { echo "[HATA] $*"; }
 die()  { echo "[HATA] $*"; exit 1; }
 
+# Elevates cleanly using AOSP su (uid 0 arg or stdin pipe) with ZERO '-c' flags.
 need_root() {
-  [ "$(id -u)" = 0 ] && { umask 022; mkdir -p "$STATE" "$DIAG" "$BACKUP" 2>/dev/null; chmod 700 "$STATE" 2>/dev/null; return 0; }
+  if [ "$(id -u)" = 0 ]; then
+    setenforce 0 >/dev/null 2>&1 || true
+    umask 022
+    mkdir -p "$STATE" "$DIAG" "$BACKUP" 2>/dev/null
+    chmod 700 "$STATE" 2>/dev/null
+    return 0
+  fi
   [ -n "$TAPE_SU" ] && die "Root alınamadı."
   export TAPE_SU=1
-  if [ "$(su 0 id -u 2>/dev/null </dev/null)" = 0 ]; then exec su 0 env TAPE_SU=1 sh "$SELF" "$@"; fi
-  if [ "$(su -c 'id -u' 2>/dev/null </dev/null)" = 0 ]; then exec su -c "TAPE_SU=1 sh $SELF $*"; fi
+  if [ "$(su 0 id -u 2>/dev/null </dev/null)" = 0 ]; then
+    exec su 0 env TAPE_SU=1 sh "$SELF" "$@"
+  fi
+  if [ "$(printf 'id -u\nexit\n' | su 2>/dev/null | tr -d '\r ')" = 0 ]; then
+    printf 'TAPE_SU=1 sh "%s" %s\nexit\n' "$SELF" "$*" | exec su
+  fi
   die "Root alınamadı: su yok ya da izin vermedi."
 }
 

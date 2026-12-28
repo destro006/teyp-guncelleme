@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "11.0: Sert SystemUI Üst Perde Devralma, Direct-Boot & Temalı PIN Kilit Ekranı, libsu Kalıcı Root Motoru ve 60FPS Sıfır Takılma Optimizasyonu yayınlandı. com.github.topjohnwu.libsu:core (5.2.2) kalıcı asenkron root kabuğu entegre edilerek her komutta yeni su süreci başlatma gecikmesi ortadan kaldırıldı ve UI iş parçacığı kilitlenmeleri engellendi. MT6797 / Mali-T880 gömülü GPU için önbellekli kapsül yüzeyi, gerçek zamanlı backdrop-filter bulanıklık yükünün kaldırılması, O(1) DOM bağlama tablosu ve AOT yerel makine kodu derlemesi (boost_performance_aot.sh + Cortex-A72 sabitleme + 0.25x geçişler) eklendi. Stok Android üst bildirim perdesini işletim sistemi düzeyinde kilitleyen SystemUiShadeSuppressor ve Google Maps / YouTube Music dahil tüm uygulamaların üzerinde çalışan 60FPS parmak takipli TopEdgeSwipeOverlayService + pencere tabanlı tema uyumlu Üst Denetim Perdesi eklendi. Direct-Boot (LOCKED_BOOT_COMPLETED + cihaz korumalı depolama aynası), tema uyumlu TapeCockpitLockScreenActivity (Cihaz PIN + 4G/LTE SIM PIN çözücü), stok kilit ekranı kapatıcı, sıkıştırmasız 60FPS koyu kokpit bootanimation.zip kurucusu ve FrameMetrics kare düşüşü / jank telemetrisi eklendi.",
+  "surumNotlari": "11.1: KC97 Terminalsiz Öz-Yetkilendirme (Loopback ADB 127.0.0.1:5555 -> AOSP su stdin), Sıfır -c Root Köprüsü ve SELinux /data/local/tmp Betik Motoru yayınlandı. KC97 (x20gc_j01_kte) üzerindeki fabrika AOSP /system/xbin/su ikilisinin -c bayrağını reddetmesi ('su: invalid uid/gid -c') tüm kod tabanında ve root betiklerinde sıfır -c bayraklı kalıcı stdin/stdout akışına geçirilerek kalıcı olarak giderildi. SELinux'un /data/data ve /data/user/0 altındaki betikleri engellemesi ('Permission denied'), betiklerin LF satır sonlarıyla dünya-okunur harici sahneye ve root altında /data/local/tmp/tape_kc97/ dizinine (+ bellek içi doğrudan stdin akış yedeğine) taşınmasıyla aşıldı. Uygulama UID'sinin doğrudan su erişimine kapalı olduğu cihazlarda Termux veya bilgisayar ADB kablosuna gerek bırakmayan uygulama içi Loopback ADB Öz-Yetkilendirme İstemcisi (127.0.0.1:5555 -> shell uid=2000 -> su stdin + kalıcı /data/misc/adb/adb_keys RSA kaydı) ve güncelleme sonrası otomatik çalışan 5 aşamalı Terminalsiz Tam Devralma Sihirbazı (İzinler & /kuser/app/Tape + 60FPS AOT speed derlemesi + Stok Üst Perde Kilidi + Stok PIN Kaldırma) eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -1012,7 +1012,7 @@
    }
   ]
  },
- "surum": 41,
+ "surum": 42,
  "temalar": [
   {
    "boyut": 721381,
@@ -1104,11 +1104,11 @@
   }
  ],
  "uygulama": {
-  "boyut": 10585811,
-  "dosya": "apk/teyptus-60.apk",
-  "notlar": "11.0: Sert SystemUI Üst Perde Devralma, Direct-Boot & Temalı PIN Kilit Ekranı, libsu Kalıcı Root Motoru ve 60FPS Sıfır Takılma Optimizasyonu yayınlandı. com.github.topjohnwu.libsu:core (5.2.2) kalıcı asenkron root kabuğu entegre edilerek her komutta yeni su süreci başlatma gecikmesi ortadan kaldırıldı ve UI iş parçacığı kilitlenmeleri engellendi. MT6797 / Mali-T880 gömülü GPU için önbellekli kapsül yüzeyi, gerçek zamanlı backdrop-filter bulanıklık yükünün kaldırılması, O(1) DOM bağlama tablosu ve AOT yerel makine kodu derlemesi (boost_performance_aot.sh + Cortex-A72 sabitleme + 0.25x geçişler) eklendi. Stok Android üst bildirim perdesini işletim sistemi düzeyinde kilitleyen SystemUiShadeSuppressor ve Google Maps / YouTube Music dahil tüm uygulamaların üzerinde çalışan 60FPS parmak takipli TopEdgeSwipeOverlayService + pencere tabanlı tema uyumlu Üst Denetim Perdesi eklendi. Direct-Boot (LOCKED_BOOT_COMPLETED + cihaz korumalı depolama aynası), tema uyumlu TapeCockpitLockScreenActivity (Cihaz PIN + 4G/LTE SIM PIN çözücü), stok kilit ekranı kapatıcı, sıkıştırmasız 60FPS koyu kokpit bootanimation.zip kurucusu ve FrameMetrics kare düşüşü / jank telemetrisi eklendi.",
-  "sha256": "47cae4ce9dd8fa418709377a2dea4291fc7534cc6c74f2c982ebba0f99c9f0df",
-  "surumAdi": "11.0",
-  "surumKodu": 60
+  "boyut": 10602195,
+  "dosya": "apk/teyptus-61.apk",
+  "notlar": "11.1: KC97 Terminalsiz Öz-Yetkilendirme (Loopback ADB 127.0.0.1:5555 -> AOSP su stdin), Sıfır -c Root Köprüsü ve SELinux /data/local/tmp Betik Motoru yayınlandı. KC97 (x20gc_j01_kte) üzerindeki fabrika AOSP /system/xbin/su ikilisinin -c bayrağını reddetmesi ('su: invalid uid/gid -c') tüm kod tabanında ve root betiklerinde sıfır -c bayraklı kalıcı stdin/stdout akışına geçirilerek kalıcı olarak giderildi. SELinux'un /data/data ve /data/user/0 altındaki betikleri engellemesi ('Permission denied'), betiklerin LF satır sonlarıyla dünya-okunur harici sahneye ve root altında /data/local/tmp/tape_kc97/ dizinine (+ bellek içi doğrudan stdin akış yedeğine) taşınmasıyla aşıldı. Uygulama UID'sinin doğrudan su erişimine kapalı olduğu cihazlarda Termux veya bilgisayar ADB kablosuna gerek bırakmayan uygulama içi Loopback ADB Öz-Yetkilendirme İstemcisi (127.0.0.1:5555 -> shell uid=2000 -> su stdin + kalıcı /data/misc/adb/adb_keys RSA kaydı) ve güncelleme sonrası otomatik çalışan 5 aşamalı Terminalsiz Tam Devralma Sihirbazı (İzinler & /kuser/app/Tape + 60FPS AOT speed derlemesi + Stok Üst Perde Kilidi + Stok PIN Kaldırma) eklendi.",
+  "sha256": "a4e10ba220baa7dffc4602e66a75f857a4956f6dba34765abe2e5a67a3bd2827",
+  "surumAdi": "11.1",
+  "surumKodu": 61
  }
 }

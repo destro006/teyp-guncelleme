@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "catalogTitle": "Tape OS Resmi Açık Kaynak Mağaza Kataloğu",
+  "updatedAt": "2026-12-31T04:30:00Z",
+  "apps": [
+    {
+      "id": "smarttube",
+      "packageName": "com.teamsmart.videomanager.tv",
+      "alternatePackages": [
+        "org.smarttube.beta",
+        "com.liskovsoft.smarttubetv.beta",
+        "com.liskovsoft.smarttubetv"
+      ],
+      "title": "SmartTube (4K HDR TV)",
+      "summaryTr": "Android TV ve TV Box'lar için SponsorBlock entegreli, 4K 60FPS HDR destekli ve %100 kumanda odaklı açık kaynak YouTube istemcisi.",
+      "whyPerfectBadgeTr": "TV Kumandası & 4K HDR İçin #1 Seçim",
+      "categoryId": "tv_essentials",
+      "githubRepo": "yuliskov/SmartTube",
+      "preferredAssetHint": "arm64",
+      "directApkUrl": "https://github.com/yuliskov/SmartTube/releases/latest/download/SmartTube_stable_arm64-v8a.apk",
+      "latestVersion": "25.50",
+      "forTvBox": true,
+      "forTablet": true,
+      "forCar": true,
+      "hooksIntoLiveTv": false,
+      "accentHex": "#FF2442"
+    },
+    {
+      "id": "tiviate_iptv",
+      "packageName": "com.tiviate.tv",
+      "alternatePackages": [
+        "com.tvphile.app",
+        "app.tiviate.player"
+      ],
+      "title": "Tiviate / TVphile (Canlı IPTV)",
+      "summaryTr": "M3U listeleri, Xtream Codes, EPG yayın rehberi ve çoklu ekran destekli açık kaynak Canlı TV oynatıcısı. Kurulunca 'Canlı TV'ye Geç' düğmesine bağlanır.",
+      "whyPerfectBadgeTr": "Canlı TV'ye Geç Düğmesine Otomatik Bağlanır",
+      "categoryId": "tv_live",
+      "githubRepo": "Amitk2108/tiviate",
+      "preferredAssetHint": "release",
+      "latestVersion": "1.4.0",
+      "forTvBox": true,
+      "forTablet": true,
+      "forCar": false,
+      "hooksIntoLiveTv": true,
+      "accentHex": "#00C2A8"
+    },
+    {
+      "id": "nuviotv",
+      "packageName": "com.nuviotv.app",
+      "alternatePackages": [
+        "app.nuviotv.player"
+      ],
+      "title": "NuvioTV",
+      "summaryTr": "Kendi kaynak ve eklentilerinizle yüksek çözünürlüklü poster, altyazı zamanlama ve Canlı TV akışı sunan kumanda dostu medya merkezi.",
+      "whyPerfectBadgeTr": "Canlı TV & Kaynak Eklenti Merkezi",
+      "categoryId": "tv_live",
+      "githubRepo": "NuvioMedia/NuvioTV",
+      "preferredAssetHint": "arm64",
+      "latestVersion": "1.2.0",
+      "forTvBox": true,
+      "forTablet": true,
+      "forCar": false,
+      "hooksIntoLiveTv": true,
+      "accentHex": "#14B8A6"
+    }
+  ]
+}

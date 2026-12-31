@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "11.2: KC97 MCU Derin Uyku & Hızlı ACC Uyanış Kararlılığı, Kalıcı Alt Dock & Sol/Sağ Fiziksel Kadran Göstergeleri, Tek Satırlık Sade Alt Bildirim Hapı, Sessiz 1'er 1'er Sıralı YouTube Music Motoru ve Kalıcı Başlangıç PIN Kaldırma Aracı yayınlandı. Kontak/ekran kapandığında (ACTION_SCREEN_OFF & ACC_OFF) tüm 60FPS zamanlayıcıları, GPS/OBD dinleyicilerini, /dev/input okuyucularını ve boşta kalan su borularını derhal serbest bırakan derin uyku koruması ve kademeli soğuk açılış (0ms UI -> +4sn root -> +6sn medya, AOT derlemesi yalnız >60sn boşta ve sürüm başına tek kez) eklendi. Özel Teyp Alt Dock katmanı kalıcı hale getirildi; sol fiziksel yuvarlak düğme oyuğu içine canlı VOL Seviye Halkası + Sayı Göstergesi ve sağ fiziksel düğme oyuğu içine dokunmatik Oynat/Duraklat (▶/⏸) düğmesi geri getirildi. Alt bildirim açılır penceresi sürüşte dikkat dağıtmayan 40dp yüksekliğinde tek satırlık sade cam hapa (3.8sn otomatik kapanma, 8dp yumuşak kayma, sürükleyerek kapatma) dönüştürüldü. YouTube Music ön plana çıkmadan sessizce arka planda bağlanacak şekilde yenilendi ve Beğendiklerim / Çalma Listelerinde 350ms sıçrama korumalı 1'er 1'er sıralı geçiş motoru eklendi. Root Araçları içine mevcut başlangıç PIN kodunu Gatekeeper üzerinden kalıcı olarak kaldıran tek dokunuşlu araç eklendi.",
+  "surumNotlari": "12.0: Çoklu Form Faktörlü 'Tape OS' Mimarisi (TV Box Sinema UI, Netflix & Yayın Derin Önizleme Rafı, Anında Canlı TV Süper Anahtarı, Adaptif Tablet Hub ve Yerleşik Cihaz Uyumlu Açık Kaynak Mağaza) yayınlandı. Araç Teybi (KC97 Kokpit) modu %100 korunarak donanım imzasına göre otomatik çalışan TV Box Sinema OS ve Tablet Medya/Üretkenlik Hub arayüzleri ile Ayarlar OS'ten elle mod seçimi eklendi. Android TV Box modunda 500ms yumuşak geçişli dinamik ambiyans arka plan, 60FPS manyetik D-Pad kumanda odak fiziği, harici uygulama açıldığında sıfır arka plan yükü (onPause dondurma), kumanda yön tuşuyla Netflix/SmartTube/YouTube/Prime Video/Disney+/Jellyfin üzerinde durulduğunda uygulamayı açmadan görünen 3 Katmanlı Canlı İçerik Önizleme Rafı (TvProvider Kanalları + Kaldığın Yerden Devam Et oturum önbelleği + doğrudan nflx:// derin bağlantılar) ve tek tuşla HDMI/Uydu/IPTV kaynaklarına geçen 'Canlı TV'ye Geç' Süper Anahtarı (kumanda TV/GUIDE/CH+/CH-/2x HOME yakalayıcı ve kilitli OEM TV kutuları için Varsayılan Ana Ekran Koruyucusu) devreye alındı. Tablet modunda Bento-Grid medya/üretkenlik paneli, Bölünmüş Ekran uygulama çiftleri, OLED Masa/Stand Saati ve Yüzen Akıllı Dock eklendi. Ayrıca cihazın işlemci mimarisini (arm64-v8a / armeabi-v7a / x86_64) otomatik seçip resmi GitHub Releases ve F-Droid kaynaklarından tek tıkla (sessiz root veya standart paket kurucu ile) SmartTube, LocalSend, TV Bro, Jellyfin, Kodi, Nova, Tiviate/NuvioTV, Fluffy, MidnightBeam, ZL-Music, Material Files, KDE Connect, mpv, Saber ve Moonlight kuran yerleşik Tape Mağaza eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1801097942887,
+ "bitisMs": 1801100890215,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 43,
+ "surum": 44,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 10614483,
-  "dosya": "apk/teyptus-62.apk",
-  "notlar": "11.2: KC97 MCU Derin Uyku & Hızlı ACC Uyanış Kararlılığı, Kalıcı Alt Dock & Sol/Sağ Fiziksel Kadran Göstergeleri, Tek Satırlık Sade Alt Bildirim Hapı, Sessiz 1'er 1'er Sıralı YouTube Music Motoru ve Kalıcı Başlangıç PIN Kaldırma Aracı yayınlandı. Kontak/ekran kapandığında (ACTION_SCREEN_OFF & ACC_OFF) tüm 60FPS zamanlayıcıları, GPS/OBD dinleyicilerini, /dev/input okuyucularını ve boşta kalan su borularını derhal serbest bırakan derin uyku koruması ve kademeli soğuk açılış (0ms UI -> +4sn root -> +6sn medya, AOT derlemesi yalnız >60sn boşta ve sürüm başına tek kez) eklendi. Özel Teyp Alt Dock katmanı kalıcı hale getirildi; sol fiziksel yuvarlak düğme oyuğu içine canlı VOL Seviye Halkası + Sayı Göstergesi ve sağ fiziksel düğme oyuğu içine dokunmatik Oynat/Duraklat (▶/⏸) düğmesi geri getirildi. Alt bildirim açılır penceresi sürüşte dikkat dağıtmayan 40dp yüksekliğinde tek satırlık sade cam hapa (3.8sn otomatik kapanma, 8dp yumuşak kayma, sürükleyerek kapatma) dönüştürüldü. YouTube Music ön plana çıkmadan sessizce arka planda bağlanacak şekilde yenilendi ve Beğendiklerim / Çalma Listelerinde 350ms sıçrama korumalı 1'er 1'er sıralı geçiş motoru eklendi. Root Araçları içine mevcut başlangıç PIN kodunu Gatekeeper üzerinden kalıcı olarak kaldıran tek dokunuşlu araç eklendi.",
-  "sha256": "0c4bbdd21eea97ff6b685d94aeb1469573ca3386fafc31b0801e0a51fd31f9bd",
-  "surumAdi": "11.2",
-  "surumKodu": 62
+  "boyut": 10680019,
+  "dosya": "apk/teyptus-63.apk",
+  "notlar": "12.0: Çoklu Form Faktörlü 'Tape OS' Mimarisi (TV Box Sinema UI, Netflix & Yayın Derin Önizleme Rafı, Anında Canlı TV Süper Anahtarı, Adaptif Tablet Hub ve Yerleşik Cihaz Uyumlu Açık Kaynak Mağaza) yayınlandı. Araç Teybi (KC97 Kokpit) modu %100 korunarak donanım imzasına göre otomatik çalışan TV Box Sinema OS ve Tablet Medya/Üretkenlik Hub arayüzleri ile Ayarlar OS'ten elle mod seçimi eklendi. Android TV Box modunda 500ms yumuşak geçişli dinamik ambiyans arka plan, 60FPS manyetik D-Pad kumanda odak fiziği, harici uygulama açıldığında sıfır arka plan yükü (onPause dondurma), kumanda yön tuşuyla Netflix/SmartTube/YouTube/Prime Video/Disney+/Jellyfin üzerinde durulduğunda uygulamayı açmadan görünen 3 Katmanlı Canlı İçerik Önizleme Rafı (TvProvider Kanalları + Kaldığın Yerden Devam Et oturum önbelleği + doğrudan nflx:// derin bağlantılar) ve tek tuşla HDMI/Uydu/IPTV kaynaklarına geçen 'Canlı TV'ye Geç' Süper Anahtarı (kumanda TV/GUIDE/CH+/CH-/2x HOME yakalayıcı ve kilitli OEM TV kutuları için Varsayılan Ana Ekran Koruyucusu) devreye alındı. Tablet modunda Bento-Grid medya/üretkenlik paneli, Bölünmüş Ekran uygulama çiftleri, OLED Masa/Stand Saati ve Yüzen Akıllı Dock eklendi. Ayrıca cihazın işlemci mimarisini (arm64-v8a / armeabi-v7a / x86_64) otomatik seçip resmi GitHub Releases ve F-Droid kaynaklarından tek tıkla (sessiz root veya standart paket kurucu ile) SmartTube, LocalSend, TV Bro, Jellyfin, Kodi, Nova, Tiviate/NuvioTV, Fluffy, MidnightBeam, ZL-Music, Material Files, KDE Connect, mpv, Saber ve Moonlight kuran yerleşik Tape Mağaza eklendi.",
+  "sha256": "a7011a07e3d7f65bb3bf4e56b7f90e6d2a507e5b055782994f63c84387aeacb9",
+  "surumAdi": "12.0",
+  "surumKodu": 63
  },
- "yayinMs": 1798592342887
+ "yayinMs": 1798595290215
 }

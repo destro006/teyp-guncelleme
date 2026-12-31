@@ -30,9 +30,9 @@ pm grant "$PKG" android.permission.STATUS_BAR >/dev/null 2>&1 || true
 pm grant "$PKG" android.permission.EXPAND_STATUS_BAR >/dev/null 2>&1 || true
 pm grant "$PKG" android.permission.WRITE_SECURE_SETTINGS >/dev/null 2>&1 || true
 
-# 3. Collapse stock status bar & enforce permanent immersive lockout (no 120s auto-revert)
+# 3. Collapse stock status bar & enforce non-destructive top statusbar lockout (never restarts/kills SystemUI)
 cmd statusbar collapse >/dev/null 2>&1 || true
-put_setting global policy_control "immersive.full=*"
+put_setting global policy_control "immersive.status=*"
 put_setting global heads_up_notifications_enabled 0
 
 # 4. Generate & enable dark/accent SystemUI RRO manifest/resources where Android OMS (`cmd overlay`) is available

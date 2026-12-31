@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "11.1: KC97 Terminalsiz Öz-Yetkilendirme (Loopback ADB 127.0.0.1:5555 -> AOSP su stdin), Sıfır -c Root Köprüsü ve SELinux /data/local/tmp Betik Motoru yayınlandı. KC97 (x20gc_j01_kte) üzerindeki fabrika AOSP /system/xbin/su ikilisinin -c bayrağını reddetmesi ('su: invalid uid/gid -c') tüm kod tabanında ve root betiklerinde sıfır -c bayraklı kalıcı stdin/stdout akışına geçirilerek kalıcı olarak giderildi. SELinux'un /data/data ve /data/user/0 altındaki betikleri engellemesi ('Permission denied'), betiklerin LF satır sonlarıyla dünya-okunur harici sahneye ve root altında /data/local/tmp/tape_kc97/ dizinine (+ bellek içi doğrudan stdin akış yedeğine) taşınmasıyla aşıldı. Uygulama UID'sinin doğrudan su erişimine kapalı olduğu cihazlarda Termux veya bilgisayar ADB kablosuna gerek bırakmayan uygulama içi Loopback ADB Öz-Yetkilendirme İstemcisi (127.0.0.1:5555 -> shell uid=2000 -> su stdin + kalıcı /data/misc/adb/adb_keys RSA kaydı) ve güncelleme sonrası otomatik çalışan 5 aşamalı Terminalsiz Tam Devralma Sihirbazı (İzinler & /kuser/app/Tape + 60FPS AOT speed derlemesi + Stok Üst Perde Kilidi + Stok PIN Kaldırma) eklendi.",
+  "surumNotlari": "11.2: KC97 MCU Derin Uyku & Hızlı ACC Uyanış Kararlılığı, Kalıcı Alt Dock & Sol/Sağ Fiziksel Kadran Göstergeleri, Tek Satırlık Sade Alt Bildirim Hapı, Sessiz 1'er 1'er Sıralı YouTube Music Motoru ve Kalıcı Başlangıç PIN Kaldırma Aracı yayınlandı. Kontak/ekran kapandığında (ACTION_SCREEN_OFF & ACC_OFF) tüm 60FPS zamanlayıcıları, GPS/OBD dinleyicilerini, /dev/input okuyucularını ve boşta kalan su borularını derhal serbest bırakan derin uyku koruması ve kademeli soğuk açılış (0ms UI -> +4sn root -> +6sn medya, AOT derlemesi yalnız >60sn boşta ve sürüm başına tek kez) eklendi. Özel Teyp Alt Dock katmanı kalıcı hale getirildi; sol fiziksel yuvarlak düğme oyuğu içine canlı VOL Seviye Halkası + Sayı Göstergesi ve sağ fiziksel düğme oyuğu içine dokunmatik Oynat/Duraklat (▶/⏸) düğmesi geri getirildi. Alt bildirim açılır penceresi sürüşte dikkat dağıtmayan 40dp yüksekliğinde tek satırlık sade cam hapa (3.8sn otomatik kapanma, 8dp yumuşak kayma, sürükleyerek kapatma) dönüştürüldü. YouTube Music ön plana çıkmadan sessizce arka planda bağlanacak şekilde yenilendi ve Beğendiklerim / Çalma Listelerinde 350ms sıçrama korumalı 1'er 1'er sıralı geçiş motoru eklendi. Root Araçları içine mevcut başlangıç PIN kodunu Gatekeeper üzerinden kalıcı olarak kaldıran tek dokunuşlu araç eklendi.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1800912296355,
+ "bitisMs": 1801097942887,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 42,
+ "surum": 43,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 10602195,
-  "dosya": "apk/teyptus-61.apk",
-  "notlar": "11.1: KC97 Terminalsiz Öz-Yetkilendirme (Loopback ADB 127.0.0.1:5555 -> AOSP su stdin), Sıfır -c Root Köprüsü ve SELinux /data/local/tmp Betik Motoru yayınlandı. KC97 (x20gc_j01_kte) üzerindeki fabrika AOSP /system/xbin/su ikilisinin -c bayrağını reddetmesi ('su: invalid uid/gid -c') tüm kod tabanında ve root betiklerinde sıfır -c bayraklı kalıcı stdin/stdout akışına geçirilerek kalıcı olarak giderildi. SELinux'un /data/data ve /data/user/0 altındaki betikleri engellemesi ('Permission denied'), betiklerin LF satır sonlarıyla dünya-okunur harici sahneye ve root altında /data/local/tmp/tape_kc97/ dizinine (+ bellek içi doğrudan stdin akış yedeğine) taşınmasıyla aşıldı. Uygulama UID'sinin doğrudan su erişimine kapalı olduğu cihazlarda Termux veya bilgisayar ADB kablosuna gerek bırakmayan uygulama içi Loopback ADB Öz-Yetkilendirme İstemcisi (127.0.0.1:5555 -> shell uid=2000 -> su stdin + kalıcı /data/misc/adb/adb_keys RSA kaydı) ve güncelleme sonrası otomatik çalışan 5 aşamalı Terminalsiz Tam Devralma Sihirbazı (İzinler & /kuser/app/Tape + 60FPS AOT speed derlemesi + Stok Üst Perde Kilidi + Stok PIN Kaldırma) eklendi.",
-  "sha256": "a4e10ba220baa7dffc4602e66a75f857a4956f6dba34765abe2e5a67a3bd2827",
-  "surumAdi": "11.1",
-  "surumKodu": 61
+  "boyut": 10614483,
+  "dosya": "apk/teyptus-62.apk",
+  "notlar": "11.2: KC97 MCU Derin Uyku & Hızlı ACC Uyanış Kararlılığı, Kalıcı Alt Dock & Sol/Sağ Fiziksel Kadran Göstergeleri, Tek Satırlık Sade Alt Bildirim Hapı, Sessiz 1'er 1'er Sıralı YouTube Music Motoru ve Kalıcı Başlangıç PIN Kaldırma Aracı yayınlandı. Kontak/ekran kapandığında (ACTION_SCREEN_OFF & ACC_OFF) tüm 60FPS zamanlayıcıları, GPS/OBD dinleyicilerini, /dev/input okuyucularını ve boşta kalan su borularını derhal serbest bırakan derin uyku koruması ve kademeli soğuk açılış (0ms UI -> +4sn root -> +6sn medya, AOT derlemesi yalnız >60sn boşta ve sürüm başına tek kez) eklendi. Özel Teyp Alt Dock katmanı kalıcı hale getirildi; sol fiziksel yuvarlak düğme oyuğu içine canlı VOL Seviye Halkası + Sayı Göstergesi ve sağ fiziksel düğme oyuğu içine dokunmatik Oynat/Duraklat (▶/⏸) düğmesi geri getirildi. Alt bildirim açılır penceresi sürüşte dikkat dağıtmayan 40dp yüksekliğinde tek satırlık sade cam hapa (3.8sn otomatik kapanma, 8dp yumuşak kayma, sürükleyerek kapatma) dönüştürüldü. YouTube Music ön plana çıkmadan sessizce arka planda bağlanacak şekilde yenilendi ve Beğendiklerim / Çalma Listelerinde 350ms sıçrama korumalı 1'er 1'er sıralı geçiş motoru eklendi. Root Araçları içine mevcut başlangıç PIN kodunu Gatekeeper üzerinden kalıcı olarak kaldıran tek dokunuşlu araç eklendi.",
+  "sha256": "0c4bbdd21eea97ff6b685d94aeb1469573ca3386fafc31b0801e0a51fd31f9bd",
+  "surumAdi": "11.2",
+  "surumKodu": 62
  },
- "yayinMs": 1798406696355
+ "yayinMs": 1798592342887
 }

@@ -62,6 +62,5 @@ if [ -n "$TPID" ] && [ -d "/proc/$TPID" ]; then
   ok "Teyp UI + RenderThread yuksek performansli Cortex-A72 cekirdeklerine sabitlendi (PID=$TPID)."
 fi
 
-# 4. Safe Background Vendor Bloat Trim (whitelisting all hardware bridges)
-am kill-all >/dev/null 2>&1 || true
-ok "Arka plan bellek temizligi ve 0.25x pencere gecis optimizasyonu uygulandi."
+# 4. Safe transition & CPU affinity complete (never run am kill-all or kill SystemUI/MCU services)
+ok "0.25x pencere gecis optimizasyonu ve Cortex-A72 onceligi uygulandi."

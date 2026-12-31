@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "12.0: Çoklu Form Faktörlü 'Tape OS' Mimarisi (TV Box Sinema UI, Netflix & Yayın Derin Önizleme Rafı, Anında Canlı TV Süper Anahtarı, Adaptif Tablet Hub ve Yerleşik Cihaz Uyumlu Açık Kaynak Mağaza) yayınlandı. Araç Teybi (KC97 Kokpit) modu %100 korunarak donanım imzasına göre otomatik çalışan TV Box Sinema OS ve Tablet Medya/Üretkenlik Hub arayüzleri ile Ayarlar OS'ten elle mod seçimi eklendi. Android TV Box modunda 500ms yumuşak geçişli dinamik ambiyans arka plan, 60FPS manyetik D-Pad kumanda odak fiziği, harici uygulama açıldığında sıfır arka plan yükü (onPause dondurma), kumanda yön tuşuyla Netflix/SmartTube/YouTube/Prime Video/Disney+/Jellyfin üzerinde durulduğunda uygulamayı açmadan görünen 3 Katmanlı Canlı İçerik Önizleme Rafı (TvProvider Kanalları + Kaldığın Yerden Devam Et oturum önbelleği + doğrudan nflx:// derin bağlantılar) ve tek tuşla HDMI/Uydu/IPTV kaynaklarına geçen 'Canlı TV'ye Geç' Süper Anahtarı (kumanda TV/GUIDE/CH+/CH-/2x HOME yakalayıcı ve kilitli OEM TV kutuları için Varsayılan Ana Ekran Koruyucusu) devreye alındı. Tablet modunda Bento-Grid medya/üretkenlik paneli, Bölünmüş Ekran uygulama çiftleri, OLED Masa/Stand Saati ve Yüzen Akıllı Dock eklendi. Ayrıca cihazın işlemci mimarisini (arm64-v8a / armeabi-v7a / x86_64) otomatik seçip resmi GitHub Releases ve F-Droid kaynaklarından tek tıkla (sessiz root veya standart paket kurucu ile) SmartTube, LocalSend, TV Bro, Jellyfin, Kodi, Nova, Tiviate/NuvioTV, Fluffy, MidnightBeam, ZL-Music, Material Files, KDE Connect, mpv, Saber ve Moonlight kuran yerleşik Tape Mağaza eklendi.",
+  "surumNotlari": "12.1: KC97 Araç Kokpiti Tam Kod Denetimi, Özel Alt Saat & Sol/Sağ Fiziksel Rotary Kadran Göstergeleri Restorasyonu ve Birleşik Kompakt Alt Komut & Tek Satır Bildirim Paneli yayınlandı. (1) KC97 (1024x768 @ 160dpi, sw768dp, x20gc_j01_kte / mt6797 / com.kte.*) cihazların yüksek dp genişliği nedeniyle yanlışlıkla Tablet Hub moduna düşüp alt kokpit çubuğunu gizlemesine yol açan form faktörü hatası sıkı donanım doğrulamasıyla CAR_COCKPIT moduna kilitlendi ve üst durum çubuğu farkının (24-64 px) alt çubuğu 36 px'e çökertmesi kalıcı olarak giderildi. (2) Özel Teyp Alt Saati çift pencere Z-sırası çakışmasından kurtarılarak doğrudan alt kokpit çubuğunun kendi donanım hızlandırmalı Canvas katmanına taşındı; sol fiziksel yuvarlak kadran oyuğundaki canlı VOL yoğunluk halkası ve sayısal ses göstergesi ile sağ fiziksel kadran oyuğundaki dokunmatik Oynat/Duraklat (▶/⏸) düğmesi ve 360° ilerleme halkası 0ms tepkiyle en üst katmanda (50dp) kalıcı hale getirildi. (3) Tüm gelen bildirimler (WhatsApp, SMS, Harita, Sistem) ekranı kaplayan dev açılır kartlar yerine yalnızca alt komut kapsülü içinde 38dp tek satırlık (maxLines=1) zarif bildirim şeridi olarak gösterilecek şekilde yeniden tasarlandı; bildirim rozetine dokunulduğunda veya alt kapsül yukarı kaydırıldığında tek satırlık bildirim listesi ve tek tıkla Ana Ekran, Uygulamalar, YTM/Çal, EQ, Wi-Fi, BT, Son Uygulamalar hızlı işlem çubuğu sunan Kompakt Alt Tepsi açılır. (4) YouTube Music ve WhatsApp arka plan uyandırma akışlarındaki tüm ön plan startActivity çağrıları kaldırılarak %100 başsız arka plan bağlantısı ve 350ms sıçrama korumalı 1'er 1'er sıralı şarkı geçişi garanti altına alındı.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1801100890215,
+ "bitisMs": 1801154204467,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 44,
+ "surum": 45,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 10680019,
-  "dosya": "apk/teyptus-63.apk",
-  "notlar": "12.0: Çoklu Form Faktörlü 'Tape OS' Mimarisi (TV Box Sinema UI, Netflix & Yayın Derin Önizleme Rafı, Anında Canlı TV Süper Anahtarı, Adaptif Tablet Hub ve Yerleşik Cihaz Uyumlu Açık Kaynak Mağaza) yayınlandı. Araç Teybi (KC97 Kokpit) modu %100 korunarak donanım imzasına göre otomatik çalışan TV Box Sinema OS ve Tablet Medya/Üretkenlik Hub arayüzleri ile Ayarlar OS'ten elle mod seçimi eklendi. Android TV Box modunda 500ms yumuşak geçişli dinamik ambiyans arka plan, 60FPS manyetik D-Pad kumanda odak fiziği, harici uygulama açıldığında sıfır arka plan yükü (onPause dondurma), kumanda yön tuşuyla Netflix/SmartTube/YouTube/Prime Video/Disney+/Jellyfin üzerinde durulduğunda uygulamayı açmadan görünen 3 Katmanlı Canlı İçerik Önizleme Rafı (TvProvider Kanalları + Kaldığın Yerden Devam Et oturum önbelleği + doğrudan nflx:// derin bağlantılar) ve tek tuşla HDMI/Uydu/IPTV kaynaklarına geçen 'Canlı TV'ye Geç' Süper Anahtarı (kumanda TV/GUIDE/CH+/CH-/2x HOME yakalayıcı ve kilitli OEM TV kutuları için Varsayılan Ana Ekran Koruyucusu) devreye alındı. Tablet modunda Bento-Grid medya/üretkenlik paneli, Bölünmüş Ekran uygulama çiftleri, OLED Masa/Stand Saati ve Yüzen Akıllı Dock eklendi. Ayrıca cihazın işlemci mimarisini (arm64-v8a / armeabi-v7a / x86_64) otomatik seçip resmi GitHub Releases ve F-Droid kaynaklarından tek tıkla (sessiz root veya standart paket kurucu ile) SmartTube, LocalSend, TV Bro, Jellyfin, Kodi, Nova, Tiviate/NuvioTV, Fluffy, MidnightBeam, ZL-Music, Material Files, KDE Connect, mpv, Saber ve Moonlight kuran yerleşik Tape Mağaza eklendi.",
-  "sha256": "a7011a07e3d7f65bb3bf4e56b7f90e6d2a507e5b055782994f63c84387aeacb9",
-  "surumAdi": "12.0",
-  "surumKodu": 63
+  "boyut": 10692307,
+  "dosya": "apk/teyptus-64.apk",
+  "notlar": "12.1: KC97 Araç Kokpiti Tam Kod Denetimi, Özel Alt Saat & Sol/Sağ Fiziksel Rotary Kadran Göstergeleri Restorasyonu ve Birleşik Kompakt Alt Komut & Tek Satır Bildirim Paneli yayınlandı. (1) KC97 (1024x768 @ 160dpi, sw768dp, x20gc_j01_kte / mt6797 / com.kte.*) cihazların yüksek dp genişliği nedeniyle yanlışlıkla Tablet Hub moduna düşüp alt kokpit çubuğunu gizlemesine yol açan form faktörü hatası sıkı donanım doğrulamasıyla CAR_COCKPIT moduna kilitlendi ve üst durum çubuğu farkının (24-64 px) alt çubuğu 36 px'e çökertmesi kalıcı olarak giderildi. (2) Özel Teyp Alt Saati çift pencere Z-sırası çakışmasından kurtarılarak doğrudan alt kokpit çubuğunun kendi donanım hızlandırmalı Canvas katmanına taşındı; sol fiziksel yuvarlak kadran oyuğundaki canlı VOL yoğunluk halkası ve sayısal ses göstergesi ile sağ fiziksel kadran oyuğundaki dokunmatik Oynat/Duraklat (▶/⏸) düğmesi ve 360° ilerleme halkası 0ms tepkiyle en üst katmanda (50dp) kalıcı hale getirildi. (3) Tüm gelen bildirimler (WhatsApp, SMS, Harita, Sistem) ekranı kaplayan dev açılır kartlar yerine yalnızca alt komut kapsülü içinde 38dp tek satırlık (maxLines=1) zarif bildirim şeridi olarak gösterilecek şekilde yeniden tasarlandı; bildirim rozetine dokunulduğunda veya alt kapsül yukarı kaydırıldığında tek satırlık bildirim listesi ve tek tıkla Ana Ekran, Uygulamalar, YTM/Çal, EQ, Wi-Fi, BT, Son Uygulamalar hızlı işlem çubuğu sunan Kompakt Alt Tepsi açılır. (4) YouTube Music ve WhatsApp arka plan uyandırma akışlarındaki tüm ön plan startActivity çağrıları kaldırılarak %100 başsız arka plan bağlantısı ve 350ms sıçrama korumalı 1'er 1'er sıralı şarkı geçişi garanti altına alındı.",
+  "sha256": "f81dbe14ca087c7fb4232d0087778c11c54dc800617f8223ccbdcdb56bde2848",
+  "surumAdi": "12.1",
+  "surumKodu": 64
  },
- "yayinMs": 1798595290215
+ "yayinMs": 1798648604467
 }

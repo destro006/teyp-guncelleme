@@ -1,7 +1,7 @@
 {
  "ayarlar": {
   "duyuru": "",
-  "surumNotlari": "12.2: Deterministik YouTube Music Sıra Otoritesi (TapeQueueAuthority) & Otomotiv İki Bölgeli YTM Sahnesi, Ölümsüz Alt Kokpit Paneli (Eski Fabrika Alt Çubuğu Kalıcı Gizleme) ve Kalıcı Varsayılan Ana Ekran Kilidi yayınlandı. (1) YouTube Music panelinde Beğendiklerim veya çalma listelerinden şarkı başlatıldığında Teyp tek doğruluk kaynağı (TapeQueueAuthority / currentPanelIndex) olarak kilitlendi: İleri (▶|) tam olarak listedeki sıradaki şarkıyı (01 -> 02 -> 03) açar, Geri (|◀) 4 saniyeden sonraysa şarkıyı 0:00'a sarar, 4 saniyenin altındaysa veya çift basılırsa tam bir önceki şarkıya döner; 400ms tek-gönderim Mutex kilidi ve doğal şarkı bitişinde YTM otomatik oynatması saparsa anında düzeltme koruması eklendi. (2) YouTube Music paneli sürüşte <1 saniyede okunabilen Otomotiv Pro Max İki Bölgeli düzene kavuşturuldu: Solda (%38) kapak renginden dinamik ambiyans parıltısı, Sıralı/Karışık sıra durum hapı (Sıralı · 01/24), dokunmatik sarma çubuğu ve büyük dokunmatik kontroller; sağda (%62) 01, 02, 03 numaralı 62px geniş satırlar, aktif şarkıda canlı ekolayzır + 'Şu An Çalıyor' cam çerçevesi, bir sonraki satırda 'Sıradaki' rozeti ve yumuşak otomatik kaydırma. (3) Özel alt Teyp panelinin bir süre sonra kendiliğinden kapanıp alttaki eski fabrika çubuğunu göstermesine yol açan immersive.status=* ezmesi ve 120 saniyelik arm_undo geri alma sayacı kaldırıldı; AltKadranServis ön plan koruması (-800 OOM bağışıklığı + 2sn görünürlük kalp atışı, ACC uykusunda sıfır tüketim) ve immersive.full=* + com.kte.floatbar kalıcı uyutma ile alt panel hiç kapanmaz. (4) Her açılışta 'Ana ekran uygulaması seçin' sorusunu bitiren Kalıcı Varsayılan Ana Ekran Kilidi eklendi; MCU/CANBus/Radyo/Kamera servislerine dokunmadan yalnız rakip HOME bileşenleri uyutulur ve Root Araçları içinden tek dokunuşla fabrika başlatıcısına güvenli dönüş yapılabilir.",
+  "surumNotlari": "12.3: Philips TPM196E (Saphi OS) Smart TV Web OS Sürümü (https://tapetv.up.railway.app) ve 4 Haneli Kod ile Canlı Android <-> Web TV WSS Senkron Modülü yayınlandı. (1) Teyp Ayarlar OS içine '📺 Philips / Web TV' sekmesi eklendi: yerel IP yazmaya gerek kalmadan TV ekranındaki 4 haneli kodu girerek Railway Pro (wss://tapetv.up.railway.app) üzerinden anlık çift yönlü bağlantı kurulur. (2) Eşleştiğinde çalan şarkı, TapeQueueAuthority sıra konumu, 5-bant EQ profili ve isteğe bağlı bildirimler TV Dinamik Adası ile gerçek zamanlı senkron çalışır; ayrıca Teyp içinden doğrudan Philips TV'ye YouTube / canlı akış gönderimi (Beam) ve uzaktan medya/EQ kontrolü yapılabilir; kontak (ACC) kapandığında soket sıfır pil tüketimiyle uyur.",
   "temaSirasi": [
    "gunbatimi",
    "kale",
@@ -28,7 +28,7 @@
   ],
   "varsayilanTema": "gunbatimi"
  },
- "bitisMs": 1801155723029,
+ "bitisMs": 1801183975814,
  "durdur": false,
  "magaza": {
   "paketler": [
@@ -1014,7 +1014,7 @@
    }
   ]
  },
- "surum": 46,
+ "surum": 47,
  "temalar": [
   {
    "boyut": 721381,
@@ -1106,12 +1106,12 @@
   }
  ],
  "uygulama": {
-  "boyut": 10708769,
-  "dosya": "apk/teyptus-65.apk",
-  "notlar": "12.2: Deterministik YouTube Music Sıra Otoritesi (TapeQueueAuthority) & Otomotiv İki Bölgeli YTM Sahnesi, Ölümsüz Alt Kokpit Paneli (Eski Fabrika Alt Çubuğu Kalıcı Gizleme) ve Kalıcı Varsayılan Ana Ekran Kilidi yayınlandı. (1) YouTube Music panelinde Beğendiklerim veya çalma listelerinden şarkı başlatıldığında Teyp tek doğruluk kaynağı (TapeQueueAuthority / currentPanelIndex) olarak kilitlendi: İleri (▶|) tam olarak listedeki sıradaki şarkıyı (01 -> 02 -> 03) açar, Geri (|◀) 4 saniyeden sonraysa şarkıyı 0:00'a sarar, 4 saniyenin altındaysa veya çift basılırsa tam bir önceki şarkıya döner; 400ms tek-gönderim Mutex kilidi ve doğal şarkı bitişinde YTM otomatik oynatması saparsa anında düzeltme koruması eklendi. (2) YouTube Music paneli sürüşte <1 saniyede okunabilen Otomotiv Pro Max İki Bölgeli düzene kavuşturuldu: Solda (%38) kapak renginden dinamik ambiyans parıltısı, Sıralı/Karışık sıra durum hapı (Sıralı · 01/24), dokunmatik sarma çubuğu ve büyük dokunmatik kontroller; sağda (%62) 01, 02, 03 numaralı 62px geniş satırlar, aktif şarkıda canlı ekolayzır + 'Şu An Çalıyor' cam çerçevesi, bir sonraki satırda 'Sıradaki' rozeti ve yumuşak otomatik kaydırma. (3) Özel alt Teyp panelinin bir süre sonra kendiliğinden kapanıp alttaki eski fabrika çubuğunu göstermesine yol açan immersive.status=* ezmesi ve 120 saniyelik arm_undo geri alma sayacı kaldırıldı; AltKadranServis ön plan koruması (-800 OOM bağışıklığı + 2sn görünürlük kalp atışı, ACC uykusunda sıfır tüketim) ve immersive.full=* + com.kte.floatbar kalıcı uyutma ile alt panel hiç kapanmaz. (4) Her açılışta 'Ana ekran uygulaması seçin' sorusunu bitiren Kalıcı Varsayılan Ana Ekran Kilidi eklendi; MCU/CANBus/Radyo/Kamera servislerine dokunmadan yalnız rakip HOME bileşenleri uyutulur ve Root Araçları içinden tek dokunuşla fabrika başlatıcısına güvenli dönüş yapılabilir.",
-  "sha256": "b5649250ca126b8100bdff28b14bff97af40eb35e397f8f6ae77283fafd110f5",
-  "surumAdi": "12.2",
-  "surumKodu": 65
+  "boyut": 10716961,
+  "dosya": "apk/teyptus-66.apk",
+  "notlar": "12.3: Philips TPM196E (Saphi OS) Smart TV Web OS Sürümü (https://tapetv.up.railway.app) ve 4 Haneli Kod ile Canlı Android <-> Web TV WSS Senkron Modülü yayınlandı. (1) Teyp Ayarlar OS içine '📺 Philips / Web TV' sekmesi eklendi: yerel IP yazmaya gerek kalmadan TV ekranındaki 4 haneli kodu girerek Railway Pro (wss://tapetv.up.railway.app) üzerinden anlık çift yönlü bağlantı kurulur. (2) Eşleştiğinde çalan şarkı, TapeQueueAuthority sıra konumu, 5-bant EQ profili ve isteğe bağlı bildirimler TV Dinamik Adası ile gerçek zamanlı senkron çalışır; ayrıca Teyp içinden doğrudan Philips TV'ye YouTube / canlı akış gönderimi (Beam) ve uzaktan medya/EQ kontrolü yapılabilir; kontak (ACC) kapandığında soket sıfır pil tüketimiyle uyur.",
+  "sha256": "9afbd32eef52e4b1cc23c710376b800d672f143f94a85b306a0c663d695303ad",
+  "surumAdi": "12.3",
+  "surumKodu": 66
  },
- "yayinMs": 1798650123029
+ "yayinMs": 1798678375814
 }

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=1920, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#060912">
+  <title>TAPE TV OS — Philips Saphi Smart Hub</title>
+  <style id="tapeCriticalCss">/*__INLINE_CRITICAL_CSS__*/</style>
+</head>
+<body class="theme-obsidian">
+  <div id="tvSafeViewport">
+    <!-- ZONE 0: TOP DYNAMIC ISLAND & QUICK HEADER -->
+    <header class="top-bar-row">
+      <div class="brand-pill">
+        <span class="brand-dot"></span>
+        <span>TAPE TV OS</span>
+      </div>
+
+      <div id="islandMain" class="dynamic-island tv-item" tabindex="0" data-zone="island" data-action="open-modal:island">
+        <div class="island-left">
+          <span id="islandLed" class="island-led"></span>
+          <span id="islandTicker" class="island-ticker">Tape Cinema OS Hazır · Kumanda Yön ve Renkli Tuşlar Aktif</span>
+        </div>
+        <div class="island-meta">
+          <span id="islandSyncBadge">Bağımsız TV</span>
+          <span id="islandClock" class="island-clock">00:00</span>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <div id="btnTopPair" class="top-chip tv-item" tabindex="0" data-zone="island" data-action="open-modal:hub">📱 Eşleştir: <b id="topPinLabel" style="margin-left:4px;color:#00E5FF">----</b></div>
+        <div id="btnTopTheme" class="top-chip tv-item" tabindex="0" data-zone="island" data-action="cycle-theme">🎨 Tema</div>
+        <div id="btnTopAmbient" class="top-chip tv-item" tabindex="0" data-zone="island" data-action="open-ambient">🌙 Saat</div>
+      </div>
+    </header>
+
+    <!-- ZONE 1: HERO CONTENT SHOWCASE + DIRECT STREAM / YOUTUBE VIEWPORT -->
+    <section class="hero-row">
+      <div class="hero-card">
+        <div>
+          <div class="hero-badges">
+            <span id="heroBadgeCat" class="badge-pill">TAPE SİNEMA &amp; MEDYA</span>
+            <span id="heroBadgeMode" class="badge-pill amber">SIRALI KUYRUK OTORİTESİ</span>
+          </div>
+          <h1 id="heroTitle" class="hero-title">YouTube Music &amp; Canlı Radyo Stüdyosu</h1>
+          <div id="heroSub" class="hero-sub">Philips TPM196E Saphi OS Doğrudan Oynatıcı · 5-Bant WebAudio DSP</div>
+        </div>
+        <p id="heroDesc" class="hero-desc">Telefon ekranını açık tutmadan veya harici TV kutusuna ihtiyaç duymadan YouTube sıralı müzik listelerini, TRT canlı radyolarını ve favori web portallarınızı kumandayla yönetin.</p>
+        <div class="hero-cta-row">
+          <div id="heroBtnLaunch" class="tv-btn primary tv-item" tabindex="0" data-zone="hero" data-action="hero-primary">▶ Hemen Başlat</div>
+          <div id="heroBtnQueue" class="tv-btn tv-item" tabindex="0" data-zone="hero" data-action="open-modal:queue">📋 Sıralı Kuyruk</div>
+          <div id="heroBtnPinDock" class="tv-btn tv-item" tabindex="0" data-zone="hero" data-action="hero-pin-dock">★ Dock'a Sabitle</div>
+          <div id="heroBtnAddPortal" class="tv-btn tv-item" tabindex="0" data-zone="hero" data-action="open-modal:hub">+ Özel URL Ekle</div>
+        </div>
+      </div>
+
+      <div class="media-stage-card">
+        <div class="stage-top">
+          <span id="stageSourceLabel">CANLI SES &amp; VİDEO SAHNESİ</span>
+          <span id="stageEqBadge" style="color:#00E5FF">EQ: Stüdyo</span>
+        </div>
+        <div id="stageViewport" class="yt-embed-box">
+          <div id="audioPosterBox" class="audio-poster">
+            <div style="font-size:3.8vh;font-weight:900;color:#00E5FF">♫</div>
+            <div id="posterTitle" class="audio-poster-title">TRT FM Canlı</div>
+            <div id="posterSub" class="audio-poster-sub">Türkçe Pop &amp; Yol · Doğrudan Akış Hazır</div>
+            <div class="eq-mini-bars">
+              <span id="eqBar0" class="eq-mini-bar"></span>
+              <span id="eqBar1" class="eq-mini-bar"></span>
+              <span id="eqBar2" class="eq-mini-bar"></span>
+              <span id="eqBar3" class="eq-mini-bar"></span>
+              <span id="eqBar4" class="eq-mini-bar"></span>
+            </div>
+          </div>
+          <div id="ytPlayerMount" style="display:none;width:100%;height:100%"></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span id="stageStatusHint" style="font-size:1.32vh;color:#94A3B8">Kumanda Oynat (▶) veya Yeşil Tuş ile başlatın</span>
+          <div id="btnStageFullscreen" class="top-chip tv-item" style="height:4.1vh;font-size:1.3vh" tabindex="0" data-zone="hero" data-action="toggle-yt-fullscreen">⛶ Tam Ekran</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONE 2: MAIN APP & PORTAL HUB GRID -->
+    <section class="hub-section">
+      <div class="section-header">
+        <span id="hubSectionTitle" class="section-title">UYGULAMA &amp; MEDYA PORTALLARI (OK TUŞLARIYLA SEÇİN)</span>
+        <div class="hub-tabs">
+          <div class="hub-tab active tv-item" tabindex="0" data-zone="hubtab" data-action="filter-hub:all">Tümü</div>
+          <div class="hub-tab tv-item" tabindex="0" data-zone="hubtab" data-action="filter-hub:video">Sinema &amp; TV</div>
+          <div class="hub-tab tv-item" tabindex="0" data-zone="hubtab" data-action="filter-hub:music">Müzik &amp; Radyo</div>
+          <div class="hub-tab tv-item" tabindex="0" data-zone="hubtab" data-action="filter-hub:web">Web Portalları</div>
+          <div id="btnHubEditMode" class="hub-tab tv-item" tabindex="0" data-zone="hubtab" data-action="toggle-edit-mode">✎ Düzenle / Sil</div>
+        </div>
+      </div>
+      <div id="hubCardsRow" class="hub-cards-row"></div>
+    </section>
+
+    <!-- ZONE 3: PERSISTENT TAPE PLAYBACK BAR -->
+    <section class="playback-bar">
+      <div class="pb-info">
+        <div id="pbArt" class="pb-art">♫</div>
+        <div class="pb-text">
+          <div id="pbTitle" class="pb-title">TRT FM Canlı</div>
+          <div id="pbArtist" class="pb-artist">Canlı Radyo · Oynatmak için OK veya ▶ tuşuna basın</div>
+        </div>
+      </div>
+
+      <div class="pb-center">
+        <div class="pb-transport">
+          <div id="pbPrev" class="pb-btn tv-item" tabindex="0" data-zone="player" data-action="media-prev">|◀</div>
+          <div id="pbPlay" class="pb-btn play-main tv-item" tabindex="0" data-zone="player" data-action="media-toggle">▶ Oynat</div>
+          <div id="pbNext" class="pb-btn tv-item" tabindex="0" data-zone="player" data-action="media-next">▶|</div>
+        </div>
+        <div class="pb-scrub-row">
+          <span id="pbElapsed">0:00</span>
+          <div id="pbScrubber" class="pb-track tv-item" tabindex="0" data-zone="player" data-action="media-scrub">
+            <div id="pbFill" class="pb-fill"></div>
+          </div>
+          <span id="pbTotal">CANLI</span>
+        </div>
+      </div>
+
+      <div class="pb-right">
+        <span id="pbQueueBadge" class="pb-mode-pill">Sıralı · 01/12</span>
+        <div id="pbBtnQueue" class="pb-btn tv-item" tabindex="0" data-zone="player" data-action="open-modal:queue">📋 Liste</div>
+        <div id="pbBtnEq" class="pb-btn tv-item" tabindex="0" data-zone="player" data-action="open-modal:eq">🎛 EQ</div>
+        <div id="pbBtnVolDown" class="pb-btn tv-item" tabindex="0" data-zone="player" data-action="vol-down">−</div>
+        <div id="pbBtnVolUp" class="pb-btn tv-item" tabindex="0" data-zone="player" data-action="vol-up">+</div>
+      </div>
+    </section>
+
+    <!-- ZONE 4: CUSTOMIZABLE BOTTOM DOCK + PHILIPS COLOR SHORTCUT BAR -->
+    <footer class="bottom-deck-row">
+      <div id="bottomDockBar" class="dock-bar"></div>
+
+      <div class="color-keys-bar">
+        <div class="ckey-pill tv-item" tabindex="0" data-zone="dock" data-action="open-modal:island">
+          <span class="ckey-dot ckey-red"></span><span>Ada</span>
+        </div>
+        <div class="ckey-pill tv-item" tabindex="0" data-zone="dock" data-action="open-modal:queue">
+          <span class="ckey-dot ckey-green"></span><span>Müzik/YTM</span>
+        </div>
+        <div class="ckey-pill tv-item" tabindex="0" data-zone="dock" data-action="open-modal:eq">
+          <span class="ckey-dot ckey-yellow"></span><span>Ekolayzır</span>
+        </div>
+        <div class="ckey-pill tv-item" tabindex="0" data-zone="dock" data-action="open-modal:hub">
+          <span class="ckey-dot ckey-blue"></span><span>Hub &amp; Eşleştir</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- SINGLE RECYCLED MODAL OVERLAY -->
+  <div id="tvModalBackdrop" class="modal-backdrop">
+    <div id="tvModalBox" class="modal-box">
+      <div class="modal-head">
+        <div>
+          <div id="modalTitle" class="modal-title">Panel</div>
+          <div id="modalSub" class="modal-sub">Kumanda Geri (← / Return) tuşu ile kapatabilirsiniz</div>
+        </div>
+        <div id="modalCloseBtn" class="tv-btn tv-item" tabindex="0" data-zone="modal" data-action="close-modal">✕ Kapat (Geri)</div>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- OLED AMBIENT SCREENSAVER -->
+  <div id="ambientOverlay" class="ambient-overlay">
+    <div id="ambientBox" class="ambient-box">
+      <div id="ambientClock" class="ambient-time">00:00</div>
+      <div id="ambientTrack" class="ambient-track">TAPE TV OS · Ambiyans Modu</div>
+      <div class="ambient-hint">Çıkmak için kumandada herhangi bir tuşa basın</div>
+    </div>
+  </div>
+
+  <audio id="tapeDirectAudio" preload="none" crossorigin="anonymous"></audio>
+  <script src="/*__HASHED_JS_BUNDLE__*/"></script>
+</body>
+</html>
